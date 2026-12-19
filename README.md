@@ -1,0 +1,110 @@
+# SPOC « Initiation à l'entrepreneuriat »
+
+**BUT Informatique, 3e année, semestre 6, parcours A (Réalisation d'applications : conception, développement, validation) et C (Administration, gestion et exploitation des données)**
+
+IUT Créteil-Vitry, Université Paris-Est Créteil (UPEC)
+
+---
+
+## Présentation
+
+Ce SPOC (Small Private Online Course) accompagne les étudiants de BUT 3 pendant les **4 semaines de cours qui précèdent le départ en stage**. Il se suit à distance, en autonomie, en **binôme**, sans soutenance orale ni entretien avec des personnes extérieures.
+
+Chaque binôme construit, du début à la fin, **son propre projet de startup tech** (le « fil rouge »). Chaque module ajoute une brique au projet : problème validé, business model, MVP, budget et statut, puis pitch vidéo.
+
+| | |
+|---|---|
+| Public | BUT Informatique 3e année, parcours A et C uniquement |
+| Durée | 6 modules, 14 h de travail étudiant (12 à 15 h selon les binômes) |
+| Calendrier | 4 semaines, 3 à 4 h par semaine, terminé avant le départ en stage |
+| Modalité | 100 % asynchrone, en binôme |
+| Évaluation | Dossier de projet (60 %) + pitch vidéo de 3 min et deck (40 %) |
+| Prérequis | R1.08, R1.09, R3.11, R5.01 (voir plus bas) |
+
+## Vue d'ensemble des modules
+
+| # | Module | Durée | Livrable du binôme | Compte dans |
+|---|---|---|---|---|
+| 1 | [L'entrepreneuriat et l'écosystème startup tech](modules/module-1.md) | 2 h | Carte de l'écosystème local (5 structures) | Formatif, portfolio |
+| 2 | [De l'idée à l'opportunité](modules/module-2.md) | 2 h 30 | Fiche problème + persona + 5 verbatims ou chiffres | Dossier |
+| 3 | [Le business model](modules/module-3.md) | 2 h 30 | BMC + 2 hypothèses à risque et leur test | Dossier |
+| 4 | [Le MVP et le développement produit](modules/module-4.md) | 2 h 30 | 8 user stories + périmètre MVP (5 fonctionnalités max.) + critère de réussite | Dossier |
+| 5 | [Financer, protéger et structurer](modules/module-5.md) | 2 h | Budget 12 mois + statut justifié + 2 démarches PI/RGPD | Dossier |
+| 6 | [Pitcher et lancer](modules/module-6.md) | 2 h 30 | Deck de 10 diapos + pitch vidéo de 3 min + réponses à 3 objections | Pitch |
+| | **Total** | **14 h** | | |
+
+Chaque module contient : objectifs pédagogiques, 3 à 4 capsules vidéo existantes (5 à 10 min), une activité en binôme avec livrable, un quiz auto-corrigé de 8 à 10 questions avec corrigé.
+
+## Organisation du dépôt
+
+```
+spoc-entrepreneuriat/
+├── README.md              ce fichier
+├── modules/
+│   ├── module-1.md ... module-6.md
+├── evaluation.md          modalités, pondération, grille sur 6 critères
+├── ressources.md          médiathèque vidéo, intégration, livres, outils, institutions
+└── guide-enseignant.md    calendrier sur 4 semaines, conseils, SAÉ, portfolio, accessibilité
+```
+
+## Ancrage dans le programme national
+
+### Ressource R6.01 « Initiation à l'entrepreneuriat »
+
+Le SPOC implémente la ressource **R6.01** du programme national du BUT Informatique (arrêté du 15 avril 2022, BO spécial n° 4 du 26 mai 2022, annexe 15 ; version mise à jour publiée par le MESR en 2023).
+
+Dans la version mise à jour du PN, la fiche R6.01 des parcours A et C indique :
+
+- **Compétence ciblée** : C6, « Travailler dans une équipe informatique » (acquérir, développer et exploiter les aptitudes nécessaires pour travailler efficacement dans une équipe informatique).
+- **Apprentissages critiques** : AC36.01 (organiser et partager une veille technologique et informationnelle), AC36.02 (identifier les enjeux de l'économie de l'innovation numérique), AC36.03 (guider la conduite du changement informatique au sein d'une organisation).
+- **Mots-clés** : jeu et simulation d'entreprise, créativité, innovation, stratégie, statut juridique, plan de financement.
+- **Volume** : 8 h définies nationalement (le reste relève de l'adaptation locale).
+
+### Les trois axes de la ressource et leur couverture
+
+| Axe | Modules | Ce qui est produit |
+|---|---|---|
+| Démarche entrepreneuriale et diagnostic | 1, 2 | Carte de l'écosystème, diagnostic du problème, validation |
+| Positionnement et potentiel commercial | 2, 3, 6 | Persona, proposition de valeur, concurrence, go-to-market |
+| Business plan et business model | 3, 5 | BMC, modèles de revenus, CAC/LTV, budget 12 mois, financement |
+
+### Couverture des apprentissages critiques et des mots-clés
+
+| Élément du PN | Où il est travaillé |
+|---|---|
+| AC36.01 veille | Module 1 (cartographie de l'écosystème), module 2 (analyse d'avis de concurrents) |
+| AC36.02 économie de l'innovation numérique | Modules 1, 3 (modèles de revenus du numérique), 5 (financement de l'innovation) |
+| AC36.03 conduite du changement | Module 6 (go-to-market : faire adopter un outil par les premiers clients, souvent des organisations) |
+| Créativité, innovation | Modules 2 et 4 |
+| Stratégie | Modules 3 et 6 |
+| Statut juridique, plan de financement | Module 5 |
+| Jeu et simulation d'entreprise | Le projet fil rouge joue ce rôle de simulation (voir le guide enseignant pour un complément ludique facultatif) |
+
+### Articulation avec les autres ressources
+
+- **R6.02 « Droit du numérique et de la propriété intellectuelle »** : peut être mutualisée avec le module 5 (PI du logiciel, RGPD dès la conception).
+- **R6.04 « Projet personnel et professionnel »** et le **portfolio** se nourrissent des modules 1 (profil de l'entrepreneur tech, écosystème) et 6 (pitch, projection dans un lancement pendant ou après les études).
+- **Prérequis naturels** :
+  - R1.08 « Introduction à la gestion des organisations »
+  - R1.09 « Introduction à l'économie durable et numérique »
+  - R3.11 « Droit des contrats et du numérique »
+  - R5.01 « Initiation au management d'une équipe de projet informatique »
+- **SAÉ de S6** : la fiche R6.01 ne désigne aucune SAÉ. Le lien est donc un choix local : le projet fil rouge peut servir de support à une SAÉ de développement (parcours A) ou à une SAÉ données (parcours C). Voir `guide-enseignant.md`.
+
+## Public : deux parcours, un même projet
+
+Les exemples de chaque module sont déclinés pour les deux parcours.
+
+| | Parcours A | Parcours C |
+|---|---|---|
+| Type de startup typique | Application web ou mobile, SaaS, outil pour développeurs | Produit data : tableau de bord, analytics, qualité de données, open data |
+| Client typique | Grand public (B2C) ou PME (B2B) | Souvent B2B : services financiers, collectivités, PME sans data analyst |
+| MVP typique | Prototype cliquable, landing page, appli en version réduite | Rapport automatisé, tableau de bord concierge, notebook partagé |
+| Métriques typiques | Activation, rétention, conversion freemium | Fréquence de consultation du tableau de bord, fraîcheur et qualité des données |
+| Point juridique saillant | Droit d'auteur du logiciel, licences open source | RGPD (minimisation, base légale, sous-traitance), droit des bases de données |
+
+Un binôme mixte A + C est encouragé quand l'effectif le permet : il couvre naturellement le produit et la donnée.
+
+## Licence
+
+À définir par l'équipe pédagogique (suggestion : CC BY-NC-SA 4.0 pour les textes de ce dépôt). Les vidéos référencées restent la propriété de leurs auteurs : elles sont liées ou intégrées, jamais copiées (voir `ressources.md`).
