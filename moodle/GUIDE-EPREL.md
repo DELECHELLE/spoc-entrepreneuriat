@@ -11,6 +11,20 @@ Ce dossier contient tout ce qu'il faut pour monter le SPOC dans un espace de cou
 
 Temps d'installation estimé : 2 h à 2 h 30 la première fois.
 
+## État de l'installation (19 décembre 2026)
+
+Cours EPREL id 25821, « R6.01 Initiation à l'entrepreneuriat (SPOC) - BUT Info S6 parcours A et C », catégorie IUT Créteil Vitry / BUT.
+
+- [x] Étape 0 : espace de cours créé
+- [x] Sections : Vue d'ensemble + 6 modules (avec semaine) + « Évaluation finale », toutes nommées
+- [ ] Étape 3 : page du module 1 préparée mais **non enregistrée** ; pages modules 2 à 6, évaluation, ressources à créer
+- [ ] Étape 4 : import des 6 fichiers GIFT, puis 6 tests
+- [ ] Étape 2 : groupes et groupement « Binômes SPOC »
+- [ ] Étapes 5 et 6 : devoirs intermédiaires et devoir final avec grille
+- [ ] Étapes 7 à 9 : carnet de notes, calendrier, vue étudiant
+
+Ordre conseillé pour finir : étape 3, étape 4, étape 2, étapes 5 et 6, puis 7 à 9 (environ 1 h 30).
+
 > Les noms de menus ci-dessous sont ceux de Moodle 4.x en français. Ils peuvent légèrement varier selon la version et le thème d'EPREL.
 
 ## Étape 0 : obtenir l'espace de cours
