@@ -25,11 +25,55 @@ Prévoir en plus, hors temps du module, 30 à 45 min de **compilation du dossier
 
 ## Capsules vidéo
 
-| # | Thème | Source proposée | Durée | Statut |
-|---|---|---|---|---|
-| 6.1 | Les 10 diapositives d'un pitch | Guy Kawasaki, « The Only Ten Slides You Need in Your Pitch » (YouTube, identifiant WqnLU-Izy9g). **En anglais** : activer les sous-titres français ou chercher une vidéo française équivalente | à vérifier | V (anglais) |
-| 6.2 | Réussir son pitch à l'oral | Vidéo française sur le pitch (PEPITE, incubateur, concours étudiant) avec exemples de pitchs de 3 min | 5-10 min | À valider |
-| 6.3 | Trouver ses premiers clients | Vidéo française sur le go-to-market ou la traction des startups | 5-10 min | À valider |
+Cliquez sur une vignette pour ouvrir la vidéo. Le code d'intégration pour la plateforme de cours (Moodle) est sous chaque vidéo YouTube.
+
+> **À faire par l'enseignant avant publication** : visionner chaque vidéo, noter sa durée exacte et vérifier qu'elle est toujours en ligne et intégrable. Ces vidéos ont été identifiées par leur titre et leur description ; elles n'ont pas encore été visionnées.
+
+### Capsule 6.1 : Les 10 diapositives d'un pitch
+
+[![The Only Ten Slides You Need in Your Pitch (Guy Kawasaki)](https://img.youtube.com/vi/WqnLU-Izy9g/mqdefault.jpg)](https://www.youtube.com/watch?v=WqnLU-Izy9g)
+
+**The Only Ten Slides You Need in Your Pitch (Guy Kawasaki)** · Guy Kawasaki · [voir sur YouTube](https://www.youtube.com/watch?v=WqnLU-Izy9g)
+
+_En anglais : activer les sous-titres traduits en français._
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/WqnLU-Izy9g" title="The Only Ten Slides You Need in Your Pitch (Guy Kawasaki)" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 6.2 : Pitcher son projet en 1, 2, 3 ou 5 minutes
+
+[![Comment bien pitcher son idée de startup](https://img.youtube.com/vi/bQ1aCjytpZI/mqdefault.jpg)](https://www.youtube.com/watch?v=bQ1aCjytpZI)
+
+**Comment bien pitcher son idée de startup** · YouTube · [voir sur YouTube](https://www.youtube.com/watch?v=bQ1aCjytpZI)
+
+_Alternative : « Les clés pour réussir son pitch : captiver et convaincre » (0sLZR8JqET0)._
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/bQ1aCjytpZI" title="Comment bien pitcher son idée de startup" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 6.3 : Trouver ses premiers clients
+
+[![Comment acquérir ses premiers clients ?](https://img.youtube.com/vi/YZB-8Xh4G_4/mqdefault.jpg)](https://www.youtube.com/watch?v=YZB-8Xh4G_4)
+
+**Comment acquérir ses premiers clients ?** · Témoignage de Sébastien Lissare, cofondateur de CogEngines · [voir sur YouTube](https://www.youtube.com/watch?v=YZB-8Xh4G_4)
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/YZB-8Xh4G_4" title="Comment acquérir ses premiers clients ?" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
 
 ## Fiche synthèse
 

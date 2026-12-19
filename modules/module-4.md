@@ -25,12 +25,69 @@ Ce module est celui où les étudiants de BUT 3 sont le plus à l'aise : ils con
 
 ## Capsules vidéo
 
-| # | Thème | Source proposée | Durée | Statut |
-|---|---|---|---|---|
-| 4.1 | Qu'est-ce qu'un MVP ? Les types de MVP | Chapitre OpenClassrooms « Le produit minimum viable (MVP) » (cours « Testez vos idées avec le Lean Prototyping » : Magicien d'Oz, concierge...) | 10 min de lecture | V |
-| 4.2 | Rédiger une user story et ses critères d'acceptation | Chapitre OpenClassrooms « Rédigez vos User Stories pour parler le langage du client » (cours « Pilotez vos projets de développement en mode agile ») | 10 min | V |
-| 4.3 | Prioriser avec MoSCoW | Vidéo française courte sur MoSCoW | 5 min | À valider |
-| 4.4 | North Star metric et vanity metrics | Vidéo française de product management | 5-10 min | À valider |
+Cliquez sur une vignette pour ouvrir la vidéo. Le code d'intégration pour la plateforme de cours (Moodle) est sous chaque vidéo YouTube.
+
+> **À faire par l'enseignant avant publication** : visionner chaque vidéo, noter sa durée exacte et vérifier qu'elle est toujours en ligne et intégrable. Ces vidéos ont été identifiées par leur titre et leur description ; elles n'ont pas encore été visionnées.
+
+### Capsule 4.1 : Qu'est-ce qu'un MVP ?
+
+[![MVP : lance ton produit en 2 semaines au lieu de 6 mois](https://img.youtube.com/vi/C0L2esDlJk0/mqdefault.jpg)](https://www.youtube.com/watch?v=C0L2esDlJk0)
+
+**MVP : lance ton produit en 2 semaines au lieu de 6 mois** · YouTube · [voir sur YouTube](https://www.youtube.com/watch?v=C0L2esDlJk0)
+
+_À compléter par le chapitre OpenClassrooms sur les types de MVP (lien dans ressources.md)._
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/C0L2esDlJk0" title="MVP : lance ton produit en 2 semaines au lieu de 6 mois" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 4.2 : Rédiger des user stories
+
+[![User stories : comment les créer (La Minute Agile Scrum #41)](https://img.youtube.com/vi/552ktnzHaDg/mqdefault.jpg)](https://www.youtube.com/watch?v=552ktnzHaDg)
+
+**User stories : comment les créer (La Minute Agile Scrum #41)** · La Minute Agile Scrum · [voir sur YouTube](https://www.youtube.com/watch?v=552ktnzHaDg)
+
+_Format court. Critères d'acceptation : chapitre OpenClassrooms (lien dans ressources.md)._
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/552ktnzHaDg" title="User stories : comment les créer (La Minute Agile Scrum #41)" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 4.3 : Prioriser avec MoSCoW
+
+[![Prioriser avec la méthode MoSCoW](https://img.youtube.com/vi/VHCanLQqj-I/mqdefault.jpg)](https://www.youtube.com/watch?v=VHCanLQqj-I)
+
+**Prioriser avec la méthode MoSCoW** · YouTube · [voir sur YouTube](https://www.youtube.com/watch?v=VHCanLQqj-I)
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/VHCanLQqj-I" title="Prioriser avec la méthode MoSCoW" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 4.4 : La North Star Metric
+
+[![Piloter l'entreprise avec la North Star Metric (Isabelle Barth)](https://img.youtube.com/vi/oVQLty1nH0o/mqdefault.jpg)](https://www.youtube.com/watch?v=oVQLty1nH0o)
+
+**Piloter l'entreprise avec la North Star Metric (Isabelle Barth)** · Xerfi Canal · [voir sur YouTube](https://www.youtube.com/watch?v=oVQLty1nH0o)
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/oVQLty1nH0o" title="Piloter l'entreprise avec la North Star Metric (Isabelle Barth)" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
 
 ## Fiche synthèse
 

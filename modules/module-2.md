@@ -25,11 +25,63 @@
 
 ## Capsules vidéo
 
-| # | Thème | Source proposée | Durée visée | Statut |
-|---|---|---|---|---|
-| 2.1 | Tomber amoureux du problème, pas de la solution | Vidéo française sur la validation de problème / « problem-solution fit » (chaîne d'incubateur ou d'école) | 5-8 min | À valider |
-| 2.2 | Construire un persona | Vidéo française sur le persona marketing ou UX, avec exemple B2B | 5-10 min | À valider |
-| 2.3 | Tester une idée sans coder | Cours OpenClassrooms « Testez vos idées avec le Lean Prototyping » : chapitre sur le cycle d'apprentissage (support texte, utilisable comme capsule de lecture) | 10 min | V |
+Cliquez sur une vignette pour ouvrir la vidéo. Le code d'intégration pour la plateforme de cours (Moodle) est sous chaque vidéo YouTube.
+
+> **À faire par l'enseignant avant publication** : visionner chaque vidéo, noter sa durée exacte et vérifier qu'elle est toujours en ligne et intégrable. Ces vidéos ont été identifiées par leur titre et leur description ; elles n'ont pas encore été visionnées.
+
+### Capsule 2.1 : Valider le problème avant la solution
+
+[![Comment valider votre idée d'entreprise ? (méthode du Mom Test)](https://img.youtube.com/vi/lT5sMEjltR8/mqdefault.jpg)](https://www.youtube.com/watch?v=lT5sMEjltR8)
+
+**Comment valider votre idée d'entreprise ? (méthode du Mom Test)** · Marché Parlé, avec Nicolas Streel · [voir sur YouTube](https://www.youtube.com/watch?v=lT5sMEjltR8)
+
+_Directement lié aux règles de questionnement du module._
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/lT5sMEjltR8" title="Comment valider votre idée d'entreprise ? (méthode du Mom Test)" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 2.2 : Construire un persona
+
+[![Un persona, c'est quoi ? 1 minute pour comprendre](https://img.youtube.com/vi/svyEOoybMAw/mqdefault.jpg)](https://www.youtube.com/watch?v=svyEOoybMAw)
+
+**Un persona, c'est quoi ? 1 minute pour comprendre** · YouTube · [voir sur YouTube](https://www.youtube.com/watch?v=svyEOoybMAw)
+
+_Très courte : la compléter par la suivante._
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/svyEOoybMAw" title="Un persona, c'est quoi ? 1 minute pour comprendre" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 2.2 bis : Persona : la méthode
+
+[![Créer un bon persona marketing](https://img.youtube.com/vi/ZvwLkp7pxgM/mqdefault.jpg)](https://www.youtube.com/watch?v=ZvwLkp7pxgM)
+
+**Créer un bon persona marketing** · LiveMentor · [voir sur YouTube](https://www.youtube.com/watch?v=ZvwLkp7pxgM)
+
+_Longue : regarder de 00:31 à 08:17 (pourquoi et méthode), selon le sommaire de la vidéo._
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ZvwLkp7pxgM" title="Créer un bon persona marketing" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 2.3 : Tester une idée sans coder
+
+**Testez vos idées avec le Lean Prototyping, chapitre « Découvrez le cycle d'apprentissage lean »** · OpenClassrooms · [ouvrir la ressource](https://openclassrooms.com/fr/courses/4781491-testez-vos-idees-avec-le-lean-prototyping)
+
+_Support texte (lecture de 10 min)._
 
 ## Fiche synthèse
 

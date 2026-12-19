@@ -23,14 +23,53 @@
 
 ## Capsules vidéo
 
-Les liens sont détaillés et commentés dans [`ressources.md`](../ressources.md). Statut : **V** = source vérifiée, **À valider** = piste à confirmer par l'enseignant avant publication.
+Cliquez sur une vignette pour ouvrir la vidéo. Le code d'intégration pour la plateforme de cours (Moodle) est sous chaque vidéo YouTube.
 
-| # | Thème | Source proposée | Durée visée | Statut |
-|---|---|---|---|---|
-| 1.1 | Les mythes de l'entrepreneur | MOOC « Effectuation : l'entrepreneuriat pour tous » (Philippe Silberzahn, emlyon, Coursera), semaine 1 « Les mythes de l'entrepreneuriat » : choisir 1 vidéo | 8-10 min | V (accès gratuit en mode auditeur, lien et non intégration) |
-| 1.2 | Startup vs entreprise classique, scale-up | Rechercher une vidéo française récente « startup vs PME », de préférence d'un acteur public (Bpifrance, Mission French Tech) | 5-8 min | À valider |
-| 1.3 | Se faire accompagner : réseaux, incubateurs, Bpifrance | Tutoriels vidéo Bpifrance Création (série d'environ 1 min 30 par vidéo, playlist YouTube de Bpifrance) : enchaîner 3 à 4 tutoriels | 5-6 min cumulés | V |
-| 1.4 | Le statut étudiant-entrepreneur | Vidéo de présentation du SNEE/PEPITE (site etudiant.gouv.fr ou PEPITE 3EF de l'UPEC) | 3-6 min | À valider |
+> **À faire par l'enseignant avant publication** : visionner chaque vidéo, noter sa durée exacte et vérifier qu'elle est toujours en ligne et intégrable. Ces vidéos ont été identifiées par leur titre et leur description ; elles n'ont pas encore été visionnées.
+
+### Capsule 1.1 : Les mythes de l'entrepreneur
+
+**MOOC « Effectuation : l'entrepreneuriat pour tous », semaine 1 (Philippe Silberzahn, emlyon)** · Coursera · [ouvrir la ressource](https://www.coursera.org/learn/effectuation)
+
+_Accès gratuit en mode auditeur. Non intégrable : lien seulement._
+
+### Capsule 1.2 : Startup ou PME : la différence
+
+[![La différence entre une Startup et une PME](https://img.youtube.com/vi/fnntivXdKKM/mqdefault.jpg)](https://www.youtube.com/watch?v=fnntivXdKKM)
+
+**La différence entre une Startup et une PME** · YouTube · [voir sur YouTube](https://www.youtube.com/watch?v=fnntivXdKKM)
+
+_Publiée en 2026._
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/fnntivXdKKM" title="La différence entre une Startup et une PME" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 1.3 : Se faire accompagner
+
+**Tutoriels vidéo Bpifrance Création (environ 1 min 30 chacun) : en enchaîner 3 ou 4** · Bpifrance Création · [ouvrir la ressource](https://bpifrance-creation.fr)
+
+_Aussi en playlist sur la chaîne YouTube de Bpifrance._
+
+### Capsule 1.4 : Le statut étudiant-entrepreneur et le PEPITE
+
+[![Le Pépite des Pays de la Loire, c'est quoi ?](https://img.youtube.com/vi/H13VLkUek2g/mqdefault.jpg)](https://www.youtube.com/watch?v=H13VLkUek2g)
+
+**Le Pépite des Pays de la Loire, c'est quoi ?** · Pépite Pays de la Loire · [voir sur YouTube](https://www.youtube.com/watch?v=H13VLkUek2g)
+
+_Présente le programme et le SNEE ; transposable au PEPITE 3EF de l'UPEC. Alternative officielle mais ancienne : « Statut National Etudiant Entrepreneur », Pépite France (cHVbdOde9hU)._
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/H13VLkUek2g" title="Le Pépite des Pays de la Loire, c'est quoi ?" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
 
 ## Fiche synthèse
 

@@ -24,12 +24,73 @@
 
 ## Capsules vidéo
 
-| # | Thème | Source proposée | Durée | Statut |
-|---|---|---|---|---|
-| 3.1 | Lean Startup : construire, mesurer, apprendre | Vidéo française sur le Lean Startup (Bpifrance Création, école ou incubateur). À défaut : page Bpifrance Création « Le Lean Startup » + chapitre OpenClassrooms « Découvrez le cycle d'apprentissage lean » | 5-10 min | À valider (supports texte V) |
-| 3.2 | Le Business Model Canvas avec un exemple | « Business Model Canvas avec exemple, en 10 minutes (modèle d'affaire) », chaîne Stratégemarketing, YouTube (identifiant GW8lbW1E-U8) | env. 10 min | V |
-| 3.3 | Modèles de revenus du numérique (SaaS, freemium, marketplace) | Vidéo française comparant les modèles économiques des startups | 5-10 min | À valider |
-| 3.4 | CAC et LTV | Vidéo française courte sur les métriques SaaS | 5-8 min | À valider |
+Cliquez sur une vignette pour ouvrir la vidéo. Le code d'intégration pour la plateforme de cours (Moodle) est sous chaque vidéo YouTube.
+
+> **À faire par l'enseignant avant publication** : visionner chaque vidéo, noter sa durée exacte et vérifier qu'elle est toujours en ligne et intégrable. Ces vidéos ont été identifiées par leur titre et leur description ; elles n'ont pas encore été visionnées.
+
+### Capsule 3.1 : Lean Startup : construire, mesurer, apprendre
+
+[![Lean Startup (Eric Ries) en français](https://img.youtube.com/vi/VEWiJniocDg/mqdefault.jpg)](https://www.youtube.com/watch?v=VEWiJniocDg)
+
+**Lean Startup (Eric Ries) en français** · YouTube · [voir sur YouTube](https://www.youtube.com/watch?v=VEWiJniocDg)
+
+_Animation avec un cas d'équipe. Alternative : « C'est quoi le Lean Startup ? Résumé simple et rapide » (c6sx65avzRQ)._
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/VEWiJniocDg" title="Lean Startup (Eric Ries) en français" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 3.2 : Le Business Model Canvas
+
+[![Business Model Canvas avec exemple, en 10 minutes](https://img.youtube.com/vi/GW8lbW1E-U8/mqdefault.jpg)](https://www.youtube.com/watch?v=GW8lbW1E-U8)
+
+**Business Model Canvas avec exemple, en 10 minutes** · Stratégemarketing · [voir sur YouTube](https://www.youtube.com/watch?v=GW8lbW1E-U8)
+
+_Environ 10 min._
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/GW8lbW1E-U8" title="Business Model Canvas avec exemple, en 10 minutes" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 3.3 : Le modèle freemium et ses limites
+
+[![Comprendre les défis du modèle freemium (Philippe Gattet)](https://img.youtube.com/vi/lyrRiRPKG6c/mqdefault.jpg)](https://www.youtube.com/watch?v=lyrRiRPKG6c)
+
+**Comprendre les défis du modèle freemium (Philippe Gattet)** · Xerfi Canal · [voir sur YouTube](https://www.youtube.com/watch?v=lyrRiRPKG6c)
+
+_Couvre le freemium ; les autres modèles sont dans la fiche synthèse._
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/lyrRiRPKG6c" title="Comprendre les défis du modèle freemium (Philippe Gattet)" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 3.4 : Le coût d'acquisition client (CAC)
+
+[![C'est quoi le coût d'acquisition client (CAC) et comment le réduire ?](https://img.youtube.com/vi/Rz6ZBkgYXDA/mqdefault.jpg)](https://www.youtube.com/watch?v=Rz6ZBkgYXDA)
+
+**C'est quoi le coût d'acquisition client (CAC) et comment le réduire ?** · Scale2Sell · [voir sur YouTube](https://www.youtube.com/watch?v=Rz6ZBkgYXDA)
+
+_Traite le CAC ; la LTV et le ratio sont dans la fiche synthèse._
+
+<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Rz6ZBkgYXDA" title="C'est quoi le coût d'acquisition client (CAC) et comment le réduire ?" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+</details>
 
 ## Fiche synthèse
 

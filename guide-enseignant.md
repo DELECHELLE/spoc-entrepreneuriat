@@ -139,7 +139,7 @@ La fiche R6.01 cite « jeu et simulation d'entreprise ». Le projet fil rouge en
 - **Vidéos** : privilégier des vidéos sous-titrées ; à défaut, fournir sous chaque vidéo le résumé de 5 lignes et, si possible, une transcription.
 - **Textes** : Markdown structuré (titres hiérarchisés, tableaux avec en-têtes) : lisible par les lecteurs d'écran.
 - **Images** (canevas, cartes) : texte alternatif ; toujours proposer une version tableau du BMC.
-- **Couleurs** : ne jamais porter une information par la couleur seule (statuts V / À valider écrits en toutes lettres).
+- **Couleurs** : ne jamais porter une information par la couleur seule.
 - **Quiz** : sans limite de temps, ou avec temps majoré automatiquement pour les étudiants bénéficiant d'aménagements.
 
 ### Évaluation

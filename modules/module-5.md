@@ -23,14 +23,31 @@
 
 ## Capsules vidéo
 
-| # | Thème | Source proposée | Durée | Statut |
-|---|---|---|---|---|
-| 5.1 | Financer son projet, éviter les erreurs du business plan | Bpifrance Création, podcast vidéo « Financer son entreprise : les erreurs à éviter dans votre business plan » : extrait choisi | 8-10 min (extrait) | V |
-| 5.2 | Choisir sa structure juridique | Bpifrance Création, « SASU, EURL, micro-entreprise : et si le statut juridique n'était pas la bonne question ? » : extrait | 8-10 min (extrait) | V |
-| 5.3 | Propriété intellectuelle | Bpifrance Création, vidéo « Les 6 choses à savoir sur la propriété intellectuelle » | durée à vérifier | V |
-| 5.4 | RGPD : notions clés | CNIL, MOOC « L'Atelier RGPD », module 1 « Le RGPD et ses notions clés » : une séquence vidéo | 5-10 min | V |
+Cliquez sur une vignette pour ouvrir la vidéo. Le code d'intégration pour la plateforme de cours (Moodle) est sous chaque vidéo YouTube.
 
-Les podcasts vidéo Bpifrance sont longs : indiquez aux étudiants les minutes à regarder (minutage à relever par l'enseignant).
+> **À faire par l'enseignant avant publication** : visionner chaque vidéo, noter sa durée exacte et vérifier qu'elle est toujours en ligne et intégrable. Ces vidéos ont été identifiées par leur titre et leur description ; elles n'ont pas encore été visionnées.
+
+### Capsule 5.1 : Financer son projet
+
+**Financer son entreprise : les erreurs à éviter dans votre business plan (podcast vidéo)** · Bpifrance Création · [ouvrir la ressource](https://bpifrance-creation.fr/entrepreneur/videos/financer-son-entreprise-erreurs-a-eviter-votre-business-plan)
+
+_Long : extrait à minuter par l'enseignant._
+
+### Capsule 5.2 : Choisir sa structure juridique
+
+**SASU, EURL, micro-entreprise : et si le statut juridique n'était pas la bonne question ?** · Bpifrance Création · [ouvrir la ressource](https://bpifrance-creation.fr/entrepreneur/videos/sasu-eurl-micro-entreprise-si-statut-juridique-netait-pas-bonne-question)
+
+_Long : extrait à minuter._
+
+### Capsule 5.3 : Propriété intellectuelle
+
+**Les 6 choses à savoir sur la propriété intellectuelle** · Bpifrance Création · [ouvrir la ressource](https://bpifrance-creation.fr/entrepreneur/videos/6-choses-a-savoir-propriete-intellectuelle)
+
+### Capsule 5.4 : RGPD : notions clés
+
+**MOOC « L'Atelier RGPD », module 1 « Le RGPD et ses notions clés »** · CNIL · [ouvrir la ressource](https://www.cnil.fr/fr/comprendre-le-rgpd/le-mooc-de-la-cnil)
+
+_Gratuit, attestation possible. Non intégrable : lien seulement._
 
 ## Fiche synthèse
 
