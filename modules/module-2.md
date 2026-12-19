@@ -25,63 +25,89 @@
 
 ## Capsules vidéo
 
-Cliquez sur une vignette pour ouvrir la vidéo. Le code d'intégration pour la plateforme de cours (Moodle) est sous chaque vidéo YouTube.
+Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 2026), sauf mention contraire. Cliquez sur une vignette pour ouvrir la vidéo ; le code d'intégration pour EPREL (Moodle) est sous chaque vidéo.
 
-> **À faire par l'enseignant avant publication** : visionner chaque vidéo, noter sa durée exacte et vérifier qu'elle est toujours en ligne et intégrable. Ces vidéos ont été identifiées par leur titre et leur description ; elles n'ont pas encore été visionnées.
+### Capsule 2.1 : Évaluer et confronter son idée au marché
 
-### Capsule 2.1 : Valider le problème avant la solution
+[![Comment évaluer une idée ?](https://img.youtube.com/vi/8umBd17lIjk/mqdefault.jpg)](https://www.youtube.com/watch?v=8umBd17lIjk)
 
-[![Comment valider votre idée d'entreprise ? (méthode du Mom Test)](https://img.youtube.com/vi/lT5sMEjltR8/mqdefault.jpg)](https://www.youtube.com/watch?v=lT5sMEjltR8)
+**Comment évaluer une idée ?** · Bpifrance (Les Tutos Créa) · 1:12 · [voir sur YouTube](https://www.youtube.com/watch?v=8umBd17lIjk)
 
-**Comment valider votre idée d'entreprise ? (méthode du Mom Test)** · Marché Parlé, avec Nicolas Streel · [voir sur YouTube](https://www.youtube.com/watch?v=lT5sMEjltR8)
-
-_Directement lié aux règles de questionnement du module._
-
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/lT5sMEjltR8" title="Comment valider votre idée d'entreprise ? (méthode du Mom Test)" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/8umBd17lIjk" title="Comment évaluer une idée ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
+
+[![Comment confronter l'idée au marché ?](https://img.youtube.com/vi/sw6p0ehBPBo/mqdefault.jpg)](https://www.youtube.com/watch?v=sw6p0ehBPBo)
+
+**Comment confronter l'idée au marché ?** · Bpifrance (Les Tutos Créa) · 1:39 · [voir sur YouTube](https://www.youtube.com/watch?v=sw6p0ehBPBo)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/sw6p0ehBPBo" title="Comment confronter l'idée au marché ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+> Pour aller plus loin (17 min) : « Comment valider votre idée d'entreprise ? » (méthode du Mom Test), Marché Parlé, https://www.youtube.com/watch?v=lT5sMEjltR8
 
 ### Capsule 2.2 : Construire un persona
 
-[![Un persona, c'est quoi ? 1 minute pour comprendre](https://img.youtube.com/vi/svyEOoybMAw/mqdefault.jpg)](https://www.youtube.com/watch?v=svyEOoybMAw)
+[![Comment créer un persona client qui fonctionne ?](https://img.youtube.com/vi/L6qLCxb91x4/mqdefault.jpg)](https://www.youtube.com/watch?v=L6qLCxb91x4)
 
-**Un persona, c'est quoi ? 1 minute pour comprendre** · YouTube · [voir sur YouTube](https://www.youtube.com/watch?v=svyEOoybMAw)
+**Comment créer un persona client qui fonctionne ?** · HubSpot France · 8:10 · [voir sur YouTube](https://www.youtube.com/watch?v=L6qLCxb91x4)
 
-_Très courte : la compléter par la suivante._
-
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/svyEOoybMAw" title="Un persona, c'est quoi ? 1 minute pour comprendre" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/L6qLCxb91x4" title="Comment créer un persona client qui fonctionne ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
-### Capsule 2.2 bis : Persona : la méthode
+[![Comment créer un profil par client cible ?](https://img.youtube.com/vi/c0gBsJcFtZ0/mqdefault.jpg)](https://www.youtube.com/watch?v=c0gBsJcFtZ0)
 
-[![Créer un bon persona marketing](https://img.youtube.com/vi/ZvwLkp7pxgM/mqdefault.jpg)](https://www.youtube.com/watch?v=ZvwLkp7pxgM)
+**Comment créer un profil par client cible ?** · Bpifrance (Les Tutos Créa) · 1:45 · [voir sur YouTube](https://www.youtube.com/watch?v=c0gBsJcFtZ0)
 
-**Créer un bon persona marketing** · LiveMentor · [voir sur YouTube](https://www.youtube.com/watch?v=ZvwLkp7pxgM)
-
-_Longue : regarder de 00:31 à 08:17 (pourquoi et méthode), selon le sommaire de la vidéo._
-
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ZvwLkp7pxgM" title="Créer un bon persona marketing" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/c0gBsJcFtZ0" title="Comment créer un profil par client cible ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
-### Capsule 2.3 : Tester une idée sans coder
+### Capsule 2.3 : Identifier ses clients et ses concurrents
 
-**Testez vos idées avec le Lean Prototyping, chapitre « Découvrez le cycle d'apprentissage lean »** · OpenClassrooms · [ouvrir la ressource](https://openclassrooms.com/fr/courses/4781491-testez-vos-idees-avec-le-lean-prototyping)
+[![Comment identifier les clients cibles ?](https://img.youtube.com/vi/iRx3_7J02I4/mqdefault.jpg)](https://www.youtube.com/watch?v=iRx3_7J02I4)
 
-_Support texte (lecture de 10 min)._
+**Comment identifier les clients cibles ?** · Bpifrance (Les Tutos Créa) · 1:35 · [voir sur YouTube](https://www.youtube.com/watch?v=iRx3_7J02I4)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/iRx3_7J02I4" title="Comment identifier les clients cibles ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+[![Comment analyser ses principaux concurrents ?](https://img.youtube.com/vi/DnlZS0xmnus/mqdefault.jpg)](https://www.youtube.com/watch?v=DnlZS0xmnus)
+
+**Comment analyser ses principaux concurrents ?** · Bpifrance (Les Tutos Créa) · 1:51 · [voir sur YouTube](https://www.youtube.com/watch?v=DnlZS0xmnus)
+
+_Utile pour la méthode « analyse d'avis négatifs de concurrents »._
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/DnlZS0xmnus" title="Comment analyser ses principaux concurrents ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
 
 ## Fiche synthèse
 

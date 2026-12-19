@@ -23,31 +23,103 @@
 
 ## Capsules vidéo
 
-Cliquez sur une vignette pour ouvrir la vidéo. Le code d'intégration pour la plateforme de cours (Moodle) est sous chaque vidéo YouTube.
-
-> **À faire par l'enseignant avant publication** : visionner chaque vidéo, noter sa durée exacte et vérifier qu'elle est toujours en ligne et intégrable. Ces vidéos ont été identifiées par leur titre et leur description ; elles n'ont pas encore été visionnées.
+Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 2026), sauf mention contraire. Cliquez sur une vignette pour ouvrir la vidéo ; le code d'intégration pour EPREL (Moodle) est sous chaque vidéo.
 
 ### Capsule 5.1 : Financer son projet
 
-**Financer son entreprise : les erreurs à éviter dans votre business plan (podcast vidéo)** · Bpifrance Création · [ouvrir la ressource](https://bpifrance-creation.fr/entrepreneur/videos/financer-son-entreprise-erreurs-a-eviter-votre-business-plan)
+[![Comment réaliser le plan de financement initial ?](https://img.youtube.com/vi/dTd7CFxIE3U/mqdefault.jpg)](https://www.youtube.com/watch?v=dTd7CFxIE3U)
 
-_Long : extrait à minuter par l'enseignant._
+**Comment réaliser le plan de financement initial ?** · Bpifrance (Les Tutos Créa) · 1:28 · [voir sur YouTube](https://www.youtube.com/watch?v=dTd7CFxIE3U)
 
-### Capsule 5.2 : Choisir sa structure juridique
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
-**SASU, EURL, micro-entreprise : et si le statut juridique n'était pas la bonne question ?** · Bpifrance Création · [ouvrir la ressource](https://bpifrance-creation.fr/entrepreneur/videos/sasu-eurl-micro-entreprise-si-statut-juridique-netait-pas-bonne-question)
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/dTd7CFxIE3U" title="Comment réaliser le plan de financement initial ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
 
-_Long : extrait à minuter._
+</details>
+
+[![Comment établir le plan de trésorerie mensuel ?](https://img.youtube.com/vi/WRDAiaHaIt4/mqdefault.jpg)](https://www.youtube.com/watch?v=WRDAiaHaIt4)
+
+**Comment établir le plan de trésorerie mensuel ?** · Bpifrance (Les Tutos Créa) · 1:55 · [voir sur YouTube](https://www.youtube.com/watch?v=WRDAiaHaIt4)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/WRDAiaHaIt4" title="Comment établir le plan de trésorerie mensuel ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+[![Identifier les solutions de financement](https://img.youtube.com/vi/AmlYtSCIUbU/mqdefault.jpg)](https://www.youtube.com/watch?v=AmlYtSCIUbU)
+
+**Identifier les solutions de financement** · Bpifrance (Les Tutos Créa) · 1:25 · [voir sur YouTube](https://www.youtube.com/watch?v=AmlYtSCIUbU)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/AmlYtSCIUbU" title="Identifier les solutions de financement" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 5.2 : Statut juridique et associés
+
+[![Quelle structure juridique choisir ?](https://img.youtube.com/vi/SyOxWKvFW1w/mqdefault.jpg)](https://www.youtube.com/watch?v=SyOxWKvFW1w)
+
+**Quelle structure juridique choisir ?** · Bpifrance (Les Tutos Créa) · 1:45 · [voir sur YouTube](https://www.youtube.com/watch?v=SyOxWKvFW1w)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/SyOxWKvFW1w" title="Quelle structure juridique choisir ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+[![Définir le rôle de chacun dans un projet à plusieurs](https://img.youtube.com/vi/mrRaQssHSdA/mqdefault.jpg)](https://www.youtube.com/watch?v=mrRaQssHSdA)
+
+**Définir le rôle de chacun dans un projet à plusieurs** · Bpifrance (Les Tutos Créa) · 1:30 · [voir sur YouTube](https://www.youtube.com/watch?v=mrRaQssHSdA)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/mrRaQssHSdA" title="Définir le rôle de chacun dans un projet à plusieurs" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
 
 ### Capsule 5.3 : Propriété intellectuelle
 
-**Les 6 choses à savoir sur la propriété intellectuelle** · Bpifrance Création · [ouvrir la ressource](https://bpifrance-creation.fr/entrepreneur/videos/6-choses-a-savoir-propriete-intellectuelle)
+[![Quels éléments du projet peuvent juridiquement être protégés ?](https://img.youtube.com/vi/L3-axa_nPhA/mqdefault.jpg)](https://www.youtube.com/watch?v=L3-axa_nPhA)
+
+**Quels éléments du projet peuvent juridiquement être protégés ?** · Bpifrance (Les Tutos Créa) · 1:17 · [voir sur YouTube](https://www.youtube.com/watch?v=L3-axa_nPhA)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/L3-axa_nPhA" title="Quels éléments du projet peuvent juridiquement être protégés ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+[![Quels éléments protéger pour sécuriser son projet ?](https://img.youtube.com/vi/STS45_y8X7E/mqdefault.jpg)](https://www.youtube.com/watch?v=STS45_y8X7E)
+
+**Quels éléments protéger pour sécuriser son projet ?** · Bpifrance (Les Tutos Créa) · 1:20 · [voir sur YouTube](https://www.youtube.com/watch?v=STS45_y8X7E)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/STS45_y8X7E" title="Quels éléments protéger pour sécuriser son projet ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
 
 ### Capsule 5.4 : RGPD : notions clés
 
-**MOOC « L'Atelier RGPD », module 1 « Le RGPD et ses notions clés »** · CNIL · [ouvrir la ressource](https://www.cnil.fr/fr/comprendre-le-rgpd/le-mooc-de-la-cnil)
+**MOOC « L'Atelier RGPD », module 1 « Le RGPD et ses notions clés »** · CNIL · 10 min (une séquence) · [ouvrir la ressource](https://www.cnil.fr/fr/comprendre-le-rgpd/le-mooc-de-la-cnil)
 
-_Gratuit, attestation possible. Non intégrable : lien seulement._
+_Non intégrable : lien seulement._
 
 ## Fiche synthèse
 

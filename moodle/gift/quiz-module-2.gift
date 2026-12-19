@@ -1,0 +1,72 @@
+// SPOC Initiation à l'entrepreneuriat - Module 2 : De l'idée à l'opportunité
+$CATEGORY: $course$/SPOC entrepreneuriat/Module 2
+
+::M2-Q01::« Nous allons créer une application qui utilise la blockchain pour les étudiants. » Quel est le principal défaut de ce point de départ ? {
+	~La blockchain est illégale en France#Non. Solution en quête d'un problème \: la technologie précède le besoin.
+	=Il part d'une technologie et non d'un problème identifié#Exact. Solution en quête d'un problème \: la technologie précède le besoin.
+	~Les étudiants n'utilisent pas d'applications#Non. Solution en quête d'un problème \: la technologie précède le besoin.
+	~Il est trop précis#Non. Solution en quête d'un problème \: la technologie précède le besoin.
+}
+
+::M2-Q02::Laquelle de ces questions est la mieux formulée pour valider un problème ? {
+	~« Utiliseriez-vous une application qui fait X ? »#Non. Question sur un fait passé, sans présenter la solution.
+	~« Combien paieriez-vous pour notre solution ? »#Non. Question sur un fait passé, sans présenter la solution.
+	=« Racontez-moi la dernière fois où vous avez dû faire X. Comment vous y êtes-vous pris ? »#Exact. Question sur un fait passé, sans présenter la solution.
+	~« Vous trouvez que c'est une bonne idée ? »#Non. Question sur un fait passé, sans présenter la solution.
+}
+
+::M2-Q03::Dans un problem statement, l'« alternative actuelle » sert à \: {
+	~montrer que le marché est vide#Non. L'alternative est le vrai concurrent \: souvent un tableur ou « ne rien faire ».
+	=décrire comment la cible se débrouille aujourd'hui, et donc ce contre quoi la solution sera comparée#Exact. L'alternative est le vrai concurrent \: souvent un tableur ou « ne rien faire ».
+	~citer les concurrents à attaquer#Non. L'alternative est le vrai concurrent \: souvent un tableur ou « ne rien faire ».
+	~remplir le business plan#Non. L'alternative est le vrai concurrent \: souvent un tableur ou « ne rien faire ».
+}
+
+::M2-Q04::Un persona est \: {
+	~un client réel interviewé#Non. Fictif, mais fondé sur des données.
+	~une moyenne statistique de la population française#Non. Fictif, mais fondé sur des données.
+	=un portrait fictif fondé sur des données, qui représente un segment de clients#Exact. Fictif, mais fondé sur des données.
+	~le nom commercial du produit#Non. Fictif, mais fondé sur des données.
+}
+
+::M2-Q05::En B2B, pour un logiciel de gestion de stocks, qui est typiquement l'acheteur ? {
+	~Le magasinier qui saisit les mouvements#Non. L'acheteur détient le budget ; l'utilisateur, l'usage.
+	=Le directeur ou responsable qui signe le budget#Exact. L'acheteur détient le budget ; l'utilisateur, l'usage.
+	~Le développeur du logiciel#Non. L'acheteur détient le budget ; l'utilisateur, l'usage.
+	~Le client final du magasin#Non. L'acheteur détient le budget ; l'utilisateur, l'usage.
+}
+
+::M2-Q06::Parmi ces signaux, lequel indique le mieux une vraie douleur ? {
+	~Les personnes disent que l'idée est « sympa »#Non. Une solution bricolée prouve qu'on a déjà investi du temps pour résoudre le problème.
+	=Les personnes ont déjà bricolé une solution (tableur, macro, groupe WhatsApp)#Exact. Une solution bricolée prouve qu'on a déjà investi du temps pour résoudre le problème.
+	~Le problème arrive une fois par an#Non. Une solution bricolée prouve qu'on a déjà investi du temps pour résoudre le problème.
+	~Vos amis promettent de télécharger l'appli#Non. Une solution bricolée prouve qu'on a déjà investi du temps pour résoudre le problème.
+}
+
+::M2-Q07::Avec la méthode « questionnaire en ligne », le minimum exigé dans ce SPOC est \: {
+	~5 réponses#Non. 10 réponses minimum.
+	=10 réponses#Exact. 10 réponses minimum.
+	~50 réponses#Non. 10 réponses minimum.
+	~100 réponses#Non. 10 réponses minimum.
+}
+
+::M2-Q08::Pourquoi faut-il se méfier des réponses de son cercle immédiat ? {
+	~Parce qu'elles sont illégales à utiliser#Non. Biais de complaisance.
+	=Parce que les proches ont tendance à être polis et encourageants plutôt qu'honnêtes#Exact. Biais de complaisance.
+	~Parce qu'ils ne connaissent rien au numérique#Non. Biais de complaisance.
+	~Il ne faut pas s'en méfier#Non. Biais de complaisance.
+}
+
+::M2-Q09::Votre questionnaire demande l'adresse mail des répondants « au cas où ». Qu'en dire au regard du RGPD ? {
+	~C'est obligatoire#Non. Minimisation \: ne collecter que le nécessaire.
+	=C'est contraire au principe de minimisation si ce n'est pas nécessaire à la finalité#Exact. Minimisation \: ne collecter que le nécessaire.
+	~C'est sans importance pour un projet étudiant#Non. Minimisation \: ne collecter que le nécessaire.
+	~Il faut aussi demander le numéro de téléphone#Non. Minimisation \: ne collecter que le nécessaire.
+}
+
+::M2-Q10::Votre validation infirme le problème. Que faites-vous ? {
+	~Vous masquez les résultats dans le dossier#Non. La note porte sur la démarche ; chercher des réponses positives à tout prix est un biais de confirmation.
+	=Vous documentez l'apprentissage et ajustez le problème ou la cible (pivot)#Exact. La note porte sur la démarche ; chercher des réponses positives à tout prix est un biais de confirmation.
+	~Vous abandonnez le SPOC#Non. La note porte sur la démarche ; chercher des réponses positives à tout prix est un biais de confirmation.
+	~Vous refaites le questionnaire auprès d'autres amis jusqu'à obtenir des réponses positives#Non. La note porte sur la démarche ; chercher des réponses positives à tout prix est un biais de confirmation.
+}

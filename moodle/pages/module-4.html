@@ -1,0 +1,211 @@
+<h1 id="module-4--le-mvp-et-le-développement-produit">Module 4 : Le MVP et le développement produit</h1>
+<p><strong>Durée : 2 h 30</strong> · Semaine 3 · Axe R6.01 : positionnement et potentiel commercial (traduction en produit)</p>
+<h2 id="objectifs-pédagogiques">Objectifs pédagogiques</h2>
+<p>À la fin du module, l'étudiant est capable de :</p>
+<ol type="1">
+<li>Distinguer quatre types de MVP (landing page, concierge, Wizard of Oz, prototype) et choisir celui qui teste le mieux une hypothèse donnée.</li>
+<li>Rédiger des user stories au format « En tant que... je veux... afin de... ».</li>
+<li>Écrire des critères d'acceptation testables en Gherkin (Étant donné / Quand / Alors).</li>
+<li>Prioriser un backlog avec la méthode MoSCoW et délimiter un MVP de 5 fonctionnalités maximum.</li>
+<li>Définir des métriques produit (activation, rétention, North Star) et reconnaître les vanity metrics.</li>
+</ol>
+<h2 id="déroulé-2-h-30">Déroulé (2 h 30)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Durée</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Capsules vidéo (4)</td>
+<td>30 min</td>
+</tr>
+<tr class="even">
+<td>Lecture : fiche synthèse</td>
+<td>20 min</td>
+</tr>
+<tr class="odd">
+<td>Activité en binôme</td>
+<td>85 min</td>
+</tr>
+<tr class="even">
+<td>Quiz</td>
+<td>15 min</td>
+</tr>
+</tbody>
+</table>
+<p>Ce module est celui où les étudiants de BUT 3 sont le plus à l'aise : ils connaissent les user stories depuis les SAÉ. L'enjeu est de les relier aux <strong>hypothèses</strong> du module 3, pas de produire un cahier des charges complet.</p>
+<h2 id="capsules-vidéo">Capsules vidéo</h2>
+<p>Regardez les vidéos dans l'ordre (1 à 8 minutes chacune).</p>
+<h3 id="capsule-41--quest-ce-quun-mvp-">Capsule 4.1 : Qu'est-ce qu'un MVP ?</h3>
+<p><strong>Startup : faire son MVP en NoCode</strong> (Thibault d'Ottho, 6:00)</p>
+<p><a href="https://www.youtube.com/watch?v=iwgNFHq07Xc">https://www.youtube.com/watch?v=iwgNFHq07Xc</a></p>
+
+<blockquote>
+<p>Types de MVP (concierge, Magicien d'Oz) : chapitre OpenClassrooms dans ressources.md.</p>
+</blockquote>
+<h3 id="capsule-42--rédiger-des-user-stories">Capsule 4.2 : Rédiger des user stories</h3>
+<p><strong>User stories : la méthode INVEST + 3C en 6 minutes</strong> (La Growth Loupe, 6:26)</p>
+<p><a href="https://www.youtube.com/watch?v=xE0fWrb0ciM">https://www.youtube.com/watch?v=xE0fWrb0ciM</a></p>
+
+<h3 id="capsule-43--prioriser-avec-moscow">Capsule 4.3 : Prioriser avec MoSCoW</h3>
+<p><strong>MoSCoW : j'ai priorisé 280 projets avec 4 lettres</strong> (La Growth Loupe, 6:00)</p>
+<p><a href="https://www.youtube.com/watch?v=iBHfdh_HgZU">https://www.youtube.com/watch?v=iBHfdh_HgZU</a></p>
+
+<h3 id="capsule-44--la-north-star-metric">Capsule 4.4 : La North Star Metric</h3>
+<p><strong>Construire son NSM (North Star Metric) pour piloter l'entreprise (Laurent Florès)</strong> (Xerfi Canal, 7:39)</p>
+<p><a href="https://www.youtube.com/watch?v=l02mqVIAIYs">https://www.youtube.com/watch?v=l02mqVIAIYs</a></p>
+
+<h2 id="fiche-synthèse">Fiche synthèse</h2>
+<h3 id="les-types-de-mvp">Les types de MVP</h3>
+<p>Le MVP n'est pas une « version 1 bâclée » : c'est <strong>le moyen le moins coûteux de tester une hypothèse</strong>.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Principe</th>
+<th>Teste surtout</th>
+<th>Exemple A</th>
+<th>Exemple C</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Landing page</td>
+<td>Une page qui décrit le produit et mesure l'intérêt (inscription, précommande)</td>
+<td>Désirabilité</td>
+<td>Page « bientôt disponible » de l'appli d'échéances</td>
+<td>Page qui propose un « rapport de risque de résiliation gratuit »</td>
+</tr>
+<tr class="even">
+<td>Concierge</td>
+<td>Le service est rendu <strong>manuellement et ouvertement</strong> à quelques clients</td>
+<td>Valeur réelle du service</td>
+<td>Envoyer à la main chaque lundi un récapitulatif des échéances à 5 alternants</td>
+<td>Analyser à la main l'export Excel d'une salle et lui envoyer la liste des abonnés à risque</td>
+</tr>
+<tr class="odd">
+<td>Wizard of Oz</td>
+<td>L'utilisateur croit utiliser un produit automatique ; un humain opère en coulisse</td>
+<td>Usage et attentes</td>
+<td>Interface d'alerte dont les notifications sont déclenchées à la main</td>
+<td>Tableau de bord dont les « prédictions » sont calculées à la main dans un notebook</td>
+</tr>
+<tr class="even">
+<td>Prototype</td>
+<td>Maquette cliquable ou version réduite fonctionnelle</td>
+<td>Utilisabilité, faisabilité</td>
+<td>Maquette Figma ou Penpot</td>
+<td>Notebook partagé, tableau de bord Metabase sur données synthétiques</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Éthique du Wizard of Oz</strong> : ne jamais tromper sur ce qui engage la personne (paiement, données sensibles). Informez les testeurs à la fin du test.</p>
+<h3 id="user-stories-et-critères-dacceptation">User stories et critères d'acceptation</h3>
+<p>Format :</p>
+<blockquote>
+<p><strong>En tant que</strong> [persona], <strong>je veux</strong> [action] <strong>afin de</strong> [bénéfice].</p>
+</blockquote>
+<p>Critères INVEST : Indépendante, Négociable, de Valeur, Estimable, Suffisamment petite (Small), Testable.</p>
+<p>Critère d'acceptation en <strong>Gherkin</strong> :</p>
+<pre class="gherkin"><code>Fonctionnalité: Alerte de conflit d&#39;échéances
+
+  Scénario: Un rendu IUT tombe un jour de présence en entreprise
+    Étant donné que Léa a importé son calendrier IUT et son calendrier entreprise
+    Et qu&#39;un rendu IUT est prévu le jeudi 12 à 18 h
+    Et que Léa est en entreprise le jeudi 12
+    Quand le calendrier est synchronisé
+    Alors Léa reçoit une notification la veille à 18 h
+    Et le rendu apparaît en rouge dans la vue semaine</code></pre>
+<pre class="gherkin"><code>Fonctionnalité: Liste hebdomadaire des abonnés à risque
+
+  Scénario: Un abonné ne vient plus depuis trois semaines
+    Étant donné qu&#39;un abonné venait en moyenne deux fois par semaine
+    Et qu&#39;il n&#39;a pas badgé depuis 21 jours
+    Quand le rapport du lundi est généré
+    Alors l&#39;abonné figure dans la liste « risque élevé »
+    Et la liste indique sa date de dernière venue</code></pre>
+<h3 id="priorisation-moscow">Priorisation MoSCoW</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Catégorie</th>
+<th>Signification</th>
+<th>Règle pratique pour le MVP</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Must</strong></td>
+<td>Sans elle, le test de l'hypothèse est impossible</td>
+<td>3 à 5 fonctionnalités, pas plus</td>
+</tr>
+<tr class="even">
+<td><strong>Should</strong></td>
+<td>Importante mais contournable</td>
+<td>Après le MVP</td>
+</tr>
+<tr class="odd">
+<td><strong>Could</strong></td>
+<td>Confort</td>
+<td>Plus tard, peut-être</td>
+</tr>
+<tr class="even">
+<td><strong>Won't (this time)</strong></td>
+<td>Explicitement exclue de cette version</td>
+<td>À écrire noir sur blanc : c'est ce qui protège le périmètre</td>
+</tr>
+</tbody>
+</table>
+<h3 id="métriques-produit">Métriques produit</h3>
+<ul>
+<li><strong>Activation</strong> : part des inscrits qui vivent la première expérience de valeur (« moment aha »). Exemple A : a importé ses deux calendriers. Exemple C : a consulté son premier rapport.</li>
+<li><strong>Rétention</strong> : part des utilisateurs encore actifs après 1, 4, 12 semaines. C'est la meilleure preuve de valeur.</li>
+<li><strong>North Star metric</strong> : l'indicateur unique qui reflète la valeur délivrée au client. Exemple A : nombre de conflits signalés à temps par semaine. Exemple C : nombre d'abonnés à risque contactés par les salles.</li>
+<li><strong>Vanity metrics</strong> : chiffres flatteurs qui ne guident aucune décision (nombre de téléchargements, de visites, de « likes »). Préférez des taux et des cohortes.</li>
+</ul>
+<h2 id="activité-en-binôme--spécification-du-mvp">Activité en binôme : spécification du MVP</h2>
+<p><strong>Livrable (dossier noté, critère « périmètre MVP ») : un fichier <code>mvp.md</code> contenant :</strong></p>
+<ol type="1">
+<li><strong>Hypothèse testée</strong> : reprise de l'une des deux hypothèses à risque du module 3.</li>
+<li><strong>Type de MVP</strong> choisi et justification (5 lignes).</li>
+<li><strong>8 user stories</strong> au format « En tant que... je veux... afin de... », dont <strong>au moins 3 avec un critère d'acceptation en Gherkin</strong>.</li>
+<li><strong>Tableau MoSCoW</strong> des 8 stories.</li>
+<li><strong>Périmètre MVP</strong> : <strong>5 fonctionnalités maximum</strong> (les Must), et la liste explicite des Won't.</li>
+<li><strong>Critère de réussite mesurable</strong> : une métrique, un seuil, une durée. Exemple : « 40 % des inscrits activent (import des deux calendriers) dans les 48 h, sur 30 inscrits, en 2 semaines. »</li>
+<li><strong>Métriques</strong> : North Star retenue + une vanity metric que vous vous engagez à <strong>ne pas</strong> suivre.</li>
+</ol>
+<p><strong>Étapes</strong> :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Temps</th>
+<th>Tâche</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>15 min</td>
+<td>Choisir l'hypothèse et le type de MVP</td>
+</tr>
+<tr class="even">
+<td>30 min</td>
+<td>Écrire les 8 user stories</td>
+</tr>
+<tr class="odd">
+<td>15 min</td>
+<td>Rédiger 3 critères Gherkin</td>
+</tr>
+<tr class="even">
+<td>15 min</td>
+<td>MoSCoW, périmètre, Won't</td>
+</tr>
+<tr class="odd">
+<td>10 min</td>
+<td>Critère de réussite et métriques</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Lien avec la SAÉ de S6</strong> : si le projet fil rouge sert de support à une SAÉ, ce fichier devient le backlog initial du sprint 1 (voir <code>guide-enseignant.md</code>).</p>

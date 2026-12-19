@@ -1,0 +1,72 @@
+// SPOC Initiation à l'entrepreneuriat - Module 4 : Le MVP et le développement produit
+$CATEGORY: $course$/SPOC entrepreneuriat/Module 4
+
+::M4-Q01::Le but premier d'un MVP est \: {
+	~de livrer une version 1 complète au plus vite#Non. Apprendre vite et à bas coût.
+	=de tester une hypothèse au moindre coût#Exact. Apprendre vite et à bas coût.
+	~d'impressionner les investisseurs#Non. Apprendre vite et à bas coût.
+	~de choisir l'architecture technique#Non. Apprendre vite et à bas coût.
+}
+
+::M4-Q02::Vous rendez manuellement le service à 5 clients qui savent que c'est fait à la main. C'est un MVP \: {
+	~Wizard of Oz#Non. Service manuel et assumé.
+	=concierge#Exact. Service manuel et assumé.
+	~landing page#Non. Service manuel et assumé.
+	~prototype#Non. Service manuel et assumé.
+}
+
+::M4-Q03::Les utilisateurs pensent utiliser un algorithme, mais un membre de l'équipe produit les résultats en coulisse. C'est un MVP \: {
+	~concierge#Non. Automatisation simulée.
+	=Wizard of Oz#Exact. Automatisation simulée.
+	~A/B test#Non. Automatisation simulée.
+	~freemium#Non. Automatisation simulée.
+}
+
+::M4-Q04::Laquelle de ces user stories est correctement formulée ? {
+	~« Ajouter une base PostgreSQL »#Non. Persona, action, bénéfice ; les autres sont des tâches ou exigences techniques.
+	=« En tant que gérant de salle, je veux recevoir chaque lundi la liste des abonnés à risque afin de les relancer avant qu'ils ne résilient »#Exact. Persona, action, bénéfice ; les autres sont des tâches ou exigences techniques.
+	~« Le système doit être rapide »#Non. Persona, action, bénéfice ; les autres sont des tâches ou exigences techniques.
+	~« En tant que développeur, je veux utiliser React »#Non. Persona, action, bénéfice ; les autres sont des tâches ou exigences techniques.
+}
+
+::M4-Q05::Dans un scénario Gherkin, le mot-clé « Quand » introduit \: {
+	~le contexte initial#Non. Étant donné \= contexte, Quand \= action, Alors \= résultat.
+	=l'action ou l'événement déclencheur#Exact. Étant donné \= contexte, Quand \= action, Alors \= résultat.
+	~le résultat attendu#Non. Étant donné \= contexte, Quand \= action, Alors \= résultat.
+	~le nom de la fonctionnalité#Non. Étant donné \= contexte, Quand \= action, Alors \= résultat.
+}
+
+::M4-Q06::Dans MoSCoW, la catégorie « Won't » signifie \: {
+	~la fonctionnalité ne sera jamais développée#Non. Exclue cette fois, pas forcément pour toujours.
+	=la fonctionnalité est explicitement exclue de cette version#Exact. Exclue cette fois, pas forcément pour toujours.
+	~la fonctionnalité est optionnelle#Non. Exclue cette fois, pas forcément pour toujours.
+	~la fonctionnalité est trop difficile#Non. Exclue cette fois, pas forcément pour toujours.
+}
+
+::M4-Q07::Laquelle est une vanity metric ? {
+	~Taux de rétention à 4 semaines#Non. Cumul flatteur qui ne dit rien de l'usage.
+	=Nombre total de téléchargements depuis le lancement#Exact. Cumul flatteur qui ne dit rien de l'usage.
+	~Taux d'activation à 48 h#Non. Cumul flatteur qui ne dit rien de l'usage.
+	~Part des utilisateurs qui passent en offre payante#Non. Cumul flatteur qui ne dit rien de l'usage.
+}
+
+::M4-Q08::La North Star metric doit \: {
+	~être le chiffre d'affaires#Non. Indicateur de valeur client.
+	=refléter la valeur réellement délivrée au client#Exact. Indicateur de valeur client.
+	~toujours être le nombre d'utilisateurs#Non. Indicateur de valeur client.
+	~changer chaque semaine#Non. Indicateur de valeur client.
+}
+
+::M4-Q09::Un critère de réussite bien formulé contient \: {
+	~une intention (« que les utilisateurs aiment le produit »)#Non. Mesurable et daté.
+	=une métrique, un seuil et une durée#Exact. Mesurable et daté.
+	~une liste de fonctionnalités#Non. Mesurable et daté.
+	~un budget#Non. Mesurable et daté.
+}
+
+::M4-Q10::Votre MVP comporte 12 fonctionnalités « indispensables ». Que faire ? {
+	~Rien, c'est normal#Non. Le périmètre se déduit de l'hypothèse.
+	=Revenir à l'hypothèse testée et ne garder que ce qui est nécessaire pour la tester (5 maximum)#Exact. Le périmètre se déduit de l'hypothèse.
+	~Recruter un troisième développeur#Non. Le périmètre se déduit de l'hypothèse.
+	~Repousser la date du test de six mois#Non. Le périmètre se déduit de l'hypothèse.
+}

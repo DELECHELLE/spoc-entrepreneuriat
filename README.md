@@ -44,7 +44,11 @@ spoc-entrepreneuriat/
 │   ├── module-1.md ... module-6.md
 ├── evaluation.md          modalités, pondération, grille sur 6 critères
 ├── ressources.md          médiathèque vidéo, intégration, livres, outils, institutions
-└── guide-enseignant.md    calendrier sur 4 semaines, conseils, SAÉ, portfolio, accessibilité
+├── guide-enseignant.md    calendrier sur 4 semaines, conseils, SAÉ, portfolio, accessibilité
+└── moodle/                kit d'installation sur EPREL (Moodle UPEC)
+    ├── GUIDE-EPREL.md     installation pas à pas
+    ├── gift/              quiz des 6 modules au format GIFT (import banque de questions)
+    └── pages/             contenu HTML des Pages Moodle
 ```
 
 ## Ancrage dans le programme national

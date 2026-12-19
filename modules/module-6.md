@@ -25,52 +25,72 @@ Prévoir en plus, hors temps du module, 30 à 45 min de **compilation du dossier
 
 ## Capsules vidéo
 
-Cliquez sur une vignette pour ouvrir la vidéo. Le code d'intégration pour la plateforme de cours (Moodle) est sous chaque vidéo YouTube.
+Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 2026), sauf mention contraire. Cliquez sur une vignette pour ouvrir la vidéo ; le code d'intégration pour EPREL (Moodle) est sous chaque vidéo.
 
-> **À faire par l'enseignant avant publication** : visionner chaque vidéo, noter sa durée exacte et vérifier qu'elle est toujours en ligne et intégrable. Ces vidéos ont été identifiées par leur titre et leur description ; elles n'ont pas encore été visionnées.
+### Capsule 6.1 : Construire son pitch
 
-### Capsule 6.1 : Les 10 diapositives d'un pitch
+[![Comment construire le pitch pour convaincre les financeurs ?](https://img.youtube.com/vi/kaCmf7mz5Sk/mqdefault.jpg)](https://www.youtube.com/watch?v=kaCmf7mz5Sk)
+
+**Comment construire le pitch pour convaincre les financeurs ?** · Bpifrance (Les Tutos Créa) · 1:45 · [voir sur YouTube](https://www.youtube.com/watch?v=kaCmf7mz5Sk)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/kaCmf7mz5Sk" title="Comment construire le pitch pour convaincre les financeurs ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
 
 [![The Only Ten Slides You Need in Your Pitch (Guy Kawasaki)](https://img.youtube.com/vi/WqnLU-Izy9g/mqdefault.jpg)](https://www.youtube.com/watch?v=WqnLU-Izy9g)
 
-**The Only Ten Slides You Need in Your Pitch (Guy Kawasaki)** · Guy Kawasaki · [voir sur YouTube](https://www.youtube.com/watch?v=WqnLU-Izy9g)
+**The Only Ten Slides You Need in Your Pitch (Guy Kawasaki)** · Guy Kawasaki's Remarkable People · à vérifier · [voir sur YouTube](https://www.youtube.com/watch?v=WqnLU-Izy9g)
 
 _En anglais : activer les sous-titres traduits en français._
 
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/WqnLU-Izy9g" title="The Only Ten Slides You Need in Your Pitch (Guy Kawasaki)" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/WqnLU-Izy9g" title="The Only Ten Slides You Need in Your Pitch (Guy Kawasaki)" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
-### Capsule 6.2 : Pitcher son projet en 1, 2, 3 ou 5 minutes
+### Capsule 6.2 : Trouver ses premiers clients
 
-[![Comment bien pitcher son idée de startup](https://img.youtube.com/vi/bQ1aCjytpZI/mqdefault.jpg)](https://www.youtube.com/watch?v=bQ1aCjytpZI)
+[![Comment prospecter et faire les premières ventes ?](https://img.youtube.com/vi/5Lj2TxE8_S8/mqdefault.jpg)](https://www.youtube.com/watch?v=5Lj2TxE8_S8)
 
-**Comment bien pitcher son idée de startup** · YouTube · [voir sur YouTube](https://www.youtube.com/watch?v=bQ1aCjytpZI)
+**Comment prospecter et faire les premières ventes ?** · Bpifrance (Les Tutos Créa) · 1:49 · [voir sur YouTube](https://www.youtube.com/watch?v=5Lj2TxE8_S8)
 
-_Alternative : « Les clés pour réussir son pitch : captiver et convaincre » (0sLZR8JqET0)._
-
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/bQ1aCjytpZI" title="Comment bien pitcher son idée de startup" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/5Lj2TxE8_S8" title="Comment prospecter et faire les premières ventes ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
-### Capsule 6.3 : Trouver ses premiers clients
+### Capsule 6.3 : Choisir ses canaux et lancer
 
-[![Comment acquérir ses premiers clients ?](https://img.youtube.com/vi/YZB-8Xh4G_4/mqdefault.jpg)](https://www.youtube.com/watch?v=YZB-8Xh4G_4)
+[![Comment choisir ses canaux de communication et évaluer leur coût ?](https://img.youtube.com/vi/9bmKokt7db0/mqdefault.jpg)](https://www.youtube.com/watch?v=9bmKokt7db0)
 
-**Comment acquérir ses premiers clients ?** · Témoignage de Sébastien Lissare, cofondateur de CogEngines · [voir sur YouTube](https://www.youtube.com/watch?v=YZB-8Xh4G_4)
+**Comment choisir ses canaux de communication et évaluer leur coût ?** · Bpifrance (Les Tutos Créa) · 1:43 · [voir sur YouTube](https://www.youtube.com/watch?v=9bmKokt7db0)
 
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/YZB-8Xh4G_4" title="Comment acquérir ses premiers clients ?" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9bmKokt7db0" title="Comment choisir ses canaux de communication et évaluer leur coût ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+[![Comment mettre en œuvre un plan d'actions commerciales ?](https://img.youtube.com/vi/T98b_x_ge9Y/mqdefault.jpg)](https://www.youtube.com/watch?v=T98b_x_ge9Y)
+
+**Comment mettre en œuvre un plan d'actions commerciales ?** · Bpifrance (Les Tutos Créa) · 1:18 · [voir sur YouTube](https://www.youtube.com/watch?v=T98b_x_ge9Y)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/T98b_x_ge9Y" title="Comment mettre en œuvre un plan d'actions commerciales ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>

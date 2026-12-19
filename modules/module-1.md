@@ -23,53 +23,81 @@
 
 ## Capsules vidéo
 
-Cliquez sur une vignette pour ouvrir la vidéo. Le code d'intégration pour la plateforme de cours (Moodle) est sous chaque vidéo YouTube.
-
-> **À faire par l'enseignant avant publication** : visionner chaque vidéo, noter sa durée exacte et vérifier qu'elle est toujours en ligne et intégrable. Ces vidéos ont été identifiées par leur titre et leur description ; elles n'ont pas encore été visionnées.
+Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 2026), sauf mention contraire. Cliquez sur une vignette pour ouvrir la vidéo ; le code d'intégration pour EPREL (Moodle) est sous chaque vidéo.
 
 ### Capsule 1.1 : Les mythes de l'entrepreneur
 
-**MOOC « Effectuation : l'entrepreneuriat pour tous », semaine 1 (Philippe Silberzahn, emlyon)** · Coursera · [ouvrir la ressource](https://www.coursera.org/learn/effectuation)
+[![L'effectuation : entreprendre sans être un génie ou un héros (Philippe Silberzahn)](https://img.youtube.com/vi/IjJcechLhGs/mqdefault.jpg)](https://www.youtube.com/watch?v=IjJcechLhGs)
 
-_Accès gratuit en mode auditeur. Non intégrable : lien seulement._
+**L'effectuation : entreprendre sans être un génie ou un héros (Philippe Silberzahn)** · Xerfi Canal · 5:16 · [voir sur YouTube](https://www.youtube.com/watch?v=IjJcechLhGs)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/IjJcechLhGs" title="L'effectuation : entreprendre sans être un génie ou un héros (Philippe Silberzahn)" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+> Pour aller plus loin : MOOC « Effectuation : l'entrepreneuriat pour tous » (Coursera, gratuit en auditeur libre), https://www.coursera.org/learn/effectuation
 
 ### Capsule 1.2 : Startup ou PME : la différence
 
 [![La différence entre une Startup et une PME](https://img.youtube.com/vi/fnntivXdKKM/mqdefault.jpg)](https://www.youtube.com/watch?v=fnntivXdKKM)
 
-**La différence entre une Startup et une PME** · YouTube · [voir sur YouTube](https://www.youtube.com/watch?v=fnntivXdKKM)
+**La différence entre une Startup et une PME** · 2tconsulting&finance · 3:07 · [voir sur YouTube](https://www.youtube.com/watch?v=fnntivXdKKM)
 
-_Publiée en 2026._
-
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/fnntivXdKKM" title="La différence entre une Startup et une PME" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/fnntivXdKKM" title="La différence entre une Startup et une PME" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
-### Capsule 1.3 : Se faire accompagner
+### Capsule 1.3 : Le profil de l'entrepreneur
 
-**Tutoriels vidéo Bpifrance Création (environ 1 min 30 chacun) : en enchaîner 3 ou 4** · Bpifrance Création · [ouvrir la ressource](https://bpifrance-creation.fr)
+[![Faire le point sur ses compétences avant de démarrer](https://img.youtube.com/vi/Asep1oCQPJA/mqdefault.jpg)](https://www.youtube.com/watch?v=Asep1oCQPJA)
 
-_Aussi en playlist sur la chaîne YouTube de Bpifrance._
+**Faire le point sur ses compétences avant de démarrer** · Bpifrance (Les Tutos Créa) · 1:30 · [voir sur YouTube](https://www.youtube.com/watch?v=Asep1oCQPJA)
 
-### Capsule 1.4 : Le statut étudiant-entrepreneur et le PEPITE
-
-[![Le Pépite des Pays de la Loire, c'est quoi ?](https://img.youtube.com/vi/H13VLkUek2g/mqdefault.jpg)](https://www.youtube.com/watch?v=H13VLkUek2g)
-
-**Le Pépite des Pays de la Loire, c'est quoi ?** · Pépite Pays de la Loire · [voir sur YouTube](https://www.youtube.com/watch?v=H13VLkUek2g)
-
-_Présente le programme et le SNEE ; transposable au PEPITE 3EF de l'UPEC. Alternative officielle mais ancienne : « Statut National Etudiant Entrepreneur », Pépite France (cHVbdOde9hU)._
-
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/H13VLkUek2g" title="Le Pépite des Pays de la Loire, c'est quoi ?" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Asep1oCQPJA" title="Faire le point sur ses compétences avant de démarrer" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
+
+[![Analyser mes motivations, objectifs et contraintes](https://img.youtube.com/vi/mN9boGP8kfU/mqdefault.jpg)](https://www.youtube.com/watch?v=mN9boGP8kfU)
+
+**Analyser mes motivations, objectifs et contraintes** · Bpifrance (Les Tutos Créa) · 1:36 · [voir sur YouTube](https://www.youtube.com/watch?v=mN9boGP8kfU)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/mN9boGP8kfU" title="Analyser mes motivations, objectifs et contraintes" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 1.4 : Le statut étudiant-entrepreneur
+
+[![Statut National Etudiant Entrepreneur](https://img.youtube.com/vi/cHVbdOde9hU/mqdefault.jpg)](https://www.youtube.com/watch?v=cHVbdOde9hU)
+
+**Statut National Etudiant Entrepreneur** · Pépite France · à vérifier · [voir sur YouTube](https://www.youtube.com/watch?v=cHVbdOde9hU)
+
+_Vidéo ancienne et intégration non testée : vérifier avant publication._
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/cHVbdOde9hU" title="Statut National Etudiant Entrepreneur" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+> Source officielle à jour : https://www.etudiant.gouv.fr/fr/statut-national-etudiant-entrepreneur-172
 
 ## Fiche synthèse
 

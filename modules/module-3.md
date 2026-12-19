@@ -24,70 +24,98 @@
 
 ## Capsules vidéo
 
-Cliquez sur une vignette pour ouvrir la vidéo. Le code d'intégration pour la plateforme de cours (Moodle) est sous chaque vidéo YouTube.
-
-> **À faire par l'enseignant avant publication** : visionner chaque vidéo, noter sa durée exacte et vérifier qu'elle est toujours en ligne et intégrable. Ces vidéos ont été identifiées par leur titre et leur description ; elles n'ont pas encore été visionnées.
+Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 2026), sauf mention contraire. Cliquez sur une vignette pour ouvrir la vidéo ; le code d'intégration pour EPREL (Moodle) est sous chaque vidéo.
 
 ### Capsule 3.1 : Lean Startup : construire, mesurer, apprendre
 
-[![Lean Startup (Eric Ries) en français](https://img.youtube.com/vi/VEWiJniocDg/mqdefault.jpg)](https://www.youtube.com/watch?v=VEWiJniocDg)
+[![Qu'est-ce que le Lean Startup ?](https://img.youtube.com/vi/GEXrdQK63h0/mqdefault.jpg)](https://www.youtube.com/watch?v=GEXrdQK63h0)
 
-**Lean Startup (Eric Ries) en français** · YouTube · [voir sur YouTube](https://www.youtube.com/watch?v=VEWiJniocDg)
+**Qu'est-ce que le Lean Startup ?** · Brevitatis · 6:01 · [voir sur YouTube](https://www.youtube.com/watch?v=GEXrdQK63h0)
 
-_Animation avec un cas d'équipe. Alternative : « C'est quoi le Lean Startup ? Résumé simple et rapide » (c6sx65avzRQ)._
-
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/VEWiJniocDg" title="Lean Startup (Eric Ries) en français" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/GEXrdQK63h0" title="Qu'est-ce que le Lean Startup ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
 ### Capsule 3.2 : Le Business Model Canvas
 
-[![Business Model Canvas avec exemple, en 10 minutes](https://img.youtube.com/vi/GW8lbW1E-U8/mqdefault.jpg)](https://www.youtube.com/watch?v=GW8lbW1E-U8)
+[![Business Model Canvas : exemple en français](https://img.youtube.com/vi/JNpz47Ezr78/mqdefault.jpg)](https://www.youtube.com/watch?v=JNpz47Ezr78)
 
-**Business Model Canvas avec exemple, en 10 minutes** · Stratégemarketing · [voir sur YouTube](https://www.youtube.com/watch?v=GW8lbW1E-U8)
+**Business Model Canvas : exemple en français** · Draw my economy · 5:00 · [voir sur YouTube](https://www.youtube.com/watch?v=JNpz47Ezr78)
 
-_Environ 10 min._
-
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/GW8lbW1E-U8" title="Business Model Canvas avec exemple, en 10 minutes" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/JNpz47Ezr78" title="Business Model Canvas : exemple en français" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
-### Capsule 3.3 : Le modèle freemium et ses limites
+[![Comment élaborer le modèle économique ?](https://img.youtube.com/vi/d6R3KPiY8dE/mqdefault.jpg)](https://www.youtube.com/watch?v=d6R3KPiY8dE)
+
+**Comment élaborer le modèle économique ?** · Bpifrance (Les Tutos Créa) · 1:41 · [voir sur YouTube](https://www.youtube.com/watch?v=d6R3KPiY8dE)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/d6R3KPiY8dE" title="Comment élaborer le modèle économique ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+[![Présenter le projet avec l'outil Lean Canvas](https://img.youtube.com/vi/aJcR0VxBST0/mqdefault.jpg)](https://www.youtube.com/watch?v=aJcR0VxBST0)
+
+**Présenter le projet avec l'outil Lean Canvas** · Bpifrance (Les Tutos Créa) · 1:32 · [voir sur YouTube](https://www.youtube.com/watch?v=aJcR0VxBST0)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/aJcR0VxBST0" title="Présenter le projet avec l'outil Lean Canvas" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 3.3 : Modèles de revenus et prix
 
 [![Comprendre les défis du modèle freemium (Philippe Gattet)](https://img.youtube.com/vi/lyrRiRPKG6c/mqdefault.jpg)](https://www.youtube.com/watch?v=lyrRiRPKG6c)
 
-**Comprendre les défis du modèle freemium (Philippe Gattet)** · Xerfi Canal · [voir sur YouTube](https://www.youtube.com/watch?v=lyrRiRPKG6c)
+**Comprendre les défis du modèle freemium (Philippe Gattet)** · Xerfi Canal · à vérifier · [voir sur YouTube](https://www.youtube.com/watch?v=lyrRiRPKG6c)
 
-_Couvre le freemium ; les autres modèles sont dans la fiche synthèse._
-
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/lyrRiRPKG6c" title="Comprendre les défis du modèle freemium (Philippe Gattet)" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/lyrRiRPKG6c" title="Comprendre les défis du modèle freemium (Philippe Gattet)" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
-### Capsule 3.4 : Le coût d'acquisition client (CAC)
+[![Comment déterminer les prix de vente ?](https://img.youtube.com/vi/F_OAmeCX2MI/mqdefault.jpg)](https://www.youtube.com/watch?v=F_OAmeCX2MI)
 
-[![C'est quoi le coût d'acquisition client (CAC) et comment le réduire ?](https://img.youtube.com/vi/Rz6ZBkgYXDA/mqdefault.jpg)](https://www.youtube.com/watch?v=Rz6ZBkgYXDA)
+**Comment déterminer les prix de vente ?** · Bpifrance (Les Tutos Créa) · 1:20 · [voir sur YouTube](https://www.youtube.com/watch?v=F_OAmeCX2MI)
 
-**C'est quoi le coût d'acquisition client (CAC) et comment le réduire ?** · Scale2Sell · [voir sur YouTube](https://www.youtube.com/watch?v=Rz6ZBkgYXDA)
-
-_Traite le CAC ; la LTV et le ratio sont dans la fiche synthèse._
-
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Rz6ZBkgYXDA" title="C'est quoi le coût d'acquisition client (CAC) et comment le réduire ?" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/F_OAmeCX2MI" title="Comment déterminer les prix de vente ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 3.4 : Le coût d'acquisition client
+
+[![CAC : comment calculer le coût d'acquisition client ?](https://img.youtube.com/vi/B-hw4aEbFTc/mqdefault.jpg)](https://www.youtube.com/watch?v=B-hw4aEbFTc)
+
+**CAC : comment calculer le coût d'acquisition client ?** · CustUp · 1:48 · [voir sur YouTube](https://www.youtube.com/watch?v=B-hw4aEbFTc)
+
+_La LTV et le ratio LTV/CAC sont traités dans la fiche synthèse._
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/B-hw4aEbFTc" title="CAC : comment calculer le coût d'acquisition client ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>

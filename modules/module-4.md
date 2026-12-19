@@ -25,66 +25,62 @@ Ce module est celui où les étudiants de BUT 3 sont le plus à l'aise : ils con
 
 ## Capsules vidéo
 
-Cliquez sur une vignette pour ouvrir la vidéo. Le code d'intégration pour la plateforme de cours (Moodle) est sous chaque vidéo YouTube.
-
-> **À faire par l'enseignant avant publication** : visionner chaque vidéo, noter sa durée exacte et vérifier qu'elle est toujours en ligne et intégrable. Ces vidéos ont été identifiées par leur titre et leur description ; elles n'ont pas encore été visionnées.
+Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 2026), sauf mention contraire. Cliquez sur une vignette pour ouvrir la vidéo ; le code d'intégration pour EPREL (Moodle) est sous chaque vidéo.
 
 ### Capsule 4.1 : Qu'est-ce qu'un MVP ?
 
-[![MVP : lance ton produit en 2 semaines au lieu de 6 mois](https://img.youtube.com/vi/C0L2esDlJk0/mqdefault.jpg)](https://www.youtube.com/watch?v=C0L2esDlJk0)
+[![Startup : faire son MVP en NoCode](https://img.youtube.com/vi/iwgNFHq07Xc/mqdefault.jpg)](https://www.youtube.com/watch?v=iwgNFHq07Xc)
 
-**MVP : lance ton produit en 2 semaines au lieu de 6 mois** · YouTube · [voir sur YouTube](https://www.youtube.com/watch?v=C0L2esDlJk0)
+**Startup : faire son MVP en NoCode** · Thibault d'Ottho · 6:00 · [voir sur YouTube](https://www.youtube.com/watch?v=iwgNFHq07Xc)
 
-_À compléter par le chapitre OpenClassrooms sur les types de MVP (lien dans ressources.md)._
-
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/C0L2esDlJk0" title="MVP : lance ton produit en 2 semaines au lieu de 6 mois" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/iwgNFHq07Xc" title="Startup : faire son MVP en NoCode" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
+> Types de MVP (concierge, Magicien d'Oz) : chapitre OpenClassrooms dans ressources.md.
+
 ### Capsule 4.2 : Rédiger des user stories
 
-[![User stories : comment les créer (La Minute Agile Scrum #41)](https://img.youtube.com/vi/552ktnzHaDg/mqdefault.jpg)](https://www.youtube.com/watch?v=552ktnzHaDg)
+[![User stories : la méthode INVEST + 3C en 6 minutes](https://img.youtube.com/vi/xE0fWrb0ciM/mqdefault.jpg)](https://www.youtube.com/watch?v=xE0fWrb0ciM)
 
-**User stories : comment les créer (La Minute Agile Scrum #41)** · La Minute Agile Scrum · [voir sur YouTube](https://www.youtube.com/watch?v=552ktnzHaDg)
+**User stories : la méthode INVEST + 3C en 6 minutes** · La Growth Loupe · 6:26 · [voir sur YouTube](https://www.youtube.com/watch?v=xE0fWrb0ciM)
 
-_Format court. Critères d'acceptation : chapitre OpenClassrooms (lien dans ressources.md)._
-
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/552ktnzHaDg" title="User stories : comment les créer (La Minute Agile Scrum #41)" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/xE0fWrb0ciM" title="User stories : la méthode INVEST + 3C en 6 minutes" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
 ### Capsule 4.3 : Prioriser avec MoSCoW
 
-[![Prioriser avec la méthode MoSCoW](https://img.youtube.com/vi/VHCanLQqj-I/mqdefault.jpg)](https://www.youtube.com/watch?v=VHCanLQqj-I)
+[![MoSCoW : j'ai priorisé 280 projets avec 4 lettres](https://img.youtube.com/vi/iBHfdh_HgZU/mqdefault.jpg)](https://www.youtube.com/watch?v=iBHfdh_HgZU)
 
-**Prioriser avec la méthode MoSCoW** · YouTube · [voir sur YouTube](https://www.youtube.com/watch?v=VHCanLQqj-I)
+**MoSCoW : j'ai priorisé 280 projets avec 4 lettres** · La Growth Loupe · 6:00 · [voir sur YouTube](https://www.youtube.com/watch?v=iBHfdh_HgZU)
 
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/VHCanLQqj-I" title="Prioriser avec la méthode MoSCoW" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/iBHfdh_HgZU" title="MoSCoW : j'ai priorisé 280 projets avec 4 lettres" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
 ### Capsule 4.4 : La North Star Metric
 
-[![Piloter l'entreprise avec la North Star Metric (Isabelle Barth)](https://img.youtube.com/vi/oVQLty1nH0o/mqdefault.jpg)](https://www.youtube.com/watch?v=oVQLty1nH0o)
+[![Construire son NSM (North Star Metric) pour piloter l'entreprise (Laurent Florès)](https://img.youtube.com/vi/l02mqVIAIYs/mqdefault.jpg)](https://www.youtube.com/watch?v=l02mqVIAIYs)
 
-**Piloter l'entreprise avec la North Star Metric (Isabelle Barth)** · Xerfi Canal · [voir sur YouTube](https://www.youtube.com/watch?v=oVQLty1nH0o)
+**Construire son NSM (North Star Metric) pour piloter l'entreprise (Laurent Florès)** · Xerfi Canal · 7:39 · [voir sur YouTube](https://www.youtube.com/watch?v=l02mqVIAIYs)
 
-<details><summary>Code d'intégration (Moodle, page HTML)</summary>
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/oVQLty1nH0o" title="Piloter l'entreprise avec la North Star Metric (Isabelle Barth)" frameborder="0" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/l02mqVIAIYs" title="Construire son NSM (North Star Metric) pour piloter l'entreprise (Laurent Florès)" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>

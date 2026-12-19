@@ -2,64 +2,76 @@
 
 ## Vérification des références
 
-Les vidéos ont été identifiées en décembre 2026 par recherche (titre, chaîne, description). **Elles doivent être visionnées par l'enseignant avant publication** : durée exacte, contenu, disponibilité, intégration autorisée. Vérifier les liens avant chaque session : les vidéos YouTube et les pages institutionnelles changent souvent d'adresse.
+Vidéos sélectionnées en décembre 2026 : françaises, courtes (1 à 8 min), intégrables. La série officielle **Les Tutos Créa** de Bpifrance (vidéos de 1 à 2 min) est très utilisée : elle est institutionnelle, récente et stable. Vérifier les liens avant chaque session.
 
 ## Médiathèque vidéo par module
 
-Vignettes et codes d'intégration : dans chaque module. Ici, la liste complète pour vérification.
+Toutes les vidéos YouTube ci-dessous ont été testées en lecture intégrée en décembre 2026, sauf mention « à vérifier ». Durées relevées sur YouTube.
 
 ### Module 1 : écosystème startup
 
-| Capsule | Ressource | Source | Lien | Remarque |
+| Capsule | Vidéo | Source | Durée | Lien |
 |---|---|---|---|---|
-| 1.1 Les mythes de l'entrepreneur | MOOC « Effectuation : l'entrepreneuriat pour tous », semaine 1 (Philippe Silberzahn, emlyon) | Coursera | https://www.coursera.org/learn/effectuation | Accès gratuit en mode auditeur. Non intégrable : lien seulement. |
-| 1.2 Startup ou PME : la différence | La différence entre une Startup et une PME | YouTube | https://www.youtube.com/watch?v=fnntivXdKKM | Publiée en 2026. |
-| 1.3 Se faire accompagner | Tutoriels vidéo Bpifrance Création (environ 1 min 30 chacun) : en enchaîner 3 ou 4 | Bpifrance Création | https://bpifrance-creation.fr | Aussi en playlist sur la chaîne YouTube de Bpifrance. |
-| 1.4 Le statut étudiant-entrepreneur et le PEPITE | Le Pépite des Pays de la Loire, c'est quoi ? | Pépite Pays de la Loire | https://www.youtube.com/watch?v=H13VLkUek2g | Présente le programme et le SNEE ; transposable au PEPITE 3EF de l'UPEC. Alternative officielle mais ancienne : « Statut National Etudiant Entrepreneur », Pépite France (cHVbdOde9hU). |
+| 1.1 | L'effectuation : entreprendre sans être un génie ou un héros (Philippe Silberzahn) | Xerfi Canal | 5:16 | https://www.youtube.com/watch?v=IjJcechLhGs |
+| 1.2 | La différence entre une Startup et une PME | 2tconsulting&finance | 3:07 | https://www.youtube.com/watch?v=fnntivXdKKM |
+| 1.3 | Faire le point sur ses compétences avant de démarrer | Bpifrance (Les Tutos Créa) | 1:30 | https://www.youtube.com/watch?v=Asep1oCQPJA |
+| 1.3 | Analyser mes motivations, objectifs et contraintes | Bpifrance (Les Tutos Créa) | 1:36 | https://www.youtube.com/watch?v=mN9boGP8kfU |
+| 1.4 | Statut National Etudiant Entrepreneur | Pépite France | à vérifier | https://www.youtube.com/watch?v=cHVbdOde9hU |
 
 ### Module 2 : de l'idée à l'opportunité
 
-| Capsule | Ressource | Source | Lien | Remarque |
+| Capsule | Vidéo | Source | Durée | Lien |
 |---|---|---|---|---|
-| 2.1 Valider le problème avant la solution | Comment valider votre idée d'entreprise ? (méthode du Mom Test) | Marché Parlé, avec Nicolas Streel | https://www.youtube.com/watch?v=lT5sMEjltR8 | Directement lié aux règles de questionnement du module. |
-| 2.2 Construire un persona | Un persona, c'est quoi ? 1 minute pour comprendre | YouTube | https://www.youtube.com/watch?v=svyEOoybMAw | Très courte : la compléter par la suivante. |
-| 2.2 bis Persona : la méthode | Créer un bon persona marketing | LiveMentor | https://www.youtube.com/watch?v=ZvwLkp7pxgM | Longue : regarder de 00:31 à 08:17 (pourquoi et méthode), selon le sommaire de la vidéo. |
-| 2.3 Tester une idée sans coder | Testez vos idées avec le Lean Prototyping, chapitre « Découvrez le cycle d'apprentissage lean » | OpenClassrooms | https://openclassrooms.com/fr/courses/4781491-testez-vos-idees-avec-le-lean-prototyping | Support texte (lecture de 10 min). |
+| 2.1 | Comment évaluer une idée ? | Bpifrance (Les Tutos Créa) | 1:12 | https://www.youtube.com/watch?v=8umBd17lIjk |
+| 2.1 | Comment confronter l'idée au marché ? | Bpifrance (Les Tutos Créa) | 1:39 | https://www.youtube.com/watch?v=sw6p0ehBPBo |
+| 2.2 | Comment créer un persona client qui fonctionne ? | HubSpot France | 8:10 | https://www.youtube.com/watch?v=L6qLCxb91x4 |
+| 2.2 | Comment créer un profil par client cible ? | Bpifrance (Les Tutos Créa) | 1:45 | https://www.youtube.com/watch?v=c0gBsJcFtZ0 |
+| 2.3 | Comment identifier les clients cibles ? | Bpifrance (Les Tutos Créa) | 1:35 | https://www.youtube.com/watch?v=iRx3_7J02I4 |
+| 2.3 | Comment analyser ses principaux concurrents ? | Bpifrance (Les Tutos Créa) | 1:51 | https://www.youtube.com/watch?v=DnlZS0xmnus |
 
 ### Module 3 : business model
 
-| Capsule | Ressource | Source | Lien | Remarque |
+| Capsule | Vidéo | Source | Durée | Lien |
 |---|---|---|---|---|
-| 3.1 Lean Startup : construire, mesurer, apprendre | Lean Startup (Eric Ries) en français | YouTube | https://www.youtube.com/watch?v=VEWiJniocDg | Animation avec un cas d'équipe. Alternative : « C'est quoi le Lean Startup ? Résumé simple et rapide » (c6sx65avzRQ). |
-| 3.2 Le Business Model Canvas | Business Model Canvas avec exemple, en 10 minutes | Stratégemarketing | https://www.youtube.com/watch?v=GW8lbW1E-U8 | Environ 10 min. |
-| 3.3 Le modèle freemium et ses limites | Comprendre les défis du modèle freemium (Philippe Gattet) | Xerfi Canal | https://www.youtube.com/watch?v=lyrRiRPKG6c | Couvre le freemium ; les autres modèles sont dans la fiche synthèse. |
-| 3.4 Le coût d'acquisition client (CAC) | C'est quoi le coût d'acquisition client (CAC) et comment le réduire ? | Scale2Sell | https://www.youtube.com/watch?v=Rz6ZBkgYXDA | Traite le CAC ; la LTV et le ratio sont dans la fiche synthèse. |
+| 3.1 | Qu'est-ce que le Lean Startup ? | Brevitatis | 6:01 | https://www.youtube.com/watch?v=GEXrdQK63h0 |
+| 3.2 | Business Model Canvas : exemple en français | Draw my economy | 5:00 | https://www.youtube.com/watch?v=JNpz47Ezr78 |
+| 3.2 | Comment élaborer le modèle économique ? | Bpifrance (Les Tutos Créa) | 1:41 | https://www.youtube.com/watch?v=d6R3KPiY8dE |
+| 3.2 | Présenter le projet avec l'outil Lean Canvas | Bpifrance (Les Tutos Créa) | 1:32 | https://www.youtube.com/watch?v=aJcR0VxBST0 |
+| 3.3 | Comprendre les défis du modèle freemium (Philippe Gattet) | Xerfi Canal | à vérifier | https://www.youtube.com/watch?v=lyrRiRPKG6c |
+| 3.3 | Comment déterminer les prix de vente ? | Bpifrance (Les Tutos Créa) | 1:20 | https://www.youtube.com/watch?v=F_OAmeCX2MI |
+| 3.4 | CAC : comment calculer le coût d'acquisition client ? | CustUp | 1:48 | https://www.youtube.com/watch?v=B-hw4aEbFTc |
 
 ### Module 4 : MVP
 
-| Capsule | Ressource | Source | Lien | Remarque |
+| Capsule | Vidéo | Source | Durée | Lien |
 |---|---|---|---|---|
-| 4.1 Qu'est-ce qu'un MVP ? | MVP : lance ton produit en 2 semaines au lieu de 6 mois | YouTube | https://www.youtube.com/watch?v=C0L2esDlJk0 | À compléter par le chapitre OpenClassrooms sur les types de MVP (lien dans ressources.md). |
-| 4.2 Rédiger des user stories | User stories : comment les créer (La Minute Agile Scrum #41) | La Minute Agile Scrum | https://www.youtube.com/watch?v=552ktnzHaDg | Format court. Critères d'acceptation : chapitre OpenClassrooms (lien dans ressources.md). |
-| 4.3 Prioriser avec MoSCoW | Prioriser avec la méthode MoSCoW | YouTube | https://www.youtube.com/watch?v=VHCanLQqj-I |  |
-| 4.4 La North Star Metric | Piloter l'entreprise avec la North Star Metric (Isabelle Barth) | Xerfi Canal | https://www.youtube.com/watch?v=oVQLty1nH0o |  |
+| 4.1 | Startup : faire son MVP en NoCode | Thibault d'Ottho | 6:00 | https://www.youtube.com/watch?v=iwgNFHq07Xc |
+| 4.2 | User stories : la méthode INVEST + 3C en 6 minutes | La Growth Loupe | 6:26 | https://www.youtube.com/watch?v=xE0fWrb0ciM |
+| 4.3 | MoSCoW : j'ai priorisé 280 projets avec 4 lettres | La Growth Loupe | 6:00 | https://www.youtube.com/watch?v=iBHfdh_HgZU |
+| 4.4 | Construire son NSM (North Star Metric) pour piloter l'entreprise (Laurent Florès) | Xerfi Canal | 7:39 | https://www.youtube.com/watch?v=l02mqVIAIYs |
 
 ### Module 5 : financer, protéger, structurer
 
-| Capsule | Ressource | Source | Lien | Remarque |
+| Capsule | Vidéo | Source | Durée | Lien |
 |---|---|---|---|---|
-| 5.1 Financer son projet | Financer son entreprise : les erreurs à éviter dans votre business plan (podcast vidéo) | Bpifrance Création | https://bpifrance-creation.fr/entrepreneur/videos/financer-son-entreprise-erreurs-a-eviter-votre-business-plan | Long : extrait à minuter par l'enseignant. |
-| 5.2 Choisir sa structure juridique | SASU, EURL, micro-entreprise : et si le statut juridique n'était pas la bonne question ? | Bpifrance Création | https://bpifrance-creation.fr/entrepreneur/videos/sasu-eurl-micro-entreprise-si-statut-juridique-netait-pas-bonne-question | Long : extrait à minuter. |
-| 5.3 Propriété intellectuelle | Les 6 choses à savoir sur la propriété intellectuelle | Bpifrance Création | https://bpifrance-creation.fr/entrepreneur/videos/6-choses-a-savoir-propriete-intellectuelle |  |
-| 5.4 RGPD : notions clés | MOOC « L'Atelier RGPD », module 1 « Le RGPD et ses notions clés » | CNIL | https://www.cnil.fr/fr/comprendre-le-rgpd/le-mooc-de-la-cnil | Gratuit, attestation possible. Non intégrable : lien seulement. |
+| 5.1 | Comment réaliser le plan de financement initial ? | Bpifrance (Les Tutos Créa) | 1:28 | https://www.youtube.com/watch?v=dTd7CFxIE3U |
+| 5.1 | Comment établir le plan de trésorerie mensuel ? | Bpifrance (Les Tutos Créa) | 1:55 | https://www.youtube.com/watch?v=WRDAiaHaIt4 |
+| 5.1 | Identifier les solutions de financement | Bpifrance (Les Tutos Créa) | 1:25 | https://www.youtube.com/watch?v=AmlYtSCIUbU |
+| 5.2 | Quelle structure juridique choisir ? | Bpifrance (Les Tutos Créa) | 1:45 | https://www.youtube.com/watch?v=SyOxWKvFW1w |
+| 5.2 | Définir le rôle de chacun dans un projet à plusieurs | Bpifrance (Les Tutos Créa) | 1:30 | https://www.youtube.com/watch?v=mrRaQssHSdA |
+| 5.3 | Quels éléments du projet peuvent juridiquement être protégés ? | Bpifrance (Les Tutos Créa) | 1:17 | https://www.youtube.com/watch?v=L3-axa_nPhA |
+| 5.3 | Quels éléments protéger pour sécuriser son projet ? | Bpifrance (Les Tutos Créa) | 1:20 | https://www.youtube.com/watch?v=STS45_y8X7E |
+| 5.4 | MOOC « L'Atelier RGPD », module 1 « Le RGPD et ses notions clés » | CNIL | 10 min (une séquence) | https://www.cnil.fr/fr/comprendre-le-rgpd/le-mooc-de-la-cnil |
 
 ### Module 6 : pitch et lancement
 
-| Capsule | Ressource | Source | Lien | Remarque |
+| Capsule | Vidéo | Source | Durée | Lien |
 |---|---|---|---|---|
-| 6.1 Les 10 diapositives d'un pitch | The Only Ten Slides You Need in Your Pitch (Guy Kawasaki) | Guy Kawasaki | https://www.youtube.com/watch?v=WqnLU-Izy9g | En anglais : activer les sous-titres traduits en français. |
-| 6.2 Pitcher son projet en 1, 2, 3 ou 5 minutes | Comment bien pitcher son idée de startup | YouTube | https://www.youtube.com/watch?v=bQ1aCjytpZI | Alternative : « Les clés pour réussir son pitch : captiver et convaincre » (0sLZR8JqET0). |
-| 6.3 Trouver ses premiers clients | Comment acquérir ses premiers clients ? | Témoignage de Sébastien Lissare, cofondateur de CogEngines | https://www.youtube.com/watch?v=YZB-8Xh4G_4 |  |
+| 6.1 | Comment construire le pitch pour convaincre les financeurs ? | Bpifrance (Les Tutos Créa) | 1:45 | https://www.youtube.com/watch?v=kaCmf7mz5Sk |
+| 6.1 | The Only Ten Slides You Need in Your Pitch (Guy Kawasaki) | Guy Kawasaki's Remarkable People | à vérifier | https://www.youtube.com/watch?v=WqnLU-Izy9g |
+| 6.2 | Comment prospecter et faire les premières ventes ? | Bpifrance (Les Tutos Créa) | 1:49 | https://www.youtube.com/watch?v=5Lj2TxE8_S8 |
+| 6.3 | Comment choisir ses canaux de communication et évaluer leur coût ? | Bpifrance (Les Tutos Créa) | 1:43 | https://www.youtube.com/watch?v=9bmKokt7db0 |
+| 6.3 | Comment mettre en œuvre un plan d'actions commerciales ? | Bpifrance (Les Tutos Créa) | 1:18 | https://www.youtube.com/watch?v=T98b_x_ge9Y |
 
 ### Ressources texte complémentaires
 
