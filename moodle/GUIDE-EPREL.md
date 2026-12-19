@@ -17,13 +17,13 @@ Cours EPREL id 25821, « R6.01 Initiation à l'entrepreneuriat (SPOC) - BUT Info
 
 - [x] Étape 0 : espace de cours créé
 - [x] Sections : Vue d'ensemble + 6 modules (avec semaine) + « Évaluation finale », toutes nommées
-- [ ] Étape 3 : page du module 1 préparée mais **non enregistrée** ; pages modules 2 à 6, évaluation, ressources à créer
+- [x] Étape 3 : 8 pages en ligne (modules 1 à 6, « Modalités d'évaluation » dans la dernière section, « Ressources » dans Vue d'ensemble)
 - [ ] Étape 4 : import des 6 fichiers GIFT, puis 6 tests
 - [ ] Étape 2 : groupes et groupement « Binômes SPOC »
 - [ ] Étapes 5 et 6 : devoirs intermédiaires et devoir final avec grille
 - [ ] Étapes 7 à 9 : carnet de notes, calendrier, vue étudiant
 
-Ordre conseillé pour finir : étape 3, étape 4, étape 2, étapes 5 et 6, puis 7 à 9 (environ 1 h 30).
+Ordre conseillé pour finir : étape 4, étape 2, étapes 5 et 6, puis 7 à 9 (environ 1 h).
 
 > Les noms de menus ci-dessous sont ceux de Moodle 4.x en français. Ils peuvent légèrement varier selon la version et le thème d'EPREL.
 
