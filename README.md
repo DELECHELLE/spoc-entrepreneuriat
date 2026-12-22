@@ -46,6 +46,7 @@ spoc-entrepreneuriat/
 ├── README.md              ce fichier
 ├── modules/
 │   ├── module-1.md ... module-6.md
+├── introduction.md        à lire d'abord : le contexte et l'intérêt du cours pour l'étudiant
 ├── gabarit-dossier.md     le dossier de 5 pages que chaque binôme remplit
 ├── evaluation.md          modalités, grille de 5 critères notés sur 4
 ├── ressources.md          glossaire, médiathèque vidéo, livres, outils, institutions

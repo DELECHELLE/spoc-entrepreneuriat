@@ -6,6 +6,7 @@ Ce dossier contient tout ce qu'il faut pour monter le SPOC dans un espace de cou
 |---|---|
 | `gift/quiz-module-1.gift` à `quiz-module-6.gift` | Import dans la **banque de questions** (30 questions avec rétroaction, 5 par module) |
 | `pages/module-1.html` à `module-6.html` | Contenu des ressources **Page** (objectifs, vidéos, fiche synthèse, activité) |
+| `pages/introduction.html` | Page « À lire d'abord : pourquoi ce cours ? », en tête de la section 0 (en ligne depuis le 22 décembre 2026) |
 | `pages/evaluation.html` | Page « Modalités d'évaluation » |
 | `pages/ressources.html` | Page « Ressources » (médiathèque, livres, outils, institutions) |
 | `../gabarit-dossier.md` | Fichier à déposer dans la section 0 : le gabarit du dossier de projet (5 pages) que les binômes remplissent |
