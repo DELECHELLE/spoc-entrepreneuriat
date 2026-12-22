@@ -42,7 +42,7 @@ Toutes les vidéos YouTube ci-dessous ont été testées en lecture intégrée e
 
 | Capsule | Vidéo | Source | Durée | Lien |
 |---|---|---|---|---|
-| 2.1 | Comment évaluer une idée ? | Bpifrance (Les Tutos Créa) | 1:12 | https://www.youtube.com/watch?v=8umBd17lIjk |
+| 2.1 | Tester son idée (HEC Stand UP, conseils n° 2) | HEC Paris | 3:05 | https://www.youtube.com/watch?v=AoSW0XeeM2Q |
 | 2.1 | Comment confronter l'idée au marché ? | Bpifrance (Les Tutos Créa) | 1:39 | https://www.youtube.com/watch?v=sw6p0ehBPBo |
 | 2.2 | Comment définir son client idéal ? La méthode du persona | Bpifrance | 6:49 | https://www.youtube.com/watch?v=g4EaRsxWrc4 |
 | 2.2 | Comment créer un profil par client cible ? | Bpifrance (Les Tutos Créa) | 1:45 | https://www.youtube.com/watch?v=c0gBsJcFtZ0 |
@@ -79,7 +79,8 @@ Toutes les vidéos YouTube ci-dessous ont été testées en lecture intégrée e
 | 5.1 | Identifier les solutions de financement | Bpifrance (Les Tutos Créa) | 1:25 | https://www.youtube.com/watch?v=AmlYtSCIUbU |
 | 5.2 | Quelle structure juridique choisir ? | Bpifrance (Les Tutos Créa) | 1:45 | https://www.youtube.com/watch?v=SyOxWKvFW1w |
 | 5.2 | Définir le rôle de chacun dans un projet à plusieurs | Bpifrance (Les Tutos Créa) | 1:30 | https://www.youtube.com/watch?v=mrRaQssHSdA |
-| 5.3 | Quels éléments du projet peuvent juridiquement être protégés ? | Bpifrance (Les Tutos Créa) | 1:17 | https://www.youtube.com/watch?v=L3-axa_nPhA |
+| 5.3 | Comment protéger un logiciel ? Droit d'auteur ou brevet ? | π, la chaîne de la P.I. | 6:01 | https://www.youtube.com/watch?v=MnVLfW_ydeg |
+| 5.3 | RGPD : tout comprendre en 3 min | Captain Contrat | 3:01 | https://www.youtube.com/watch?v=8cHczlG1ZMY |
 | 5.3 | Quels éléments protéger pour sécuriser son projet ? | Bpifrance (Les Tutos Créa) | 1:20 | https://www.youtube.com/watch?v=STS45_y8X7E |
 | 5.4 | MOOC « L'Atelier RGPD », module 1 « Le RGPD et ses notions clés » | CNIL | 10 min (une séquence) | https://www.cnil.fr/fr/comprendre-le-rgpd/le-mooc-de-la-cnil |
 

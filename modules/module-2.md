@@ -27,14 +27,14 @@ Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 20
 
 ### Capsule 2.1 : Évaluer et confronter son idée au marché
 
-[![Comment évaluer une idée ?](https://img.youtube.com/vi/8umBd17lIjk/mqdefault.jpg)](https://www.youtube.com/watch?v=8umBd17lIjk)
+[![Tester son idée (HEC Stand UP, conseils n° 2)](https://img.youtube.com/vi/AoSW0XeeM2Q/mqdefault.jpg)](https://www.youtube.com/watch?v=AoSW0XeeM2Q)
 
-**Comment évaluer une idée ?** · Bpifrance (Les Tutos Créa) · 1:12 · [voir sur YouTube](https://www.youtube.com/watch?v=8umBd17lIjk)
+**Tester son idée (HEC Stand UP, conseils n° 2)** · HEC Paris · 3:05 · [voir sur YouTube](https://www.youtube.com/watch?v=AoSW0XeeM2Q)
 
 <details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/8umBd17lIjk" title="Comment évaluer une idée ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/AoSW0XeeM2Q" title="Tester son idée (HEC Stand UP, conseils n° 2)" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>

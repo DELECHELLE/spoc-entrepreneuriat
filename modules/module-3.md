@@ -45,6 +45,8 @@ Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 20
 
 **Comment élaborer le modèle économique ?** · Bpifrance (Les Tutos Créa) · 1:41 · [voir sur YouTube](https://www.youtube.com/watch?v=d6R3KPiY8dE)
 
+La vidéo présente le canevas complet à 9 blocs. Dans ce cours, vous travaillez sur une version réduite à 5 cases, décrite dans la fiche synthèse.
+
 <details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html

@@ -14,8 +14,8 @@
 
 | Étape | Durée |
 |---|---|
-| Capsules vidéo (3) | 10 min |
-| Lecture : fiche synthèse | 20 min |
+| Capsules vidéo (4) | 15 min |
+| Lecture : fiche synthèse | 15 min |
 | Activité en binôme | 50 min |
 | Quiz | 10 min |
 
@@ -51,16 +51,28 @@ Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 20
 
 </details>
 
-### Capsule 5.3 : Propriété intellectuelle
+### Capsule 5.3 : Propriété intellectuelle et données personnelles
 
-[![Quels éléments du projet peuvent juridiquement être protégés ?](https://img.youtube.com/vi/L3-axa_nPhA/mqdefault.jpg)](https://www.youtube.com/watch?v=L3-axa_nPhA)
+[![Comment protéger un logiciel ? Droit d'auteur ou brevet ?](https://img.youtube.com/vi/MnVLfW_ydeg/mqdefault.jpg)](https://www.youtube.com/watch?v=MnVLfW_ydeg)
 
-**Quels éléments du projet peuvent juridiquement être protégés ?** · Bpifrance (Les Tutos Créa) · 1:17 · [voir sur YouTube](https://www.youtube.com/watch?v=L3-axa_nPhA)
+**Comment protéger un logiciel ? Droit d'auteur ou brevet ?** · π, la chaîne de la P.I. · 6:01 · [voir sur YouTube](https://www.youtube.com/watch?v=MnVLfW_ydeg)
 
 <details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/L3-axa_nPhA" title="Quels éléments du projet peuvent juridiquement être protégés ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/MnVLfW_ydeg" title="Comment protéger un logiciel ? Droit d'auteur ou brevet ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+[![RGPD : tout comprendre en 3 min](https://img.youtube.com/vi/8cHczlG1ZMY/mqdefault.jpg)](https://www.youtube.com/watch?v=8cHczlG1ZMY)
+
+**RGPD : tout comprendre en 3 min** · Captain Contrat · 3:01 · [voir sur YouTube](https://www.youtube.com/watch?v=8cHczlG1ZMY)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/8cHczlG1ZMY" title="RGPD : tout comprendre en 3 min" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
