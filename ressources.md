@@ -65,9 +65,9 @@ Toutes les vidéos YouTube ci-dessous ont été testées en lecture intégrée e
 
 | Capsule | Vidéo | Source | Durée | Lien |
 |---|---|---|---|---|
-| 4.1 | Startup : faire son MVP en NoCode | Thibault d'Ottho | 6:00 | https://www.youtube.com/watch?v=iwgNFHq07Xc |
-| 4.2 | User stories : la méthode INVEST + 3C en 6 minutes | La Growth Loupe | 6:26 | https://www.youtube.com/watch?v=xE0fWrb0ciM |
-| 4.3 | MoSCoW : j'ai priorisé 280 projets avec 4 lettres | La Growth Loupe | 6:00 | https://www.youtube.com/watch?v=iBHfdh_HgZU |
+| 4.1 | C'est quoi un MVP (Minimum Viable Product) ? Définition | Kemil parle Start-Up | 3:53 | https://www.youtube.com/watch?v=BZHAomtm4Qw |
+| 4.2 | La création de user stories avec la méthode INVEST | Scrum League | 1:58 | https://www.youtube.com/watch?v=0bRq1zVQ0WY |
+| 4.3 | Prioriser avec la méthode MoSCoW | La gestion de projet facile | 1:59 | https://www.youtube.com/watch?v=VHCanLQqj-I |
 | 4.4 | Construire son NSM (North Star Metric) pour piloter l'entreprise (Laurent Florès) | Xerfi Canal | 7:39 | https://www.youtube.com/watch?v=l02mqVIAIYs |
 
 ### Module 5 : financer, protéger, structurer

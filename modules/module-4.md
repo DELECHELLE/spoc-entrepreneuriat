@@ -27,42 +27,42 @@ Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 20
 
 ### Capsule 4.1 : Qu'est-ce qu'un MVP ?
 
-[![Startup : faire son MVP en NoCode](https://img.youtube.com/vi/iwgNFHq07Xc/mqdefault.jpg)](https://www.youtube.com/watch?v=iwgNFHq07Xc)
+[![C'est quoi un MVP (Minimum Viable Product) ? Définition](https://img.youtube.com/vi/BZHAomtm4Qw/mqdefault.jpg)](https://www.youtube.com/watch?v=BZHAomtm4Qw)
 
-**Startup : faire son MVP en NoCode** · Thibault d'Ottho · 6:00 · [voir sur YouTube](https://www.youtube.com/watch?v=iwgNFHq07Xc)
+**C'est quoi un MVP (Minimum Viable Product) ? Définition** · Kemil parle Start-Up · 3:53 · [voir sur YouTube](https://www.youtube.com/watch?v=BZHAomtm4Qw)
 
 <details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/iwgNFHq07Xc" title="Startup : faire son MVP en NoCode" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/BZHAomtm4Qw" title="C'est quoi un MVP (Minimum Viable Product) ? Définition" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
 ### Capsule 4.2 : Rédiger des user stories
 
-[![User stories : la méthode INVEST + 3C en 6 minutes](https://img.youtube.com/vi/xE0fWrb0ciM/mqdefault.jpg)](https://www.youtube.com/watch?v=xE0fWrb0ciM)
+[![La création de user stories avec la méthode INVEST](https://img.youtube.com/vi/0bRq1zVQ0WY/mqdefault.jpg)](https://www.youtube.com/watch?v=0bRq1zVQ0WY)
 
-**User stories : la méthode INVEST + 3C en 6 minutes** · La Growth Loupe · 6:26 · [voir sur YouTube](https://www.youtube.com/watch?v=xE0fWrb0ciM)
+**La création de user stories avec la méthode INVEST** · Scrum League · 1:58 · [voir sur YouTube](https://www.youtube.com/watch?v=0bRq1zVQ0WY)
 
 <details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/xE0fWrb0ciM" title="User stories : la méthode INVEST + 3C en 6 minutes" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/0bRq1zVQ0WY" title="La création de user stories avec la méthode INVEST" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
 ### Capsule 4.3 : Prioriser avec MoSCoW
 
-[![MoSCoW : j'ai priorisé 280 projets avec 4 lettres](https://img.youtube.com/vi/iBHfdh_HgZU/mqdefault.jpg)](https://www.youtube.com/watch?v=iBHfdh_HgZU)
+[![Prioriser avec la méthode MoSCoW](https://img.youtube.com/vi/VHCanLQqj-I/mqdefault.jpg)](https://www.youtube.com/watch?v=VHCanLQqj-I)
 
-**MoSCoW : j'ai priorisé 280 projets avec 4 lettres** · La Growth Loupe · 6:00 · [voir sur YouTube](https://www.youtube.com/watch?v=iBHfdh_HgZU)
+**Prioriser avec la méthode MoSCoW** · La gestion de projet facile · 1:59 · [voir sur YouTube](https://www.youtube.com/watch?v=VHCanLQqj-I)
 
 <details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/iBHfdh_HgZU" title="MoSCoW : j'ai priorisé 280 projets avec 4 lettres" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/VHCanLQqj-I" title="Prioriser avec la méthode MoSCoW" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
