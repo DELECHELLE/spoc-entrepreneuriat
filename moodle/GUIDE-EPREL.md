@@ -27,10 +27,10 @@ Après toute modification d'une page : relancer `py -3.12 moodle/style_tableaux.
 
 ## Deux promos, deux rythmes : FI et FA (22 décembre 2026)
 
-Effectif 2026-2027 : 37 étudiants en formation initiale (FI) et 25 alternants (FA), parcours A ou C. Les alternants ne sont en formation qu'une semaine sur deux environ : même contenu, mais calendrier distinct et binômes séparés.
+Effectif 2026-2027 : 39 étudiants inscrits en formation initiale (FI) et 25 alternants (FA), répartis dans les groupes FI et FA le 22 décembre 2026, parcours A ou C. Les alternants ne sont en formation qu'une semaine sur deux environ : même contenu, mais calendrier distinct et binômes séparés.
 
 - [x] deux groupes promo **FA** et **FI** (à remplir à l'inscription des étudiants : c'est ce qui donne accès au bon choix de binôme) ;
-- [x] 19 groupes « FI · Binôme 01 à 19 » et 13 groupes « FA · Binôme 01 à 13 », tous dans le groupement « Binômes SPOC » (les devoirs n'ont donc pas changé) ;
+- [x] 20 groupes « FI · Binôme 01 à 20 » et 13 groupes « FA · Binôme 01 à 13 », tous dans le groupement « Binômes SPOC » (les devoirs n'ont donc pas changé) ;
 - [x] deux activités « Choix du binôme (FI) » et « Choix du binôme (FA) », chacune réservée à sa promo et invisible pour l'autre ;
 - [x] dates 2026-2027 posées le 22 décembre 2026 : chaque devoir porte la date des FI, et une dérogation de groupe (groupe FA) donne leur date aux alternants.
 
