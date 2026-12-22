@@ -74,6 +74,7 @@ Toutes les vidéos YouTube ci-dessous ont été testées en lecture intégrée e
 
 | Capsule | Vidéo | Source | Durée | Lien |
 |---|---|---|---|---|
+| 5.1 | Le seuil de rentabilité | ESSCA | 2:09 | https://www.youtube.com/watch?v=6GVafuutE5E |
 | 5.1 | Comment réaliser le plan de financement initial ? | Bpifrance (Les Tutos Créa) | 1:28 | https://www.youtube.com/watch?v=dTd7CFxIE3U |
 | 5.1 | Comment établir le plan de trésorerie mensuel ? | Bpifrance (Les Tutos Créa) | 1:55 | https://www.youtube.com/watch?v=WRDAiaHaIt4 |
 | 5.1 | Identifier les solutions de financement | Bpifrance (Les Tutos Créa) | 1:25 | https://www.youtube.com/watch?v=AmlYtSCIUbU |

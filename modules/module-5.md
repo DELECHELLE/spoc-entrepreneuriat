@@ -14,7 +14,7 @@
 
 | Étape | Durée |
 |---|---|
-| Capsules vidéo (4) | 15 min |
+| Capsules vidéo (5) | 15 min |
 | Lecture : fiche synthèse | 15 min |
 | Activité en binôme | 50 min |
 | Quiz | 10 min |
@@ -23,7 +23,19 @@
 
 Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 2026), sauf mention contraire. Cliquez sur une vignette pour ouvrir la vidéo ; le code d'intégration pour EPREL (Moodle) est sous chaque vidéo.
 
-### Capsule 5.1 : Financer son projet
+### Capsule 5.1 : Seuil de rentabilité et financement
+
+[![Le seuil de rentabilité](https://img.youtube.com/vi/6GVafuutE5E/mqdefault.jpg)](https://www.youtube.com/watch?v=6GVafuutE5E)
+
+**Le seuil de rentabilité** · ESSCA · 2:09 · [voir sur YouTube](https://www.youtube.com/watch?v=6GVafuutE5E)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/6GVafuutE5E" title="Le seuil de rentabilité" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
 
 [![Comment réaliser le plan de financement initial ?](https://img.youtube.com/vi/dTd7CFxIE3U/mqdefault.jpg)](https://www.youtube.com/watch?v=dTd7CFxIE3U)
 
