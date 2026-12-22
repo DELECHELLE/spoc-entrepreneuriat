@@ -4,12 +4,24 @@ Ce dossier contient tout ce qu'il faut pour monter le SPOC dans un espace de cou
 
 | Fichier | Usage dans Moodle |
 |---|---|
-| `gift/quiz-module-1.gift` à `quiz-module-6.gift` | Import dans la **banque de questions** (58 questions avec rétroaction) |
+| `gift/quiz-module-1.gift` à `quiz-module-6.gift` | Import dans la **banque de questions** (30 questions avec rétroaction, 5 par module) |
 | `pages/module-1.html` à `module-6.html` | Contenu des ressources **Page** (objectifs, vidéos, fiche synthèse, activité) |
 | `pages/evaluation.html` | Page « Modalités d'évaluation » |
 | `pages/ressources.html` | Page « Ressources » (médiathèque, livres, outils, institutions) |
+| `../gabarit-dossier.md` | Fichier à déposer dans la section 0 : le gabarit du dossier de projet (5 pages) que les binômes remplissent |
 
 Temps d'installation estimé : 2 h à 2 h 30 la première fois.
+
+## Version simplifiée (22 décembre 2026)
+
+Le SPOC a été allégé : environ 10 h au lieu de 14 h, une page à rendre par module, quiz de 5 questions, grille de 5 critères sur 4. Conséquences pour l'installation :
+
+- [x] les 8 pages en ligne ont été remplacées par la version simplifiée, tableaux stylés (22 décembre 2026) ;
+- [x] les sections 3 et 4 sont renommées (« Le modèle économique », « Le produit minimum (MVP) ») ;
+- [x] `gabarit-dossier.md` est déposé dans « Vue d'ensemble » (ressource « Gabarit du dossier de projet ») ;
+- le reste de la liste ci-dessous est inchangé (quiz, groupes, devoirs, carnet de notes, vue étudiant).
+
+Après toute modification d'une page : relancer `py -3.12 moodle/style_tableaux.py` avant de la recoller, sinon les tableaux s'affichent sans bordures. La page « Ressources » en ligne ne contient pas les trois rubriques réservées à l'enseignant (vérification des références, critères de remplacement, bonnes pratiques d'intégration).
 
 ## État de l'installation (19 décembre 2026)
 
@@ -18,9 +30,9 @@ Cours EPREL id 25821, « R6.01 Initiation à l'entrepreneuriat (SPOC) - BUT Info
 - [x] Étape 0 : espace de cours créé
 - [x] Sections : Vue d'ensemble + 6 modules (avec semaine) + « Évaluation finale », toutes nommées
 - [x] Étape 3 : 8 pages en ligne (modules 1 à 6, « Modalités d'évaluation » dans la dernière section, « Ressources » dans Vue d'ensemble)
-- [ ] Étape 4 : import des 6 fichiers GIFT, puis 6 tests
-- [ ] Étape 2 : groupes et groupement « Binômes SPOC »
-- [ ] Étapes 5 et 6 : devoirs intermédiaires et devoir final avec grille
+- [x] Étape 4 : 30 questions importées (6 catégories « SPOC entrepreneuriat / Module N ») et 6 tests « Quiz module N » créés le 22 décembre 2026 (tentatives illimitées, note la plus haute, feedback immédiat, réponses mélangées, sans limite de temps, note sur 5). Restent à régler : l'achèvement des tests et leur coefficient 0 dans le carnet de notes (étape 7)
+- [x] Étape 2 : 30 groupes vides « Binôme 01 » à « Binôme 30 », groupement « Binômes SPOC » et activité « Choix du binôme » dans Vue d'ensemble (2 places par binôme, changement autorisé, résultats nominatifs), créés le 22 décembre 2026. **Reste à fixer la date de clôture du choix** (fin de semaine 1), puis à affecter à la main les étudiants restés seuls (trinôme si l'effectif est impair) et à supprimer les groupes vides. Les quiz ont leur achèvement (« recevoir une note ») et un coefficient 0 dans le carnet
+- [x] Étapes 5 et 6 : 5 devoirs intermédiaires non notés (sections 1 à 5) et devoir final sur 20 (section 7) créés le 22 décembre 2026, tous en remise de groupe sur « Binômes SPOC » (groupe obligatoire pour déposer), fichiers + texte en ligne, achèvement à la remise. Devoir final : grille « 5 critères notés sur 4 » prête à l'usage, accès conditionné aux 6 quiz terminés. **Aucune date limite n'est posée** : à fixer quand le calendrier sera connu
 - [ ] Étapes 7 à 9 : carnet de notes, calendrier, vue étudiant
 
 Ordre conseillé pour finir : étape 4, étape 2, étapes 5 et 6, puis 7 à 9 (environ 1 h).
@@ -44,9 +56,9 @@ Renommer les sections :
 | Section | Titre | Contenu à créer |
 |---|---|---|
 | 0 | Présentation | Forum Annonces (existe déjà), forum « Questions sur le SPOC », Page « Modalités d'évaluation », Page « Ressources » |
-| 1 | Semaine 1 · Module 1 : écosystème startup | Page, Test, Devoir (carte de l'écosystème) |
+| 1 | Semaine 1 · Module 1 : écosystème startup | Page, Test, Devoir (problèmes vécus et structures repérées) |
 | 2 | Semaine 1 · Module 2 : de l'idée à l'opportunité | Page, Test, Devoir (fiche problème) |
-| 3 | Semaine 2 · Module 3 : business model | Page, Test, Devoir (BMC) |
+| 3 | Semaine 2 · Module 3 : le modèle économique | Page, Test, Devoir (page 2 du dossier) |
 | 4 | Semaine 3 · Module 4 : MVP | Page, Test, Devoir (spécification MVP) |
 | 5 | Semaine 3 · Module 5 : financer, protéger, structurer | Page, Test, Devoir (budget et statut) |
 | 6 | Semaine 4 · Module 6 : pitcher et lancer | Page, Test |
@@ -85,7 +97,7 @@ Achèvement de chaque Page : « L'étudiant doit afficher cette activité ».
 2. Fichier : `quiz-module-1.gift`, puis **Importer** et **Continuer**.
 3. Recommencer pour les modules 2 à 6.
 
-Chaque fichier crée automatiquement sa catégorie « SPOC entrepreneuriat / Module N ». Vérifier dans la banque : 10 questions par module (8 pour le module 6).
+Chaque fichier crée automatiquement sa catégorie « SPOC entrepreneuriat / Module N ». Vérifier dans la banque : 5 questions par module.
 
 ### 4.2 Créer un test par module
 
@@ -100,7 +112,7 @@ Chaque fichier crée automatiquement sa catégorie « SPOC entrepreneuriat / Mod
 | Comportement des questions | **Feedback immédiat** (l'étudiant voit la correction après chaque question) |
 | Options de relecture | Tout cocher « Immédiatement après la tentative » |
 | Mélanger les réponses | Oui |
-| Achèvement | Recevoir une note, ou note de passage 6/10 si vous voulez l'exiger |
+| Achèvement | Recevoir une note, ou note de passage 3/5 si vous voulez l'exiger |
 | Temps | Pas de limite (accessibilité) |
 
 Puis **Questions > Ajouter > depuis la banque de questions**, choisir la catégorie du module, tout sélectionner.
@@ -111,11 +123,11 @@ Puis **Questions > Ajouter > depuis la banque de questions**, choisir la catégo
 
 | Section | Nom du devoir | Fichiers attendus | Date limite |
 |---|---|---|---|
-| 1 | Carte de l'écosystème | Image ou PDF + commentaire | Fin de semaine 1 |
-| 2 | Fiche problème, persona et preuves | `probleme.md` ou PDF | Fin de semaine 2 |
-| 3 | Business Model Canvas et hypothèses | `business-model.md` ou PDF | Fin de semaine 2 |
-| 4 | Spécification du MVP | `mvp.md` ou PDF | Fin de semaine 3 |
-| 5 | Budget, statut, PI et RGPD | PDF + tableur | Fin de semaine 3 |
+| 1 | Problèmes vécus et structures repérées | Texte en ligne ou PDF (une demi-page) | Fin de semaine 1 |
+| 2 | Dossier, page 1 : le problème | PDF ou Markdown | Fin de semaine 2 |
+| 3 | Dossier, page 2 : le modèle économique | PDF ou Markdown | Fin de semaine 2 |
+| 4 | Dossier, page 3 : le produit minimum | PDF ou Markdown | Fin de semaine 3 |
+| 5 | Dossier, page 4 : l'argent et le droit | PDF ou Markdown | Fin de semaine 3 |
 
 Réglages communs :
 - Consignes : copier la section « Activité en binôme » de la page du module.
@@ -128,24 +140,23 @@ Réglages communs :
 
 Dans la section 7, un **Devoir** « Évaluation finale : dossier de projet et pitch vidéo » :
 - Remise en groupe : Oui, groupement Binômes SPOC.
-- Fichiers acceptés : PDF, tableur, MP4. **Taille du pitch vidéo** : une vidéo de 3 min pèse souvent 50 à 300 Mo. Si la limite d'EPREL est plus basse, demander aux étudiants de déposer la vidéo sur la plateforme vidéo de l'université (ou en lien non répertorié) et de coller le lien en texte en ligne.
+- Fichiers acceptés : PDF, Markdown, MP4. **Taille du pitch vidéo** : une vidéo de 2 min pèse souvent 30 à 200 Mo. Si la limite d'EPREL est plus basse, demander aux étudiants de déposer la vidéo sur la plateforme vidéo de l'université (ou en lien non répertorié) et de coller le lien en texte en ligne.
 - Date limite : la veille du départ en stage.
 - Méthode d'évaluation avancée : **Grille d'évaluation critériée** (« Rubric »).
 
 ### Grille critériée à saisir
 
-Moodle additionne les points de la grille. Pour respecter la pondération 60/40 d'`evaluation.md`, les coefficients sont intégrés dans les points (total sur 100) :
+Cinq critères notés de 0 à 4, sans coefficient : Moodle additionne les points, le total est directement sur 20.
 
-| Critère | Niveau 0 | 1 | 2 | 3 | 4 | 5 |
-|---|---|---|---|---|---|---|
-| 1. Problème validé (15 %) | 0 | 3 | 6 | 9 | 12 | 15 |
-| 2. Cohérence du BMC (15 %) | 0 | 3 | 6 | 9 | 12 | 15 |
-| 3. Périmètre MVP (15 %) | 0 | 3 | 6 | 9 | 12 | 15 |
-| 4. Réalisme du budget (15 %) | 0 | 3 | 6 | 9 | 12 | 15 |
-| 5. Qualité du pitch (30 %) | 0 | 6 | 12 | 18 | 24 | 30 |
-| 6. Travail en binôme (10 %) | 0 | 2 | 4 | 6 | 8 | 10 |
+| Critère | Niveau 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| 1. Problème validé | 0 | 1 | 2 | 3 | 4 |
+| 2. Modèle économique et budget | 0 | 1 | 2 | 3 | 4 |
+| 3. Produit minimum | 0 | 1 | 2 | 3 | 4 |
+| 4. Clarté du récit | 0 | 1 | 2 | 3 | 4 |
+| 5. Forme et travail à deux | 0 | 1 | 2 | 3 | 4 |
 
-Note maximale du devoir : **100** (Moodle convertit ensuite en /20 dans le carnet si vous le souhaitez). Le texte de chaque niveau est dans `evaluation.md` (descripteurs 0, 1, 3 et 5 ; les niveaux 2 et 4 sont intermédiaires).
+Note maximale du devoir : **20**. Le texte de chaque niveau est dans `evaluation.md` (descripteurs 0, 2 et 4 ; les niveaux 1 et 3 sont intermédiaires).
 
 Après création, **Enregistrer comme modèle** la grille pour la réutiliser l'année suivante.
 

@@ -2,17 +2,17 @@
 $CATEGORY: $course$/SPOC entrepreneuriat/Module 1
 
 ::M1-Q01::Qu'est-ce qui distingue fondamentalement une startup d'une entreprise classique ? {
-	~Son secteur, forcément numérique#Non. Le critère est la recherche d'un modèle reproductible et scalable, pas le secteur.
-	=Le fait qu'elle cherche encore un modèle économique reproductible et à forte croissance#Exact. Le critère est la recherche d'un modèle reproductible et scalable, pas le secteur.
-	~L'âge de ses fondateurs#Non. Le critère est la recherche d'un modèle reproductible et scalable, pas le secteur.
-	~Le fait qu'elle ait levé des fonds#Non. Le critère est la recherche d'un modèle reproductible et scalable, pas le secteur.
+	~Son secteur, forcément numérique#Non. Le critère est la recherche d'un modèle reproductible et à forte croissance, pas le secteur.
+	=Le fait qu'elle cherche encore un modèle économique reproductible et à forte croissance#Exact. Le critère est la recherche d'un modèle reproductible et à forte croissance, pas le secteur.
+	~L'âge de ses fondateurs#Non. Le critère est la recherche d'un modèle reproductible et à forte croissance, pas le secteur.
+	~Le fait qu'elle ait levé des fonds#Non. Le critère est la recherche d'un modèle reproductible et à forte croissance, pas le secteur.
 }
 
-::M1-Q02::Une scale-up est \: {
-	=une startup qui a trouvé son modèle et cherche à le déployer à grande échelle#Exact. La scale-up a trouvé son product-market fit et passe à l'échelle.
-	~une startup en difficulté#Non. La scale-up a trouvé son product-market fit et passe à l'échelle.
-	~un synonyme d'incubateur#Non. La scale-up a trouvé son product-market fit et passe à l'échelle.
-	~une entreprise cotée en bourse#Non. La scale-up a trouvé son product-market fit et passe à l'échelle.
+::M1-Q02::Un binôme de BUT crée une agence qui réalise des sites vitrines pour des commerçants. Est-ce une startup au sens du module ? {
+	~Oui, car c'est du numérique#Non. Une entreprise de prestation exécute un modèle connu.
+	~Oui, car les fondateurs sont jeunes#Non. Une entreprise de prestation exécute un modèle connu.
+	=Non, car le modèle (prestation facturée) est connu \: c'est une entreprise classique, ce qui n'a rien de péjoratif#Exact. Une entreprise de prestation exécute un modèle connu.
+	~Non, car il faut au moins dix salariés#Non. Une entreprise de prestation exécute un modèle connu.
 }
 
 ::M1-Q03::Selon l'effectuation, l'entrepreneur expérimenté \: {
@@ -29,44 +29,9 @@ $CATEGORY: $course$/SPOC entrepreneuriat/Module 1
 	~Prix étudiant pour l'innovation technologique#Non. Pôle étudiant pour l'innovation, le transfert et l'entrepreneuriat.
 }
 
-::M1-Q05::Un étudiant de BUT 3 inscrit à l'IUT qui demande le statut national d'étudiant-entrepreneur \: {
-	~doit obligatoirement s'inscrire au D2E#Non. Pour un étudiant en cours de cursus, le D2E est une option.
-	=peut demander le SNEE, l'inscription au D2E étant possible mais non obligatoire pour lui#Exact. Pour un étudiant en cours de cursus, le D2E est une option.
-	~perd son statut étudiant#Non. Pour un étudiant en cours de cursus, le D2E est une option.
-	~doit avoir déjà créé son entreprise#Non. Pour un étudiant en cours de cursus, le D2E est une option.
-}
-
-::M1-Q06::Pour un jeune diplômé qui veut le SNEE, l'inscription au D2E \: {
-	=est obligatoire#Exact. Le D2E permet au jeune diplômé de conserver un statut étudiant.
-	~est interdite#Non. Le D2E permet au jeune diplômé de conserver un statut étudiant.
-	~remplace le diplôme de BUT#Non. Le D2E permet au jeune diplômé de conserver un statut étudiant.
-	~n'existe pas#Non. Le D2E permet au jeune diplômé de conserver un statut étudiant.
-}
-
-::M1-Q07::Quel acteur opère pour le compte de l'État le concours d'innovation i-Lab ? {
-	~La CNIL#Non. Bpifrance opère les concours d'innovation (i-PhD, i-Lab, i-Nov) pour l'État.
-	~L'INPI#Non. Bpifrance opère les concours d'innovation (i-PhD, i-Lab, i-Nov) pour l'État.
-	=Bpifrance#Exact. Bpifrance opère les concours d'innovation (i-PhD, i-Lab, i-Nov) pour l'État.
-	~La CCI#Non. Bpifrance opère les concours d'innovation (i-PhD, i-Lab, i-Nov) pour l'État.
-}
-
-::M1-Q08::Quelle est la différence principale entre un incubateur et un accélérateur ? {
-	~Aucune, ce sont des synonymes#Non. Différence de phase et d'intensité.
-	=L'incubateur accompagne les phases amont (idée, prototype) sur une durée longue ; l'accélérateur propose un programme court et intensif à une startup déjà lancée#Exact. Différence de phase et d'intensité.
-	~L'accélérateur est réservé aux étudiants#Non. Différence de phase et d'intensité.
-	~L'incubateur prête de l'argent, l'accélérateur jamais#Non. Différence de phase et d'intensité.
-}
-
-::M1-Q09::Un prêt d'honneur (Initiative France, Réseau Entreprendre) est \: {
-	~un prêt à l'entreprise avec garantie personnelle#Non. Prêt personnel à taux zéro, effet de levier sur le prêt bancaire.
-	=un prêt personnel au créateur, sans intérêt, qui renforce ses fonds propres et facilite l'obtention d'un prêt bancaire#Exact. Prêt personnel à taux zéro, effet de levier sur le prêt bancaire.
-	~une subvention non remboursable#Non. Prêt personnel à taux zéro, effet de levier sur le prêt bancaire.
-	~une prise de participation au capital#Non. Prêt personnel à taux zéro, effet de levier sur le prêt bancaire.
-}
-
-::M1-Q10::Un binôme de BUT crée une agence qui réalise des sites vitrines pour des commerçants. Est-ce une startup au sens du module ? {
-	~Oui, car c'est du numérique#Non. Une entreprise de prestation exécute un modèle connu.
-	~Oui, car les fondateurs sont jeunes#Non. Une entreprise de prestation exécute un modèle connu.
-	=Non, car le modèle (prestation facturée) est connu \: c'est une entreprise classique, ce qui n'a rien de péjoratif#Exact. Une entreprise de prestation exécute un modèle connu.
-	~Non, car il faut au moins dix salariés#Non. Une entreprise de prestation exécute un modèle connu.
+::M1-Q05::Que permet le statut national d'étudiant-entrepreneur (SNEE) à un étudiant de BUT 3 ? {
+	~De toucher un salaire versé par l'État#Non. Le SNEE apporte un accompagnement et un réseau ; il est gratuit pour un étudiant inscrit.
+	=D'être accompagné par deux tuteurs et d'accéder au réseau PEPITE, tout en restant étudiant#Exact. Le SNEE apporte un accompagnement et un réseau ; il est gratuit pour un étudiant inscrit.
+	~D'être dispensé des examens du semestre#Non. Le SNEE apporte un accompagnement et un réseau ; il est gratuit pour un étudiant inscrit.
+	~De créer une entreprise sans aucune formalité#Non. Le SNEE apporte un accompagnement et un réseau ; il est gratuit pour un étudiant inscrit.
 }

@@ -1,56 +1,35 @@
 // SPOC Initiation à l'entrepreneuriat - Module 6 : Pitcher et lancer
 $CATEGORY: $course$/SPOC entrepreneuriat/Module 6
 
-::M6-Q01::La règle 10/20/30 de Guy Kawasaki signifie \: {
-	~10 minutes, 20 diapositives, 30 questions#Non. 10 diapositives, 20 minutes, 30 points.
-	=10 diapositives, 20 minutes, police d'au moins 30 points#Exact. 10 diapositives, 20 minutes, 30 points.
-	~10 investisseurs, 20 rendez-vous, 30 % de capital#Non. 10 diapositives, 20 minutes, 30 points.
-	~10 % de marge, 20 clients, 30 jours#Non. 10 diapositives, 20 minutes, 30 points.
+::M6-Q01::Pour un pitch de 2 minutes en 5 diapositives, le temps moyen par diapositive est d'environ \: {
+	~5 secondes#Non. 120 s ÷ 5 \= 24 s.
+	=24 secondes#Exact. 120 s ÷ 5 \= 24 s.
+	~1 minute#Non. 120 s ÷ 5 \= 24 s.
+	~2 minutes#Non. 120 s ÷ 5 \= 24 s.
 }
 
-::M6-Q02::Pour un pitch de 3 minutes en 10 diapositives, le temps moyen par diapositive est d'environ \: {
-	~5 secondes#Non. 180 s ÷ 10 \= 18 s.
-	=18 secondes#Exact. 180 s ÷ 10 \= 18 s.
-	~1 minute#Non. 180 s ÷ 10 \= 18 s.
-	~3 minutes#Non. 180 s ÷ 10 \= 18 s.
+::M6-Q02::Dans quel ordre le deck du SPOC raconte-t-il l'histoire du projet ? {
+	~Équipe, technologies utilisées, fonctionnalités, prix#Non. Le pitch va du problème à la demande.
+	=Problème, solution, modèle économique, preuves et prochain test, équipe et demande#Exact. Le pitch va du problème à la demande.
+	~Solution, démonstration complète, remerciements#Non. Le pitch va du problème à la demande.
+	~Demande de financement, puis tout le reste s'il reste du temps#Non. Le pitch va du problème à la demande.
 }
 
-::M6-Q03::Sur la diapositive « Concurrence », la meilleure réponse est \: {
-	~« Nous n'avons aucun concurrent »#Non. « Pas de concurrent » signale en général un manque d'analyse ou de marché.
-	=Un tableau qui inclut les alternatives actuelles (y compris Excel ou ne rien faire) et votre différence#Exact. « Pas de concurrent » signale en général un manque d'analyse ou de marché.
-	~La liste de toutes les startups du monde du secteur#Non. « Pas de concurrent » signale en général un manque d'analyse ou de marché.
-	~Omettre la diapositive#Non. « Pas de concurrent » signale en général un manque d'analyse ou de marché.
-}
-
-::M6-Q04::Sur la diapositive « Marché », quelle formulation est la plus crédible ? {
-	~« Le marché mondial des applications vaut des milliards, il nous suffit de 1 % »#Non. Chiffre sourcé, part atteignable justifiée par un canal.
-	=« N salles indépendantes en France (chiffre sourcé \: INSEE, fédération professionnelle), dont 10 % atteignables en 3 ans via notre partenaire éditeur »#Exact. Chiffre sourcé, part atteignable justifiée par un canal.
-	~« Tout le monde a un smartphone »#Non. Chiffre sourcé, part atteignable justifiée par un canal.
-	~« Le marché est énorme »#Non. Chiffre sourcé, part atteignable justifiée par un canal.
-}
-
-::M6-Q05::Dans un go-to-market minimal, il est conseillé au début \: {
-	~d'ouvrir tous les canaux en même temps#Non. Focalisation et apprentissage.
-	=de se concentrer sur un canal principal, mesuré, et de faire des choses qui ne passent pas à l'échelle#Exact. Focalisation et apprentissage.
-	~d'attendre que le produit soit parfait#Non. Focalisation et apprentissage.
-	~d'acheter de la publicité télévisée#Non. Focalisation et apprentissage.
-}
-
-::M6-Q06::Face à l'objection « C'est déjà fait », la réponse la plus convaincante \: {
+::M6-Q03::Face à l'objection « C'est déjà fait », la réponse la plus convaincante \: {
 	~nie l'existence de concurrents#Non. Preuves issues de la validation.
 	=s'appuie sur des preuves de ce que les solutions existantes ne résolvent pas pour votre persona#Exact. Preuves issues de la validation.
 	~critique personnellement les concurrents#Non. Preuves issues de la validation.
 	~promet une technologie secrète#Non. Preuves issues de la validation.
 }
 
-::M6-Q07::Un jeune diplômé de BUT qui veut développer son projet avec le statut étudiant-entrepreneur doit \: {
-	=s'inscrire au D2E#Exact. Le D2E est obligatoire pour un jeune diplômé.
-	~se réinscrire en BUT 3#Non. Le D2E est obligatoire pour un jeune diplômé.
-	~créer une SAS avant de candidater#Non. Le D2E est obligatoire pour un jeune diplômé.
-	~obtenir un prêt d'honneur#Non. Le D2E est obligatoire pour un jeune diplômé.
+::M6-Q04::Pour trouver vos 10 premiers utilisateurs, il est conseillé \: {
+	~d'acheter de la publicité sur tous les réseaux#Non. Peu d'utilisateurs, mais accompagnés \: c'est ainsi qu'un outil est adopté.
+	=d'aller les chercher à la main, là où ils sont déjà, et de les accompagner dans la prise en main#Exact. Peu d'utilisateurs, mais accompagnés \: c'est ainsi qu'un outil est adopté.
+	~d'attendre que le produit soit parfait#Non. Peu d'utilisateurs, mais accompagnés \: c'est ainsi qu'un outil est adopté.
+	~d'ouvrir tous les canaux en même temps#Non. Peu d'utilisateurs, mais accompagnés \: c'est ainsi qu'un outil est adopté.
 }
 
-::M6-Q08::Pourquoi sous-titrer le pitch vidéo ? {
+::M6-Q05::Pourquoi sous-titrer le pitch vidéo ? {
 	~Ce n'est pas utile#Non. Accessibilité et compréhension.
 	=Pour l'accessibilité (personnes sourdes ou malentendantes, visionnage sans son) et la clarté#Exact. Accessibilité et compréhension.
 	~Pour allonger la vidéo#Non. Accessibilité et compréhension.

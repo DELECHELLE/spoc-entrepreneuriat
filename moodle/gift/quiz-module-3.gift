@@ -1,72 +1,37 @@
-// SPOC Initiation à l'entrepreneuriat - Module 3 : Le business model
+// SPOC Initiation à l'entrepreneuriat - Module 3 : Le modèle économique
 $CATEGORY: $course$/SPOC entrepreneuriat/Module 3
 
-::M3-Q01::Dans quel ordre se déroule la boucle du Lean Startup ? {
-	~Mesurer, construire, apprendre#Non. Build, measure, learn.
-	=Construire, mesurer, apprendre#Exact. Build, measure, learn.
-	~Apprendre, construire, vendre#Non. Build, measure, learn.
-	~Planifier, coder, livrer#Non. Build, measure, learn.
-}
-
-::M3-Q02::Un pivot, c'est \: {
+::M3-Q01::Un pivot, c'est \: {
 	~abandonner le projet#Non. Le pivot conserve l'apprentissage.
 	=changer un élément fondamental du modèle en conservant ce qui a été appris#Exact. Le pivot conserve l'apprentissage.
 	~changer de langage de programmation#Non. Le pivot conserve l'apprentissage.
 	~lever des fonds#Non. Le pivot conserve l'apprentissage.
 }
 
-::M3-Q03::Quelle hypothèse faut-il tester en premier ? {
+::M3-Q02::Dans le canevas en 5 cases, « gratuit pour tous, offre premium à 2 €/mois » se range dans la case \: {
+	~Client#Non. La case Revenus dit qui paie, combien et à quel rythme.
+	~Solution (proposition de valeur)#Non. La case Revenus dit qui paie, combien et à quel rythme.
+	=Revenus#Exact. La case Revenus dit qui paie, combien et à quel rythme.
+	~Coûts principaux#Non. La case Revenus dit qui paie, combien et à quel rythme.
+}
+
+::M3-Q03::Quel modèle de revenus correspond à « 2 % prélevés sur chaque mission entre un freelance et une entreprise » ? {
+	~Abonnement#Non. Pourcentage prélevé sur chaque transaction entre deux parties.
+	~Freemium#Non. Pourcentage prélevé sur chaque transaction entre deux parties.
+	=Commission#Exact. Pourcentage prélevé sur chaque transaction entre deux parties.
+	~Vente à l'unité#Non. Pourcentage prélevé sur chaque transaction entre deux parties.
+}
+
+::M3-Q04::Quelle hypothèse faut-il tester en premier ? {
 	~La plus facile à tester#Non. Importance élevée, preuve faible.
 	=Celle qui est la plus importante et la moins prouvée#Exact. Importance élevée, preuve faible.
 	~La faisabilité technique, toujours#Non. Importance élevée, preuve faible.
 	~Celle qui plaît le plus à l'équipe#Non. Importance élevée, preuve faible.
 }
 
-::M3-Q04::Combien de blocs compte le Business Model Canvas ? {
-	~6#Non. 9 blocs.
-	~7#Non. 9 blocs.
-	=9#Exact. 9 blocs.
-	~12#Non. 9 blocs.
-}
-
-::M3-Q05::Dans le BMC, « Éditeurs de logiciels de caisse qui intègrent notre module » relève du bloc \: {
-	~Segments de clients#Non. Ils contribuent à la distribution sans être clients.
-	=Partenaires clés#Exact. Ils contribuent à la distribution sans être clients.
-	~Structure de coûts#Non. Ils contribuent à la distribution sans être clients.
-	~Proposition de valeur#Non. Ils contribuent à la distribution sans être clients.
-}
-
-::M3-Q06::Quel modèle de revenus correspond à « 2 % de commission prélevés sur chaque mission entre un freelance et une entreprise » ? {
-	~SaaS#Non. Commission sur les transactions entre deux faces.
-	~Licence#Non. Commission sur les transactions entre deux faces.
-	=Marketplace#Exact. Commission sur les transactions entre deux faces.
-	~Publicité#Non. Commission sur les transactions entre deux faces.
-}
-
-::M3-Q07::Une startup dépense 6 000 € en marketing en un mois et gagne 40 nouveaux clients. Son CAC vaut \: {
-	~40 €#Non. 6 000 ÷ 40 \= 150 €.
-	=150 €#Exact. 6 000 ÷ 40 \= 150 €.
-	~240 €#Non. 6 000 ÷ 40 \= 150 €.
-	~6 000 €#Non. 6 000 ÷ 40 \= 150 €.
-}
-
-::M3-Q08::Un abonnement rapporte 20 €/mois, avec 100 % de marge brute (simplification) et une résiliation de 5 % par mois. La LTV approximative est \: {
-	~100 €#Non. Durée de vie ≈ 1 ÷ 0,05 \= 20 mois ; 20 € × 20 \= 400 €.
-	=400 €#Exact. Durée de vie ≈ 1 ÷ 0,05 \= 20 mois ; 20 € × 20 \= 400 €.
-	~2 000 €#Non. Durée de vie ≈ 1 ÷ 0,05 \= 20 mois ; 20 € × 20 \= 400 €.
-	~20 €#Non. Durée de vie ≈ 1 ÷ 0,05 \= 20 mois ; 20 € × 20 \= 400 €.
-}
-
-::M3-Q09::Avec la LTV de la question 8 et un CAC de 200 €, le projet respecte-t-il la règle LTV > 3 × CAC ? {
-	~Oui, ratio de 3#Non. 400 ÷ 200 \= 2, inférieur à 3.
-	=Non, ratio de 2#Exact. 400 ÷ 200 \= 2, inférieur à 3.
-	~Oui, ratio de 20#Non. 400 ÷ 200 \= 2, inférieur à 3.
-	~On ne peut pas savoir#Non. 400 ÷ 200 \= 2, inférieur à 3.
-}
-
-::M3-Q10::Lequel de ces tests respecte les contraintes du module (moins de 50 €, une semaine, sans entretien externe) ? {
+::M3-Q05::Lequel de ces tests respecte les contraintes du module (moins de 50 €, une semaine, sans entretien externe) ? {
 	~Développer l'application complète puis observer les ventes#Non. Gratuit ou presque, rapide, sans entretien.
-	~Interviewer 20 directeurs de salles de sport#Non. Gratuit ou presque, rapide, sans entretien.
-	=Publier une landing page et mesurer le taux d'inscription sur 7 jours#Exact. Gratuit ou presque, rapide, sans entretien.
+	~Interviewer 20 responsables de CFA#Non. Gratuit ou presque, rapide, sans entretien.
+	=Publier une page d'atterrissage et mesurer le taux d'inscription sur 7 jours#Exact. Gratuit ou presque, rapide, sans entretien.
 	~Acheter une étude de marché à 2 000 €#Non. Gratuit ou presque, rapide, sans entretien.
 }

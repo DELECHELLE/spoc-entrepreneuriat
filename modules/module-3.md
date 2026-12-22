@@ -1,26 +1,25 @@
-# Module 3 : Le business model
+# Module 3 : Le modèle économique
 
-**Durée : 2 h 30** · Semaine 2 · Axe R6.01 : business plan et business model
+**Durée : 1 h 30** · Semaine 2 · Axe R6.01 : business plan et business model
 
 ## Objectifs pédagogiques
 
 À la fin du module, l'étudiant est capable de :
 
-1. Expliquer le cycle construire-mesurer-apprendre du Lean Startup et la notion de pivot.
-2. Identifier les hypothèses les plus risquées d'un projet et concevoir un test rapide et peu coûteux.
-3. Remplir les 9 blocs du Business Model Canvas (BMC) de façon cohérente.
-4. Formuler une proposition de valeur qui répond au problème validé au module 2.
-5. Choisir un modèle de revenus adapté parmi les modèles du numérique.
-6. Calculer et interpréter le CAC, la LTV et le ratio LTV/CAC.
+1. Décrire son projet dans un canevas en 5 cases cohérent avec le problème validé au module 2.
+2. Choisir un modèle de revenus (abonnement, freemium ou commission) et fixer un prix indicatif.
+3. Formuler son hypothèse la plus risquée et concevoir un test rapide, peu coûteux, avec un seuil fixé à l'avance.
 
-## Déroulé (2 h 30)
+## Déroulé (1 h 30)
 
 | Étape | Durée |
 |---|---|
-| Capsules vidéo (4) | 35 min |
-| Lecture : fiche synthèse | 20 min |
-| Activité en binôme | 80 min |
-| Quiz | 15 min |
+| Capsules vidéo (3) | 10 min |
+| Lecture : fiche synthèse | 15 min |
+| Activité en binôme | 55 min |
+| Quiz | 10 min |
+
+Le **modèle économique** (business model) répond à une question simple : qui paie, combien, et pourquoi cela couvre-t-il vos coûts ?
 
 ## Capsules vidéo
 
@@ -40,19 +39,7 @@ Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 20
 
 </details>
 
-### Capsule 3.2 : Le Business Model Canvas
-
-[![Business Model Canvas : exemple en français](https://img.youtube.com/vi/JNpz47Ezr78/mqdefault.jpg)](https://www.youtube.com/watch?v=JNpz47Ezr78)
-
-**Business Model Canvas : exemple en français** · Draw my economy · 5:00 · [voir sur YouTube](https://www.youtube.com/watch?v=JNpz47Ezr78)
-
-<details><summary>Code d'intégration (EPREL / Moodle)</summary>
-
-```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/JNpz47Ezr78" title="Business Model Canvas : exemple en français" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-```
-
-</details>
+### Capsule 3.2 : Le modèle économique
 
 [![Comment élaborer le modèle économique ?](https://img.youtube.com/vi/d6R3KPiY8dE/mqdefault.jpg)](https://www.youtube.com/watch?v=d6R3KPiY8dE)
 
@@ -66,31 +53,7 @@ Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 20
 
 </details>
 
-[![Présenter le projet avec l'outil Lean Canvas](https://img.youtube.com/vi/aJcR0VxBST0/mqdefault.jpg)](https://www.youtube.com/watch?v=aJcR0VxBST0)
-
-**Présenter le projet avec l'outil Lean Canvas** · Bpifrance (Les Tutos Créa) · 1:32 · [voir sur YouTube](https://www.youtube.com/watch?v=aJcR0VxBST0)
-
-<details><summary>Code d'intégration (EPREL / Moodle)</summary>
-
-```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/aJcR0VxBST0" title="Présenter le projet avec l'outil Lean Canvas" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-```
-
-</details>
-
-### Capsule 3.3 : Modèles de revenus et prix
-
-[![Comprendre les défis du modèle freemium (Philippe Gattet)](https://img.youtube.com/vi/lyrRiRPKG6c/mqdefault.jpg)](https://www.youtube.com/watch?v=lyrRiRPKG6c)
-
-**Comprendre les défis du modèle freemium (Philippe Gattet)** · Xerfi Canal · à vérifier · [voir sur YouTube](https://www.youtube.com/watch?v=lyrRiRPKG6c)
-
-<details><summary>Code d'intégration (EPREL / Moodle)</summary>
-
-```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/lyrRiRPKG6c" title="Comprendre les défis du modèle freemium (Philippe Gattet)" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-```
-
-</details>
+### Capsule 3.3 : Fixer un prix
 
 [![Comment déterminer les prix de vente ?](https://img.youtube.com/vi/F_OAmeCX2MI/mqdefault.jpg)](https://www.youtube.com/watch?v=F_OAmeCX2MI)
 
@@ -104,174 +67,144 @@ Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 20
 
 </details>
 
-### Capsule 3.4 : Le coût d'acquisition client
-
-[![CAC : comment calculer le coût d'acquisition client ?](https://img.youtube.com/vi/B-hw4aEbFTc/mqdefault.jpg)](https://www.youtube.com/watch?v=B-hw4aEbFTc)
-
-**CAC : comment calculer le coût d'acquisition client ?** · CustUp · 1:48 · [voir sur YouTube](https://www.youtube.com/watch?v=B-hw4aEbFTc)
-
-_La LTV et le ratio LTV/CAC sont traités dans la fiche synthèse._
-
-<details><summary>Code d'intégration (EPREL / Moodle)</summary>
-
-```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/B-hw4aEbFTc" title="CAC : comment calculer le coût d'acquisition client ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-```
-
-</details>
-
 ## Fiche synthèse
 
 ### Le cycle construire-mesurer-apprendre
 
-1. **Hypothèse** : « Les gérants de salles de sport paieront 30 € par mois pour être alertés des abonnés à risque. »
-2. **Construire** le test le plus petit possible (MVP, voir module 4).
+1. **Hypothèse** : « Au moins 20 % des alternants qui découvrent notre appli d'échéances laisseront leur e-mail pour être prévenus du lancement. »
+2. **Construire** le test le plus petit possible (le produit minimum, voir module 4).
 3. **Mesurer** un indicateur fixé à l'avance.
-4. **Apprendre** : on persévère, on ajuste, ou on **pivote** (on change un élément fondamental : cible, problème, canal, modèle de revenus, technologie) en gardant ce qui a été appris.
+4. **Apprendre** : on persévère, on ajuste, ou on **pivote** (on change un élément fondamental : client, problème, solution, modèle de revenus) en gardant ce qui a été appris.
 
-### Hypothèses à risque
+### Le canevas en 5 cases
 
-Classez vos hypothèses sur deux axes : **importance** (si elle est fausse, le projet meurt-il ?) et **niveau de preuve** (avez-vous des données ?). Les hypothèses à tester en premier sont **importantes et peu prouvées**.
+Une page, cinq questions. C'est une version réduite du Business Model Canvas, suffisante pour un premier projet.
 
-Trois familles :
-- **Désirabilité** : la cible veut-elle la solution ?
-- **Viabilité** : paiera-t-elle assez pour couvrir les coûts ?
-- **Faisabilité** : savons-nous la construire ? (souvent la moins risquée pour des informaticiens, et pourtant celle qu'ils testent en premier)
+| Case | Question | Exemple suivi : appli de suivi d'échéances pour alternants |
+|---|---|---|
+| 1. Client | Pour qui ? Un groupe que l'on peut nommer et atteindre | Alternants de BUT et d'écoles d'ingénieurs |
+| 2. Problème | Quel problème validé au module 2 ? | Deux calendriers (école et entreprise) : des rendus tombent un jour d'entreprise et sont oubliés |
+| 3. Solution (proposition de valeur) | Que gagne le client grâce à vous ? | Un seul calendrier fusionné école + entreprise, qui alerte des conflits |
+| 4. Revenus | Qui paie, combien, à quel rythme ? | Freemium : gratuit pour tous, offre premium à 2 €/mois |
+| 5. Coûts principaux | Qu'est-ce qui coûte le plus ? | Hébergement, publication sur les magasins d'applications, communication |
 
-### Le Business Model Canvas (Osterwalder et Pigneur)
+**Cohérence** : chaque case découle de la précédente. Une solution qui ne répond pas au problème, ou un prix que le client ne peut pas payer, est un signal d'alerte.
 
-| Bloc | Question | Exemple A : appli de suivi d'échéances pour alternants | Exemple C : alerte de résiliation pour salles de sport |
-|---|---|---|---|
-| 1. Segments de clients | Pour qui créons-nous de la valeur ? | Alternants de BUT et d'écoles d'ingénieurs | Salles de sport indépendantes de 200 à 2 000 abonnés |
-| 2. Proposition de valeur | Quel problème résolvons-nous ? | Un seul calendrier fusionné qui alerte des conflits | Savoir chaque lundi quels abonnés risquent de partir |
-| 3. Canaux | Comment atteignons-nous les clients ? | BDE, CFA, réseaux sociaux étudiants | Fédérations, salons, éditeurs de logiciels de caisse |
-| 4. Relation client | Quel type de relation ? | Self-service, communauté | Onboarding personnalisé, support |
-| 5. Flux de revenus | Comment gagnons-nous de l'argent ? | Freemium : premium 2 €/mois ; licence CFA | Abonnement SaaS 39 €/mois |
-| 6. Ressources clés | Que faut-il posséder ? | Application, connecteurs agenda | Modèle prédictif, connecteurs aux logiciels de caisse |
-| 7. Activités clés | Que faut-il faire ? | Développement, animation de communauté | Intégration des données, amélioration du modèle |
-| 8. Partenaires clés | Qui nous aide ? | CFA, IUT | Éditeurs de logiciels de caisse |
-| 9. Structure de coûts | Que coûte le modèle ? | Hébergement, stores, marketing | Hébergement, intégrations, commercial |
+**Proposition de valeur** : une phrase, sans mot technique. « Pour les alternants qui jonglent entre deux calendriers, notre appli regroupe toutes les échéances et prévient avant chaque conflit. »
 
-**Cohérence** : chaque segment doit avoir sa proposition de valeur, son canal et son flux de revenus. Un bloc isolé est un signal d'alerte.
+> **Variante parcours C** : pour un produit data (alerte de résiliation pour salles de sport), le client est une organisation (salles indépendantes), le revenu typique est un abonnement (39 €/mois) et le coût principal est l'intégration des données.
 
-Variante utile pour une startup très jeune : le **Lean Canvas** (Ash Maurya) remplace certains blocs par Problème, Solution, Indicateurs clés et Avantage déloyal.
-
-### Les modèles de revenus du numérique
+### Trois modèles de revenus
 
 | Modèle | Principe | Exemple | Point de vigilance |
 |---|---|---|---|
-| SaaS (abonnement) | Paiement récurrent mensuel ou annuel | Outil de gestion B2B | Le taux de résiliation (churn) détruit la valeur |
-| Freemium | Gratuit de base, payant pour les fonctions avancées | Appli grand public | En général, une petite minorité d'utilisateurs paie : il faut beaucoup d'utilisateurs |
-| Marketplace | Commission sur les transactions entre deux faces | Plateforme de missions freelance | Problème de la « poule et l'œuf » au démarrage |
-| Licence | Paiement pour un droit d'usage (souvent on-premise) | Logiciel installé chez le client | Cycles de vente longs |
-| Usage (pay-as-you-go) | Paiement à la consommation | API facturée à l'appel | Revenus moins prévisibles |
-| Publicité | L'audience est vendue aux annonceurs | Média, appli gratuite | Exige une très grande audience ; tension avec le RGPD |
+| Abonnement | Paiement récurrent, mensuel ou annuel | Outil de gestion pour PME | Un client qui résilie vite ne rembourse pas ce qu'il a coûté à convaincre |
+| Freemium | Gratuit de base, payant pour les fonctions avancées | Appli d'échéances : premium à 2 €/mois | Une petite minorité paie : il faut beaucoup d'utilisateurs |
+| Commission | Pourcentage prélevé sur chaque transaction entre deux parties | Plateforme de missions freelance | Au démarrage, il faut attirer les deux côtés en même temps |
 
-### CAC et LTV
+**Prix indicatif** : regardez ce que le client paie déjà pour des solutions voisines, et vérifiez que prix × nombre de clients réaliste dépasse vos coûts principaux.
 
-- **CAC** (coût d'acquisition client) = dépenses marketing et commerciales d'une période ÷ nombre de nouveaux clients sur la période.
-- **LTV** (valeur vie client), version simple = revenu mensuel moyen par client × marge brute × durée de vie moyenne en mois. Durée de vie moyenne ≈ 1 ÷ taux de résiliation mensuel.
-- Règle empirique des SaaS : **LTV > 3 × CAC**. En dessous, chaque client coûte presque autant qu'il rapporte.
+### L'hypothèse à risque
 
-**Exemple chiffré (C)** : abonnement 39 €/mois, marge brute 80 %, résiliation 4 % par mois → durée de vie ≈ 25 mois → LTV ≈ 39 × 0,8 × 25 = **780 €**. Si le CAC est de 300 €, le ratio vaut 2,6 : insuffisant, il faut baisser le CAC (canal partenaire) ou réduire la résiliation.
+Votre canevas repose sur des suppositions. L'hypothèse à tester en premier est celle qui est **la plus importante** (si elle est fausse, le projet s'arrête) et **la moins prouvée** (vous n'avez pas de données).
 
-## Activité en binôme : BMC + 2 hypothèses à risque
+Piège classique des informaticiens : tester d'abord « savons-nous le construire ? », alors que le vrai risque est presque toujours « le client en veut-il, et paiera-t-il ? ».
 
-**Livrable (dossier noté, critère « cohérence du BMC ») : un fichier `business-model.md` contenant :**
+## Activité en binôme : canevas en 5 cases + 1 hypothèse à risque
 
-1. **Le BMC** rempli (tableau Markdown ou image d'un canevas), en cohérence avec le problème et le persona du module 2.
-2. **Le modèle de revenus** choisi, justifié en 5 lignes, avec un prix indicatif.
-3. **Une estimation CAC / LTV** avec vos hypothèses chiffrées explicites (même grossières).
-4. **Deux hypothèses à risque**, chacune avec un **test** qui respecte trois contraintes :
+**Livrable (dossier noté, critère « Modèle économique et budget ») : la page 2 du gabarit de dossier (`gabarit-dossier.md`), qui contient :**
+
+1. **Le canevas en 5 cases** rempli, en cohérence avec le problème et le persona du module 2.
+2. **Le modèle de revenus** choisi, avec un **prix indicatif**, justifié en 3 lignes.
+3. **Une hypothèse à risque**, avec un **test** qui respecte trois contraintes :
    - coût inférieur à **50 €** ;
    - durée d'**une semaine** maximum ;
-   - **sans entretien externe** (landing page, questionnaire, analyse de données publiques, prototype montré à l'entourage, test A/B sur un post).
+   - **sans entretien externe** (page d'atterrissage, questionnaire, analyse de données publiques, prototype montré à l'entourage).
 
-   Pour chaque test : hypothèse, méthode, indicateur, **seuil de réussite fixé à l'avance**, coût, résultat s'il a été mené (facultatif dans le temps du SPOC).
+   Le **seuil de réussite est fixé à l'avance**. Le résultat du test est facultatif dans le temps du SPOC.
 
 **Gabarit d'hypothèse** :
 
-> Nous pensons que **[segment]** **[fera tel comportement]**. Pour le vérifier, nous allons **[test]**. Nous considérerons l'hypothèse validée si **[indicateur] ≥ [seuil]** d'ici **[date]**. Coût : **[x €]**.
+> Nous pensons que **[client]** **[fera tel comportement]**. Pour le vérifier, nous allons **[test]**. Nous considérerons l'hypothèse validée si **[indicateur] ≥ [seuil]** d'ici **[date]**. Coût : **[x €]**.
 
-**Exemple A** : « Nous pensons qu'au moins 20 % des alternants qui visitent notre page laisseront leur e-mail pour être prévenus du lancement. Test : landing page (hébergement gratuit) partagée dans 3 groupes d'alternants. Validé si taux d'inscription ≥ 20 % sur 100 visites en 7 jours. Coût : 0 €. »
+**Exemple** : « Nous pensons qu'au moins 20 % des alternants qui visitent notre page laisseront leur e-mail pour être prévenus du lancement. Test : page d'atterrissage (hébergement gratuit) partagée dans 3 groupes d'alternants. Validé si taux d'inscription ≥ 20 % sur 100 visites en 7 jours. Coût : 0 €. »
 
-**Exemple C** : « Nous pensons que les données de fréquentation exportables depuis les logiciels de caisse suffisent à prédire la résiliation. Test : analyse d'un jeu de données public ou synthétique de fréquentation de salles de sport (Kaggle, data.gouv.fr). Validé si un modèle simple obtient une précision ≥ 70 % sur les résiliations. Coût : 0 €. »
+**Étapes** :
 
-Notez que l'exemple C teste la **faisabilité** : c'est légitime pour un projet data, mais il faut au moins une hypothèse de **désirabilité ou viabilité** parmi les deux.
+| Temps | Tâche |
+|---|---|
+| 20 min | Remplir le canevas en 5 cases |
+| 10 min | Choisir le modèle de revenus et le prix indicatif |
+| 25 min | Choisir l'hypothèse la plus risquée, rédiger le test et son seuil |
 
-## Quiz auto-corrigé (10 questions)
+## Quiz auto-corrigé (5 questions)
 
-**Q1.** Dans quel ordre se déroule la boucle du Lean Startup ?
-- a) Mesurer, construire, apprendre
-- b) Construire, mesurer, apprendre
-- c) Apprendre, construire, vendre
-- d) Planifier, coder, livrer
-
-**Q2.** Un pivot, c'est :
+**Q1.** Un pivot, c'est :
 - a) abandonner le projet
 - b) changer un élément fondamental du modèle en conservant ce qui a été appris
 - c) changer de langage de programmation
 - d) lever des fonds
 
-**Q3.** Quelle hypothèse faut-il tester en premier ?
+**Q2.** Dans le canevas en 5 cases, « gratuit pour tous, offre premium à 2 €/mois » se range dans la case :
+- a) Client
+- b) Solution (proposition de valeur)
+- c) Revenus
+- d) Coûts principaux
+
+**Q3.** Quel modèle de revenus correspond à « 2 % prélevés sur chaque mission entre un freelance et une entreprise » ?
+- a) Abonnement
+- b) Freemium
+- c) Commission
+- d) Vente à l'unité
+
+**Q4.** Quelle hypothèse faut-il tester en premier ?
 - a) La plus facile à tester
 - b) Celle qui est la plus importante et la moins prouvée
 - c) La faisabilité technique, toujours
 - d) Celle qui plaît le plus à l'équipe
 
-**Q4.** Combien de blocs compte le Business Model Canvas ?
-- a) 6
-- b) 7
-- c) 9
-- d) 12
-
-**Q5.** Dans le BMC, « Éditeurs de logiciels de caisse qui intègrent notre module » relève du bloc :
-- a) Segments de clients
-- b) Partenaires clés
-- c) Structure de coûts
-- d) Proposition de valeur
-
-**Q6.** Quel modèle de revenus correspond à « 2 % de commission prélevés sur chaque mission entre un freelance et une entreprise » ?
-- a) SaaS
-- b) Licence
-- c) Marketplace
-- d) Publicité
-
-**Q7.** Une startup dépense 6 000 € en marketing en un mois et gagne 40 nouveaux clients. Son CAC vaut :
-- a) 40 €
-- b) 150 €
-- c) 240 €
-- d) 6 000 €
-
-**Q8.** Un abonnement rapporte 20 €/mois, avec 100 % de marge brute (simplification) et une résiliation de 5 % par mois. La LTV approximative est :
-- a) 100 €
-- b) 400 €
-- c) 2 000 €
-- d) 20 €
-
-**Q9.** Avec la LTV de la question 8 et un CAC de 200 €, le projet respecte-t-il la règle LTV > 3 × CAC ?
-- a) Oui, ratio de 3
-- b) Non, ratio de 2
-- c) Oui, ratio de 20
-- d) On ne peut pas savoir
-
-**Q10.** Lequel de ces tests respecte les contraintes du module (moins de 50 €, une semaine, sans entretien externe) ?
+**Q5.** Lequel de ces tests respecte les contraintes du module (moins de 50 €, une semaine, sans entretien externe) ?
 - a) Développer l'application complète puis observer les ventes
-- b) Interviewer 20 directeurs de salles de sport
-- c) Publier une landing page et mesurer le taux d'inscription sur 7 jours
+- b) Interviewer 20 responsables de CFA
+- c) Publier une page d'atterrissage et mesurer le taux d'inscription sur 7 jours
 - d) Acheter une étude de marché à 2 000 €
 
 ### Corrigé
 
 | Q | Réponse | Explication |
 |---|---|---|
-| 1 | b | Build, measure, learn. |
-| 2 | b | Le pivot conserve l'apprentissage. |
-| 3 | b | Importance élevée, preuve faible. |
-| 4 | c | 9 blocs. |
-| 5 | b | Ils contribuent à la distribution sans être clients. |
-| 6 | c | Commission sur les transactions entre deux faces. |
-| 7 | b | 6 000 ÷ 40 = 150 €. |
-| 8 | b | Durée de vie ≈ 1 ÷ 0,05 = 20 mois ; 20 € × 20 = 400 €. |
-| 9 | b | 400 ÷ 200 = 2, inférieur à 3. |
-| 10 | c | Gratuit ou presque, rapide, sans entretien. |
+| 1 | b | Le pivot conserve l'apprentissage. |
+| 2 | c | La case Revenus dit qui paie, combien et à quel rythme. |
+| 3 | c | Pourcentage prélevé sur chaque transaction entre deux parties. |
+| 4 | b | Importance élevée, preuve faible. |
+| 5 | c | Gratuit ou presque, rapide, sans entretien. |
+
+## Pour aller plus loin (facultatif, non évalué)
+
+- **Business Model Canvas complet** (Osterwalder et Pigneur) : 9 blocs au lieu de 5. Il ajoute les canaux, la relation client, les ressources, les activités et les partenaires clés.
+
+<details><summary>Le BMC à 9 blocs de l'exemple suivi</summary>
+
+| Bloc | Question | Appli de suivi d'échéances pour alternants |
+|---|---|---|
+| 1. Segments de clients | Pour qui créons-nous de la valeur ? | Alternants de BUT et d'écoles d'ingénieurs |
+| 2. Proposition de valeur | Quel problème résolvons-nous ? | Un seul calendrier fusionné qui alerte des conflits |
+| 3. Canaux | Comment atteignons-nous les clients ? | BDE, CFA, réseaux sociaux étudiants |
+| 4. Relation client | Quel type de relation ? | Self-service, communauté |
+| 5. Flux de revenus | Comment gagnons-nous de l'argent ? | Freemium : premium 2 €/mois ; licence CFA |
+| 6. Ressources clés | Que faut-il posséder ? | Application, connecteurs agenda |
+| 7. Activités clés | Que faut-il faire ? | Développement, animation de communauté |
+| 8. Partenaires clés | Qui nous aide ? | CFA, IUT |
+| 9. Structure de coûts | Que coûte le modèle ? | Hébergement, stores, marketing |
+
+</details>
+
+- **Lean Canvas** (Ash Maurya) : variante du BMC pour une startup très jeune, avec les cases Problème, Solution, Indicateurs clés et Avantage déloyal.
+- **Autres modèles de revenus** : licence (droit d'usage d'un logiciel installé chez le client), paiement à l'usage (API facturée à l'appel), publicité (exige une très grande audience ; tension avec le RGPD).
+- **CAC, LTV et résiliation** : le coût d'acquisition d'un client (CAC) se compare à ce qu'il rapporte sur toute sa durée de vie (LTV). Règle empirique des abonnements : LTV > 3 × CAC.
+- **Trois familles d'hypothèses** : désirabilité (le client en veut-il ?), viabilité (paiera-t-il assez ?), faisabilité (savons-nous le construire ?).
+- Vidéos complémentaires :
+  - [Business Model Canvas : exemple en français](https://www.youtube.com/watch?v=JNpz47Ezr78) (Draw my economy, 5:00)
+  - [Présenter le projet avec l'outil Lean Canvas](https://www.youtube.com/watch?v=aJcR0VxBST0) (Bpifrance, 1:32)
+  - [Comprendre les défis du modèle freemium](https://www.youtube.com/watch?v=lyrRiRPKG6c) (Xerfi Canal, durée à vérifier)
+  - [CAC : comment calculer le coût d'acquisition client ?](https://www.youtube.com/watch?v=B-hw4aEbFTc) (CustUp, 1:48)

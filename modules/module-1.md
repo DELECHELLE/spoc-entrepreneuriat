@@ -1,25 +1,23 @@
 # Module 1 : L'entrepreneuriat et l'écosystème startup tech
 
-**Durée : 2 h** · Semaine 1 · Axe R6.01 : démarche entrepreneuriale et diagnostic
+**Durée : 1 h 30** · Semaine 1 · Axe R6.01 : démarche entrepreneuriale et diagnostic
 
 ## Objectifs pédagogiques
 
 À la fin du module, l'étudiant est capable de :
 
-1. Distinguer une startup, une scale-up et une entreprise classique (TPE/PME) selon la recherche d'un modèle reproductible et le potentiel de croissance.
+1. Distinguer une startup d'une entreprise classique (TPE/PME) selon la recherche d'un modèle reproductible et le potentiel de croissance.
 2. Déconstruire trois mythes courants sur l'entrepreneur (le génie solitaire, l'idée géniale, l'amour du risque).
-3. Décrire le rôle des acteurs de l'écosystème français : French Tech, incubateurs, accélérateurs, Bpifrance, concours i-Lab, PEPITE.
-4. Expliquer ce que permettent le statut national d'étudiant-entrepreneur (SNEE) et le diplôme d'étudiant-entrepreneur (D2E).
-5. Identifier cinq structures d'accompagnement accessibles depuis l'IUT.
+3. Situer les acteurs utiles à un étudiant (PEPITE, incubateur, Bpifrance) et expliquer ce que permet le statut national d'étudiant-entrepreneur (SNEE).
 
-## Déroulé (2 h)
+## Déroulé (1 h 30)
 
 | Étape | Durée |
 |---|---|
-| Capsules vidéo (4) | 30 min |
-| Lecture : fiche synthèse ci-dessous | 15 min |
-| Activité en binôme : carte de l'écosystème | 60 min |
-| Quiz | 15 min |
+| Capsules vidéo (3) | 15 min |
+| Lecture : fiche synthèse ci-dessous | 10 min |
+| Activité en binôme : 10 problèmes vécus et 2 structures repérées | 55 min |
+| Quiz | 10 min |
 
 ## Capsules vidéo
 
@@ -39,8 +37,6 @@ Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 20
 
 </details>
 
-> Pour aller plus loin : MOOC « Effectuation : l'entrepreneuriat pour tous » (Coursera, gratuit en auditeur libre), https://www.coursera.org/learn/effectuation
-
 ### Capsule 1.2 : Startup ou PME : la différence
 
 [![La différence entre une Startup et une PME](https://img.youtube.com/vi/fnntivXdKKM/mqdefault.jpg)](https://www.youtube.com/watch?v=fnntivXdKKM)
@@ -55,33 +51,7 @@ Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 20
 
 </details>
 
-### Capsule 1.3 : Le profil de l'entrepreneur
-
-[![Faire le point sur ses compétences avant de démarrer](https://img.youtube.com/vi/Asep1oCQPJA/mqdefault.jpg)](https://www.youtube.com/watch?v=Asep1oCQPJA)
-
-**Faire le point sur ses compétences avant de démarrer** · Bpifrance (Les Tutos Créa) · 1:30 · [voir sur YouTube](https://www.youtube.com/watch?v=Asep1oCQPJA)
-
-<details><summary>Code d'intégration (EPREL / Moodle)</summary>
-
-```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Asep1oCQPJA" title="Faire le point sur ses compétences avant de démarrer" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-```
-
-</details>
-
-[![Analyser mes motivations, objectifs et contraintes](https://img.youtube.com/vi/mN9boGP8kfU/mqdefault.jpg)](https://www.youtube.com/watch?v=mN9boGP8kfU)
-
-**Analyser mes motivations, objectifs et contraintes** · Bpifrance (Les Tutos Créa) · 1:36 · [voir sur YouTube](https://www.youtube.com/watch?v=mN9boGP8kfU)
-
-<details><summary>Code d'intégration (EPREL / Moodle)</summary>
-
-```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/mN9boGP8kfU" title="Analyser mes motivations, objectifs et contraintes" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-```
-
-</details>
-
-### Capsule 1.4 : Le statut étudiant-entrepreneur
+### Capsule 1.3 : Le statut étudiant-entrepreneur
 
 [![Statut National Etudiant Entrepreneur](https://img.youtube.com/vi/cHVbdOde9hU/mqdefault.jpg)](https://www.youtube.com/watch?v=cHVbdOde9hU)
 
@@ -101,11 +71,10 @@ _Vidéo ancienne et intégration non testée : vérifier avant publication._
 
 ## Fiche synthèse
 
-### Startup, scale-up, entreprise classique
+### Startup ou entreprise classique
 
 - Une **startup** est une organisation temporaire qui **cherche** un modèle économique reproductible et capable de croître vite. Elle vit dans l'incertitude : elle ne sait pas encore qui paiera, combien, ni pourquoi.
 - Une **entreprise classique** (boulangerie, ESN, agence web) **exécute** un modèle connu. Son risque principal est l'exécution, pas le marché.
-- Une **scale-up** a trouvé son modèle (product-market fit) et cherche à le répliquer à grande échelle (recrutements, international, levées de fonds importantes).
 
 Une startup n'est pas « une petite entreprise du numérique » : une agence web qui facture des prestations n'est pas une startup, même avec trois associés de 22 ans.
 
@@ -115,49 +84,48 @@ Une startup n'est pas « une petite entreprise du numérique » : une agence web
 2. **L'idée géniale** : l'idée vaut peu, l'exécution et l'apprentissage valent beaucoup. Les bonnes idées viennent souvent de problèmes vécus.
 3. **Le goût du risque** : les entrepreneurs expérimentés cherchent à **limiter** la perte acceptable plutôt qu'à parier gros (principe de la perte acceptable de l'effectuation).
 
-### Les acteurs de l'écosystème
+### Les acteurs utiles à un étudiant
 
 | Acteur | Rôle | Pour un étudiant de BUT |
 |---|---|---|
 | **PEPITE** (Pôle étudiant pour l'innovation, le transfert et l'entrepreneuriat) | Sensibilise, accompagne, délivre le SNEE | Point d'entrée naturel. À l'UPEC : **PEPITE 3EF** et la Maison de l'innovation et de l'entrepreneuriat étudiant (MIEE) |
 | **SNEE** (statut national d'étudiant-entrepreneur) | Accompagnement par 2 tuteurs, accès au réseau PEPITE, aménagements, possibilité de substituer le stage par le projet selon l'établissement | Gratuit pour un étudiant inscrit. Candidature sur la plateforme nationale SNEE |
-| **D2E** (diplôme d'étudiant-entrepreneur) | Diplôme d'établissement d'un an, adossé au SNEE | **Obligatoire pour un jeune diplômé** (permet de garder le statut étudiant), optionnel pour un étudiant en cours de cursus. Souvent payant |
 | **Incubateur** | Accompagne la phase d'idée à premiers clients (6 à 24 mois) : locaux, coaching, réseau | Incubateurs universitaires, de grandes écoles, de collectivités |
-| **Accélérateur** | Programme court et intensif pour une startup déjà lancée, souvent contre une prise de participation | Plutôt après le BUT |
-| **Bpifrance** | Banque publique d'investissement : prêts, garanties, subventions à l'innovation (dont la Bourse French Tech), opère les concours d'innovation | Site Bpifrance Création : ressources gratuites, outil de business plan |
-| **Concours d'innovation i-Lab** | Concours de l'État opéré par Bpifrance pour les projets de création d'entreprises de technologies innovantes, souvent issues de la recherche publique | Exigeant (projet deeptech), à connaître pour plus tard |
-| **French Tech** | Mission French Tech (État) + communautés et capitales French Tech en région ; programmes comme French Tech Tremplin pour les publics sous-représentés | Événements, réseau, programmes ciblés |
-| **Réseaux de prêt d'honneur** | Initiative France, Réseau Entreprendre : prêt personnel à taux zéro + parrainage | Levier pour obtenir ensuite un prêt bancaire |
+| **Bpifrance** | Banque publique d'investissement : prêts, garanties, aides à l'innovation | Site Bpifrance Création : ressources gratuites pour démarrer |
 
-Les montants et calendriers (i-Lab, Bourse French Tech, SNEE) changent chaque année : toujours vérifier sur le site officiel avant de citer un chiffre.
+Les conditions et calendriers (SNEE, aides) changent chaque année : toujours vérifier sur le site officiel avant de citer un chiffre.
 
 ### Le profil de l'entrepreneur tech
 
 Ni génie ni casse-cou : un profil qui **sait apprendre vite**, accepte d'être confronté aux utilisateurs, et sait **parler business** autant que technique. Le piège classique d'un binôme d'informaticiens : coder pendant six mois avant d'avoir parlé à un seul utilisateur. Tout le SPOC est construit pour éviter ce piège.
 
-## Activité en binôme : carte de l'écosystème local
+## Activité en binôme : 10 problèmes vécus et 2 structures repérées
 
-**Durée : 60 min · Livrable : une carte (image ou tableau Markdown) + 10 lignes de commentaire**
+**Durée : 55 min · Livrable : une demi-page (texte en ligne ou PDF)**
 
-1. Formez votre binôme (A + A, C + C ou A + C) et déclarez-le sur la plateforme.
-2. Identifiez **5 structures d'accompagnement** accessibles depuis l'IUT Créteil-Vitry, dont obligatoirement :
-   - le PEPITE de rattachement de l'UPEC ;
-   - au moins un incubateur ou accélérateur (universitaire, public ou privé) ;
-   - au moins un financeur ou réseau de prêt d'honneur ;
-   - au moins une communauté ou un programme French Tech.
-3. Pour chaque structure, renseignez : nom, type, public visé, ce qu'elle apporte (locaux, argent, réseau, formation), conditions d'accès, lien officiel.
-4. Placez-les sur une carte (outil libre : draw.io, Excalidraw, carte Umap) ou dans un tableau, en indiquant **à quel moment du parcours** (idée, prototype, premiers clients, levée) chacune intervient.
-5. Commentaire de 10 lignes : laquelle contacteriez-vous en premier pour votre projet, et pourquoi ?
+1. **Binôme** : formez votre binôme (A + A, C + C ou A + C) et déclarez-le sur la plateforme.
+2. **10 problèmes vécus** : listez dix problèmes que vous avez rencontrés ou observés (stage, alternance, vie étudiante, associations, famille). Une ligne par problème, sans parler de solution ni de technologie.
+3. **1 problème choisi** : retenez-en un et justifiez votre choix en 3 lignes (qui le subit, à quelle fréquence, comment les personnes se débrouillent aujourd'hui).
+4. **2 structures d'accompagnement** : le PEPITE de rattachement de l'UPEC, plus une autre structure accessible depuis l'IUT Créteil-Vitry (un incubateur, par exemple). Pour chacune : son nom, ce qu'elle apporte (locaux, réseau, formation, argent) et son lien officiel.
 
-**Critères de réussite** : 5 structures réelles et actuelles, liens officiels, positionnement dans le temps cohérent.
+**Étapes** :
 
-**Exemple parcours A** : un binôme qui vise une appli de covoiturage étudiant place le PEPITE (idée), l'incubateur de l'université (prototype), Initiative Val-de-Marne (prêt d'honneur au lancement).
+| Temps | Tâche |
+|---|---|
+| 5 min | Former et déclarer le binôme |
+| 20 min | Lister les 10 problèmes vécus |
+| 10 min | Choisir un problème et rédiger les 3 lignes de justification |
+| 20 min | Repérer les 2 structures et relever ce qu'elles apportent |
 
-**Exemple parcours C** : un binôme qui vise un outil d'analyse de consommation énergétique pour collectivités ajoutera un acteur proche des données publiques (communauté French Tech locale, programme d'innovation d'une collectivité).
+**Critères de réussite** : 10 problèmes réels et vécus, un choix justifié, 2 structures réelles et actuelles avec leur lien officiel.
 
-Ce livrable n'entre pas dans le dossier noté : il est **formatif** et peut être versé au **portfolio** (R6.04).
+**Exemple suivi dans tout le SPOC** : un binôme d'alternants liste, entre autres, « je rate des rendus parce que le calendrier de l'IUT et celui de l'entreprise changent chacun de leur côté ». Il retient ce problème : tous les alternants de la promotion le subissent, presque chaque semaine, et chacun jongle entre l'ENT, des mails et un agenda personnel. Ce problème deviendra, au fil des modules, une appli de suivi d'échéances pour alternants (un seul calendrier fusionné école + entreprise, qui alerte des conflits).
 
-## Quiz auto-corrigé (10 questions)
+> **Variante parcours C** : un problème « données » convient tout autant. Exemple : le gérant d'une petite salle de sport ne sait pas quels abonnés risquent de résilier, alors que l'information dort dans son logiciel de caisse.
+
+Ce livrable n'entre pas dans le dossier noté : il est **formatif** et peut être versé au **portfolio** (R6.04). Le problème choisi est le point de départ du module 2.
+
+## Quiz auto-corrigé (5 questions)
 
 **Q1.** Qu'est-ce qui distingue fondamentalement une startup d'une entreprise classique ?
 - a) Son secteur, forcément numérique
@@ -165,11 +133,11 @@ Ce livrable n'entre pas dans le dossier noté : il est **formatif** et peut êtr
 - c) L'âge de ses fondateurs
 - d) Le fait qu'elle ait levé des fonds
 
-**Q2.** Une scale-up est :
-- a) une startup qui a trouvé son modèle et cherche à le déployer à grande échelle
-- b) une startup en difficulté
-- c) un synonyme d'incubateur
-- d) une entreprise cotée en bourse
+**Q2.** Un binôme de BUT crée une agence qui réalise des sites vitrines pour des commerçants. Est-ce une startup au sens du module ?
+- a) Oui, car c'est du numérique
+- b) Oui, car les fondateurs sont jeunes
+- c) Non, car le modèle (prestation facturée) est connu : c'est une entreprise classique, ce qui n'a rien de péjoratif
+- d) Non, car il faut au moins dix salariés
 
 **Q3.** Selon l'effectuation, l'entrepreneur expérimenté :
 - a) mise tout sur une seule idée
@@ -183,53 +151,36 @@ Ce livrable n'entre pas dans le dossier noté : il est **formatif** et peut êtr
 - c) Plan entrepreneurial pour les IUT et les écoles
 - d) Prix étudiant pour l'innovation technologique
 
-**Q5.** Un étudiant de BUT 3 inscrit à l'IUT qui demande le statut national d'étudiant-entrepreneur :
-- a) doit obligatoirement s'inscrire au D2E
-- b) peut demander le SNEE, l'inscription au D2E étant possible mais non obligatoire pour lui
-- c) perd son statut étudiant
-- d) doit avoir déjà créé son entreprise
-
-**Q6.** Pour un jeune diplômé qui veut le SNEE, l'inscription au D2E :
-- a) est obligatoire
-- b) est interdite
-- c) remplace le diplôme de BUT
-- d) n'existe pas
-
-**Q7.** Quel acteur opère pour le compte de l'État le concours d'innovation i-Lab ?
-- a) La CNIL
-- b) L'INPI
-- c) Bpifrance
-- d) La CCI
-
-**Q8.** Quelle est la différence principale entre un incubateur et un accélérateur ?
-- a) Aucune, ce sont des synonymes
-- b) L'incubateur accompagne les phases amont (idée, prototype) sur une durée longue ; l'accélérateur propose un programme court et intensif à une startup déjà lancée
-- c) L'accélérateur est réservé aux étudiants
-- d) L'incubateur prête de l'argent, l'accélérateur jamais
-
-**Q9.** Un prêt d'honneur (Initiative France, Réseau Entreprendre) est :
-- a) un prêt à l'entreprise avec garantie personnelle
-- b) un prêt personnel au créateur, sans intérêt, qui renforce ses fonds propres et facilite l'obtention d'un prêt bancaire
-- c) une subvention non remboursable
-- d) une prise de participation au capital
-
-**Q10.** Un binôme de BUT crée une agence qui réalise des sites vitrines pour des commerçants. Est-ce une startup au sens du module ?
-- a) Oui, car c'est du numérique
-- b) Oui, car les fondateurs sont jeunes
-- c) Non, car le modèle (prestation facturée) est connu : c'est une entreprise classique, ce qui n'a rien de péjoratif
-- d) Non, car il faut au moins dix salariés
+**Q5.** Que permet le statut national d'étudiant-entrepreneur (SNEE) à un étudiant de BUT 3 ?
+- a) De toucher un salaire versé par l'État
+- b) D'être accompagné par deux tuteurs et d'accéder au réseau PEPITE, tout en restant étudiant
+- c) D'être dispensé des examens du semestre
+- d) De créer une entreprise sans aucune formalité
 
 ### Corrigé
 
 | Q | Réponse | Explication |
 |---|---|---|
-| 1 | b | Le critère est la recherche d'un modèle reproductible et scalable, pas le secteur. |
-| 2 | a | La scale-up a trouvé son product-market fit et passe à l'échelle. |
+| 1 | b | Le critère est la recherche d'un modèle reproductible et à forte croissance, pas le secteur. |
+| 2 | c | Une entreprise de prestation exécute un modèle connu. |
 | 3 | b | Principe de la perte acceptable : on engage ce qu'on peut se permettre de perdre. |
 | 4 | b | Pôle étudiant pour l'innovation, le transfert et l'entrepreneuriat. |
-| 5 | b | Pour un étudiant en cours de cursus, le D2E est une option. |
-| 6 | a | Le D2E permet au jeune diplômé de conserver un statut étudiant. |
-| 7 | c | Bpifrance opère les concours d'innovation (i-PhD, i-Lab, i-Nov) pour l'État. |
-| 8 | b | Différence de phase et d'intensité. |
-| 9 | b | Prêt personnel à taux zéro, effet de levier sur le prêt bancaire. |
-| 10 | c | Une entreprise de prestation exécute un modèle connu. |
+| 5 | b | Le SNEE apporte un accompagnement et un réseau ; il est gratuit pour un étudiant inscrit. |
+
+## Pour aller plus loin (facultatif, non évalué)
+
+Notions laissées de côté dans ce module, à connaître pour plus tard :
+
+- **Scale-up** : startup qui a trouvé son modèle et cherche à le répliquer à grande échelle (recrutements, international, levées de fonds importantes).
+- **Accélérateur** : programme court et intensif pour une startup déjà lancée, souvent contre une prise de participation.
+- **D2E** (diplôme d'étudiant-entrepreneur) : diplôme d'établissement d'un an adossé au SNEE, obligatoire pour un jeune diplômé qui veut garder le statut étudiant, optionnel en cours de cursus, souvent payant.
+- **Concours d'innovation i-Lab** : concours de l'État opéré par Bpifrance pour des projets de technologies innovantes, souvent issus de la recherche publique.
+- **French Tech** : mission de l'État et communautés en région (événements, réseau, programmes comme French Tech Tremplin).
+- **Réseaux de prêt d'honneur** (Initiative France, Réseau Entreprendre) : prêt personnel à taux zéro et parrainage, levier pour obtenir ensuite un prêt bancaire.
+- **Carte de l'écosystème local** : repérer 5 structures accessibles depuis l'IUT et les placer selon le moment où elles interviennent (idée, prototype, premiers clients). Un bon complément pour le portfolio.
+
+Vidéos et ressources complémentaires :
+
+- « Faire le point sur ses compétences avant de démarrer », Bpifrance (Les Tutos Créa), 1:30 : https://www.youtube.com/watch?v=Asep1oCQPJA
+- « Analyser mes motivations, objectifs et contraintes », Bpifrance (Les Tutos Créa), 1:36 : https://www.youtube.com/watch?v=mN9boGP8kfU
+- MOOC « Effectuation : l'entrepreneuriat pour tous » (Coursera, gratuit en auditeur libre) : https://www.coursera.org/learn/effectuation

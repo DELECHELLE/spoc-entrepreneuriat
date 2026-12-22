@@ -1,12 +1,32 @@
 # Ressources
 
+## Glossaire : 15 mots pour suivre le SPOC
+
+| Mot | En clair |
+|---|---|
+| Startup | Jeune entreprise qui cherche encore son modèle économique et vise une forte croissance |
+| Énoncé du problème (problem statement) | Une phrase qui dit qui a quel problème, dans quelle situation, avec quelles conséquences |
+| Persona | Portrait type, fictif mais réaliste, de la personne que vous voulez aider |
+| Preuve | Verbatim ou chiffre réel et sourcé, qui montre que le problème existe |
+| Proposition de valeur | Ce que votre solution apporte au client, dit de son point de vue |
+| Modèle économique (business model) | La façon dont le projet crée de la valeur et gagne de l'argent : qui paie, combien, pour quoi |
+| Abonnement, freemium, commission | Trois façons courantes de faire payer un produit numérique |
+| Hypothèse à risque | Ce que vous croyez sans l'avoir vérifié, et qui ferait échouer le projet si c'était faux |
+| Pivot | Changer un élément important du projet (cible, problème, revenus) en gardant ce qu'on a appris |
+| Produit minimum (MVP) | La plus petite version qui permet de tester une hypothèse auprès de vrais utilisateurs |
+| User story | « En tant que... je veux... afin de... » : un besoin vu par l'utilisateur |
+| MoSCoW | Tri des fonctionnalités : Must, Should, Could, Won't |
+| Charges fixes | Ce que l'on paie chaque mois, même sans aucun client (hébergement, outils...) |
+| Seuil de rentabilité (point mort) | Nombre de clients payants à partir duquel les revenus couvrent les charges |
+| Pitch | Présentation orale très courte du projet, appuyée sur quelques diapositives (le deck) |
+
 ## Vérification des références
 
 Vidéos sélectionnées en décembre 2026 : françaises, courtes (1 à 8 min), intégrables. La série officielle **Les Tutos Créa** de Bpifrance (vidéos de 1 à 2 min) est très utilisée : elle est institutionnelle, récente et stable. Vérifier les liens avant chaque session.
 
 ## Médiathèque vidéo par module
 
-Toutes les vidéos YouTube ci-dessous ont été testées en lecture intégrée en décembre 2026, sauf mention « à vérifier ». Durées relevées sur YouTube.
+Toutes les vidéos YouTube ci-dessous ont été testées en lecture intégrée en décembre 2026, sauf mention « à vérifier ». Durées relevées sur YouTube. Chaque module n'en retient que 2 ou 3 ; les autres servent à la rubrique « Pour aller plus loin ».
 
 ### Module 1 : écosystème startup
 

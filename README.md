@@ -10,30 +10,34 @@ IUT Créteil-Vitry, Université Paris-Est Créteil (UPEC)
 
 Ce SPOC (Small Private Online Course) accompagne les étudiants de BUT 3 pendant les **4 semaines de cours qui précèdent le départ en stage**. Il se suit à distance, en autonomie, en **binôme**, sans soutenance orale ni entretien avec des personnes extérieures.
 
-Chaque binôme construit, du début à la fin, **son propre projet de startup tech** (le « fil rouge »). Chaque module ajoute une brique au projet : problème validé, business model, MVP, budget et statut, puis pitch vidéo.
+Chaque binôme construit, du début à la fin, **son propre projet de startup tech** (le « fil rouge »). Chaque module ajoute une brique au projet : problème validé, modèle économique, produit minimum (MVP), budget et statut, puis pitch vidéo.
+
+C'est une **initiation** : les étudiants n'ont jamais rencontré ces questions. Chaque module suit donc la même règle : **une idée, un outil, une page à rendre**. Un seul exemple (une appli de suivi d'échéances pour alternants) est suivi du début à la fin, et les notions plus avancées sont regroupées dans une rubrique facultative « Pour aller plus loin ».
 
 | | |
 |---|---|
 | Public | BUT Informatique 3e année, parcours A et C uniquement |
-| Durée | 6 modules, 14 h de travail étudiant (12 à 15 h selon les binômes) |
-| Calendrier | 4 semaines, 3 à 4 h par semaine, terminé avant le départ en stage |
+| Durée | 6 modules, 10 h de travail étudiant (9 à 11 h selon les binômes) |
+| Calendrier | 4 semaines, 2 à 3 h par semaine, terminé avant le départ en stage |
 | Modalité | 100 % asynchrone, en binôme |
-| Évaluation | Dossier de projet (60 %) + pitch vidéo de 3 min et deck (40 %) |
+| Évaluation | Dossier de projet de 5 pages (60 %) + pitch vidéo de 2 min et deck (40 %) |
 | Prérequis | R1.08, R1.09, R3.11, R5.01 (voir plus bas) |
 
 ## Vue d'ensemble des modules
 
 | # | Module | Durée | Livrable du binôme | Compte dans |
 |---|---|---|---|---|
-| 1 | [L'entrepreneuriat et l'écosystème startup tech](modules/module-1.md) | 2 h | Carte de l'écosystème local (5 structures) | Formatif, portfolio |
-| 2 | [De l'idée à l'opportunité](modules/module-2.md) | 2 h 30 | Fiche problème + persona + 5 verbatims ou chiffres | Dossier |
-| 3 | [Le business model](modules/module-3.md) | 2 h 30 | BMC + 2 hypothèses à risque et leur test | Dossier |
-| 4 | [Le MVP et le développement produit](modules/module-4.md) | 2 h 30 | 8 user stories + périmètre MVP (5 fonctionnalités max.) + critère de réussite | Dossier |
-| 5 | [Financer, protéger et structurer](modules/module-5.md) | 2 h | Budget 12 mois + statut justifié + 2 démarches PI/RGPD | Dossier |
-| 6 | [Pitcher et lancer](modules/module-6.md) | 2 h 30 | Deck de 10 diapos + pitch vidéo de 3 min + réponses à 3 objections | Pitch |
-| | **Total** | **14 h** | | |
+| 1 | [L'entrepreneuriat et l'écosystème startup tech](modules/module-1.md) | 1 h 30 | 10 problèmes vécus, 1 choisi, 2 structures repérées | Formatif, portfolio |
+| 2 | [De l'idée à l'opportunité](modules/module-2.md) | 2 h | Énoncé du problème + persona + 3 preuves | Dossier, page 1 |
+| 3 | [Le modèle économique](modules/module-3.md) | 1 h 30 | Canevas en 5 cases + 1 hypothèse à risque et son test | Dossier, page 2 |
+| 4 | [Le produit minimum (MVP)](modules/module-4.md) | 1 h 30 | 5 user stories + 3 « Must » au plus + critère de réussite | Dossier, page 3 |
+| 5 | [Financer, protéger et structurer](modules/module-5.md) | 1 h 30 | Mini-budget et seuil de rentabilité + statut + 1 démarche PI ou RGPD | Dossier, page 4 |
+| 6 | [Pitcher et lancer](modules/module-6.md) | 2 h | Deck de 5 diapos + pitch vidéo de 2 min + réponse à 1 objection | Pitch, page 5 |
+| | **Total** | **10 h** | | |
 
-Chaque module contient : objectifs pédagogiques, 3 à 4 capsules vidéo existantes (5 à 10 min), une activité en binôme avec livrable, un quiz auto-corrigé de 8 à 10 questions avec corrigé.
+Chaque module contient : 3 objectifs au plus, 2 ou 3 capsules vidéo existantes (1 à 8 min), une fiche synthèse courte, une activité en binôme avec une page à rendre, un quiz auto-corrigé de 5 questions avec corrigé, et une rubrique facultative « Pour aller plus loin ».
+
+Les binômes remplissent un document unique, le [gabarit de dossier](gabarit-dossier.md), une page par module.
 
 ## Organisation du dépôt
 
@@ -42,8 +46,9 @@ spoc-entrepreneuriat/
 ├── README.md              ce fichier
 ├── modules/
 │   ├── module-1.md ... module-6.md
-├── evaluation.md          modalités, pondération, grille sur 6 critères
-├── ressources.md          médiathèque vidéo, intégration, livres, outils, institutions
+├── gabarit-dossier.md     le dossier de 5 pages que chaque binôme remplit
+├── evaluation.md          modalités, grille de 5 critères notés sur 4
+├── ressources.md          glossaire, médiathèque vidéo, livres, outils, institutions
 ├── guide-enseignant.md    calendrier sur 4 semaines, conseils, SAÉ, portfolio, accessibilité
 └── moodle/                kit d'installation sur EPREL (Moodle UPEC)
     ├── GUIDE-EPREL.md     installation pas à pas
@@ -68,17 +73,17 @@ Dans la version mise à jour du PN, la fiche R6.01 des parcours A et C indique :
 
 | Axe | Modules | Ce qui est produit |
 |---|---|---|
-| Démarche entrepreneuriale et diagnostic | 1, 2 | Carte de l'écosystème, diagnostic du problème, validation |
-| Positionnement et potentiel commercial | 2, 3, 6 | Persona, proposition de valeur, concurrence, go-to-market |
-| Business plan et business model | 3, 5 | BMC, modèles de revenus, CAC/LTV, budget 12 mois, financement |
+| Démarche entrepreneuriale et diagnostic | 1, 2 | Problèmes vécus, structures d'accompagnement, diagnostic du problème, validation |
+| Positionnement et potentiel commercial | 2, 3, 6 | Persona, proposition de valeur, premiers utilisateurs |
+| Business plan et business model | 3, 5 | Canevas en 5 cases, modèle de revenus, mini-budget, seuil de rentabilité, sources de financement |
 
 ### Couverture des apprentissages critiques et des mots-clés
 
 | Élément du PN | Où il est travaillé |
 |---|---|
-| AC36.01 veille | Module 1 (cartographie de l'écosystème), module 2 (analyse d'avis de concurrents) |
+| AC36.01 veille | Module 1 (repérage des structures d'accompagnement), module 2 (recherche de preuves : avis en ligne, données publiques) |
 | AC36.02 économie de l'innovation numérique | Modules 1, 3 (modèles de revenus du numérique), 5 (financement de l'innovation) |
-| AC36.03 conduite du changement | Module 6 (go-to-market : faire adopter un outil par les premiers clients, souvent des organisations) |
+| AC36.03 conduite du changement | Module 6 et page 5 du dossier (« comment faites-vous adopter l'outil par vos 10 premiers utilisateurs ? ») |
 | Créativité, innovation | Modules 2 et 4 |
 | Stratégie | Modules 3 et 6 |
 | Statut juridique, plan de financement | Module 5 |
@@ -97,7 +102,7 @@ Dans la version mise à jour du PN, la fiche R6.01 des parcours A et C indique :
 
 ## Public : deux parcours, un même projet
 
-Les exemples de chaque module sont déclinés pour les deux parcours.
+Le corps de chaque module suit un seul exemple (une appli, proche du parcours A). Un encadré « Variante parcours C » donne l'équivalent pour un produit data. Le tableau ci-dessous aide les binômes à se situer.
 
 | | Parcours A | Parcours C |
 |---|---|---|

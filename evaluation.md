@@ -4,121 +4,94 @@ L'évaluation est **entièrement asynchrone** : pas de soutenance orale, pas d'e
 
 | Livrable | Poids | Contenu | Échéance |
 |---|---|---|---|
-| **Dossier de projet** | 60 % | Compilation des livrables des modules 2 à 5 | Fin de semaine 4 |
-| **Pitch vidéo + deck** | 40 % | Vidéo de 3 min, deck de 10 diapositives, réponses aux 3 objections | Fin de semaine 4, avant le départ en stage |
+| **Dossier de projet** | 60 % (12 points) | Le gabarit de dossier rempli : 5 pages, une par module de 2 à 5 et une synthèse | Fin de semaine 4 |
+| **Pitch vidéo + deck** | 40 % (8 points) | Vidéo de 2 min et deck de 5 diapositives | Fin de semaine 4, avant le départ en stage |
 
-Les quiz et la carte de l'écosystème (module 1) sont **formatifs** : ils ne comptent pas dans la note mais leur réalisation peut être exigée (par exemple : quiz terminés comme condition de dépôt du dossier).
+Les quiz et le livrable du module 1 (problèmes vécus et structures repérées) sont **formatifs** : ils ne comptent pas dans la note mais leur réalisation peut être exigée (par exemple : quiz terminés comme condition de dépôt du dossier).
 
 ## Le dossier de projet (60 %)
 
-Un dossier unique (PDF ou dépôt Git du binôme), structuré ainsi :
+Un **seul document** de 5 pages, à partir du gabarit `gabarit-dossier.md` (remise en PDF ou en Markdown) :
 
-```
-dossier-<nom-du-projet>/
-├── 00-synthese.md            1 page : le projet en 10 lignes, ce qui a été appris, ce qui a changé
-├── 01-probleme.md            module 2 : problem statement, critères, persona(s), preuves
-├── 02-business-model.md      module 3 : BMC, modèle de revenus, CAC/LTV, 2 hypothèses et tests
-├── 03-mvp.md                 module 4 : 8 user stories, Gherkin, MoSCoW, périmètre, critère de réussite
-├── 04-financement-juridique.md  module 5 : budget, runway, point mort, statut, PI/RGPD
-├── 04-budget.ods             tableur du budget 12 mois
-└── 05-journal-binome.md      répartition du travail, décisions, difficultés
-```
+| Page | Contenu | Module |
+|---|---|---|
+| 1 | Le problème : énoncé, persona, 3 preuves, conclusion | 2 |
+| 2 | Le modèle économique : canevas en 5 cases, revenus, 1 hypothèse et son test | 3 |
+| 3 | Le produit minimum (MVP) : 5 user stories, priorités, critère de réussite | 4 |
+| 4 | L'argent et le droit : mini-budget, seuil de rentabilité, statut, 1 démarche | 5 |
+| 5 | Synthèse : ce qui a été appris, 1 objection, premiers utilisateurs, travail à deux, usage de l'IA | 6 |
 
-Le **journal de binôme** (1 page) sert au critère 6 : qui a fait quoi, trois décisions importantes prises ensemble, une difficulté et comment elle a été résolue.
-
-Les livrables peuvent être **améliorés** entre leur remise intermédiaire et le dossier final, en tenant compte des retours. C'est même attendu : indiquez les changements dans `00-synthese.md`.
+Chaque page est remise une première fois à la fin de son module, pour recevoir un retour. Les pages peuvent être **améliorées** jusqu'au dossier final : c'est même attendu, indiquez ce qui a changé dans la synthèse.
 
 ## Le pitch vidéo et le deck (40 %)
 
-- Vidéo de **3 minutes** (tolérance 10 s), les deux membres s'expriment, sous-titrée.
-- Deck de **10 diapositives** au format PDF.
-- `objections.md` : réponses aux trois objections et go-to-market (module 6).
-- **Questions écrites possibles en retour** : après visionnage, l'enseignant peut poser jusqu'à 3 questions écrites sur la plateforme. Le binôme répond sous 7 jours, même en stage (réponse courte, 10 lignes par question). Les réponses peuvent faire évoluer la note du critère 5 d'un point au plus, dans un sens ou dans l'autre.
+- Vidéo de **2 minutes** (tolérance 10 s), les deux membres s'expriment, sous-titrée.
+- Deck de **5 diapositives** au format PDF : problème, solution, modèle économique, preuves et prochain test, équipe et demande.
 
-## Grille de notation : 6 critères notés sur 5
+## Grille de notation : 5 critères notés sur 4
 
-### Pondération proposée
+Cinq critères, chacun noté de 0 à 4, sans coefficient. **La note sur 20 est la somme des cinq notes.**
 
-Le cahier des charges impose 6 critères notés sur 5 **et** une répartition 60/40. Six critères de même poids ne donneraient que 1/6 (17 %) au pitch. Pour respecter la répartition 60/40, chaque critère reçoit un coefficient :
+| # | Critère | Livrable | Points |
+|---|---|---|---|
+| 1 | Problème validé | Dossier, page 1 | 4 |
+| 2 | Modèle économique et budget | Dossier, pages 2 et 4 | 4 |
+| 3 | Produit minimum | Dossier, page 3 | 4 |
+| 4 | Clarté du récit | Pitch, deck, page 5 | 4 |
+| 5 | Forme et travail à deux | Pitch, page 5 | 4 |
+| | **Total** | | **20** |
 
-| # | Critère | Livrable | Coefficient | Poids dans la note finale |
-|---|---|---|---|---|
-| 1 | Problème validé | Dossier | 3 | 15 % |
-| 2 | Cohérence du BMC | Dossier | 3 | 15 % |
-| 3 | Périmètre MVP | Dossier | 3 | 15 % |
-| 4 | Réalisme du budget | Dossier | 3 | 15 % |
-| 5 | Qualité du pitch | Pitch + deck | 6 | 30 % |
-| 6 | Travail en binôme | Pitch + journal | 2 | 10 % |
-| | **Total** | | **20** | **100 %** |
+Le dossier pèse 12 points (60 %) et le pitch 8 points (40 %).
 
-**Note sur 20** = somme (note du critère sur 5 × coefficient) ÷ 5.
-
-Exemple : 4, 3, 4, 3, 4, 5 → (12 + 9 + 12 + 9 + 24 + 10) ÷ 5 = 76 ÷ 5 = **15,2/20**.
+Exemple : 3, 2, 4, 3, 4 → **16/20**.
 
 ### Descripteurs
 
-Chaque critère est noté de 0 à 5. Les niveaux intermédiaires (2 et 4) s'utilisent quand le travail se situe entre deux descripteurs.
+Chaque critère est noté de 0 à 4 : 0 = absent, 1 = insuffisant, 2 = passable, 3 = satisfaisant, 4 = très bien. Les niveaux 1 et 3 s'utilisent quand le travail se situe entre deux descripteurs.
 
-#### Critère 1 : Problème validé (module 2)
-
-| Note | Descripteur |
-|---|---|
-| 5 | Problem statement précis et chiffré ; persona(s) fondé(s) sur les données collectées ; méthode de validation rigoureuse ; 5 preuves sourcées ; conclusion honnête, y compris si le problème est nuancé ou infirmé |
-| 3 | Problème clair, persona plausible, validation réalisée mais preuves peu exploitées ou partiellement sourcées |
-| 1 | Problème vague (« les gens ont du mal à... »), pas de validation réelle, ou validation réduite à des avis d'amis sur la solution |
-| 0 | Absent |
-
-#### Critère 2 : Cohérence du BMC (module 3)
+#### Critère 1 : Problème validé (page 1)
 
 | Note | Descripteur |
 |---|---|
-| 5 | Les 9 blocs sont remplis et cohérents entre eux et avec le problème validé ; modèle de revenus justifié ; calcul CAC/LTV explicite et interprété ; 2 hypothèses à risque pertinentes avec tests conformes (moins de 50 €, une semaine, seuil fixé à l'avance) |
-| 3 | BMC complet mais certains blocs génériques ou déconnectés ; hypothèses pertinentes mais seuils flous |
-| 1 | BMC incomplet ou incohérent ; hypothèses de pure faisabilité technique ; pas de seuil |
-| 0 | Absent |
+| 4 | Énoncé du problème précis ; persona fondé sur ce qui a été collecté ; 3 preuves réelles et sourcées ; conclusion honnête, y compris si le problème est nuancé ou infirmé |
+| 2 | Problème clair et persona plausible, mais preuves peu exploitées ou mal sourcées |
+| 0 | Absent, ou problème vague (« les gens ont du mal à... ») sans aucune validation |
 
-#### Critère 3 : Périmètre MVP (module 4)
-
-| Note | Descripteur |
-|---|---|
-| 5 | MVP clairement relié à une hypothèse ; type de MVP justifié ; 8 user stories bien formées, 3 critères Gherkin testables ; MoSCoW cohérent ; 5 fonctionnalités maximum et Won't explicites ; critère de réussite mesurable (métrique, seuil, durée) |
-| 3 | User stories correctes mais MVP trop large ou peu relié à l'hypothèse ; critère de réussite partiellement mesurable |
-| 1 | Liste de fonctionnalités sans lien avec une hypothèse ; stories mal formées ; aucun critère mesurable |
-| 0 | Absent |
-
-#### Critère 4 : Réalisme du budget (module 5)
+#### Critère 2 : Modèle économique et budget (pages 2 et 4)
 
 | Note | Descripteur |
 |---|---|
-| 5 | Budget 12 mois complet et plausible (pas de rentabilité magique) ; runway et point mort calculés correctement ; plan de financement adapté au stade, avec au moins une source vérifiée ; statut juridique justifié ; 2 démarches PI/RGPD concrètes et prioritaires |
-| 3 | Budget présent mais lacunaire (charges oubliées, revenus optimistes) ; statut juste mais justification légère |
-| 1 | Budget irréaliste ou incohérent avec le BMC ; erreurs de calcul ; statut inadapté (par exemple micro-entreprise pour deux associés) |
-| 0 | Absent |
+| 4 | Les 5 cases du canevas sont cohérentes entre elles et avec le problème ; on sait qui paie et combien ; l'hypothèse a un test et un seuil fixé à l'avance ; le mini-budget est plausible et le seuil de rentabilité bien calculé ; statut justifié |
+| 2 | Canevas complet mais générique (« clients : tout le monde ») ; seuil flou ; budget présent avec des oublis ou une erreur de calcul |
+| 0 | Absent, ou incohérent (par exemple micro-entreprise pour deux associés, aucune charge) |
 
-#### Critère 5 : Qualité du pitch (module 6)
-
-| Note | Descripteur |
-|---|---|
-| 5 | Durée respectée ; récit clair du problème à la demande ; deck lisible (une idée par diapositive, gros caractères) ; chiffres issus des modules ; réponses aux 3 objections appuyées sur des preuves ; vidéo sous-titrée et audible |
-| 3 | Pitch compréhensible mais déséquilibré (trop de produit, pas assez de problème ou de modèle) ; objections traitées superficiellement |
-| 1 | Dépassement important de durée, lecture des diapositives, absence de demande ou d'objections |
-| 0 | Absent |
-
-#### Critère 6 : Travail en binôme
+#### Critère 3 : Produit minimum (page 3)
 
 | Note | Descripteur |
 |---|---|
-| 5 | Les deux membres s'expriment de façon équilibrée dans le pitch ; journal précis ; décisions argumentées ; complémentarité visible (par exemple produit et données en binôme A + C) |
-| 3 | Répartition inégale mais assumée et expliquée |
-| 1 | Un seul membre visible ; journal absent ou vague |
-| 0 | Absent |
+| 4 | Le produit minimum sert à tester l'hypothèse de la page 2 ; 5 user stories bien formées ; 3 « Must » au plus et des « Won't » explicites ; critère de réussite mesurable (métrique, seuil, durée) |
+| 2 | User stories correctes mais produit trop large ou sans lien avec l'hypothèse ; critère de réussite peu mesurable |
+| 0 | Absent, ou simple liste de fonctionnalités |
+
+#### Critère 4 : Clarté du récit (pitch, deck, page 5)
+
+| Note | Descripteur |
+|---|---|
+| 4 | On comprend en 2 minutes le problème, la solution, qui paie et ce que le binôme demande ; les chiffres viennent du dossier ; la réponse à l'objection s'appuie sur une preuve ; l'adoption par les premiers utilisateurs est pensée |
+| 2 | Pitch compréhensible mais déséquilibré (trop de produit, pas assez de problème) ; objection traitée sans preuve |
+| 0 | Absent, ou incompréhensible sans avoir lu le dossier |
+
+#### Critère 5 : Forme et travail à deux (pitch, page 5)
+
+| Note | Descripteur |
+|---|---|
+| 4 | Durée respectée ; vidéo audible et sous-titrée ; diapositives lisibles (une idée par diapositive) ; les deux membres s'expriment de façon équilibrée ; la répartition du travail est décrite |
+| 2 | Durée dépassée de peu, lecture des diapositives, ou répartition inégale mais expliquée |
+| 0 | Absent ; un seul membre visible sans explication |
 
 ## Note individuelle
 
-La note est attribuée au binôme. Pour éviter qu'un membre peu impliqué bénéficie du travail de l'autre, l'équipe pédagogique peut **individualiser** la note :
-
-- chaque étudiant remplit une **auto-évaluation croisée** confidentielle (répartition du travail en pourcentage) ;
-- si les deux déclarations convergent vers un écart important (au-delà de 70/30), la note individuelle peut être modulée de 2 points au plus, après un échange écrit avec les deux étudiants.
+La note est attribuée au binôme. Si un membre signale par écrit à l'enseignant un déséquilibre important du travail, la note individuelle peut être modulée de 2 points au plus, après un échange écrit avec les deux étudiants.
 
 Cette modalité doit être **annoncée dans les modalités de contrôle des connaissances** avant le début du SPOC.
 
@@ -126,12 +99,12 @@ Cette modalité doit être **annoncée dans les modalités de contrôle des conn
 
 | Semaine | Remise | Type |
 |---|---|---|
-| 1 | Quiz 1 et 2 ; binôme déclaré ; méthode de validation choisie et lancée ; carte de l'écosystème | Formatif |
-| 2 | Quiz 3 ; `01-probleme.md` (preuves) ; `02-business-model.md` | Intermédiaire, avec retour |
-| 3 | Quiz 4 et 5 ; `03-mvp.md` ; `04-financement-juridique.md` + budget | Intermédiaire, avec retour |
-| 4 | Quiz 6 ; dossier final ; pitch vidéo, deck, objections | **Évaluation finale** |
+| 1 | Quiz 1 et 2 ; binôme déclaré ; livrable du module 1 ; collecte des preuves lancée | Formatif |
+| 2 | Quiz 3 ; pages 1 et 2 du dossier | Intermédiaire, avec retour |
+| 3 | Quiz 4 et 5 ; pages 3 et 4 du dossier | Intermédiaire, avec retour |
+| 4 | Quiz 6 ; dossier final (5 pages) ; pitch vidéo et deck | **Évaluation finale** |
 
 ## Intégrité et usage de l'IA
 
 - Les verbatims et chiffres de validation doivent être **réels** et sourcés. Une donnée inventée est une fraude.
-- L'usage d'outils d'IA générative est autorisé pour reformuler, structurer ou vérifier, à condition d'être **déclaré** dans `00-synthese.md` (outil, usage). Le contenu (problème, preuves, chiffres, choix) doit être celui du binôme.
+- L'usage d'outils d'IA générative est autorisé pour reformuler, structurer ou vérifier, à condition d'être **déclaré** dans la synthèse (outil, usage). Le contenu (problème, preuves, chiffres, choix) doit être celui du binôme.
