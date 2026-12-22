@@ -32,11 +32,11 @@ Toutes les vidéos YouTube ci-dessous ont été testées en lecture intégrée e
 
 | Capsule | Vidéo | Source | Durée | Lien |
 |---|---|---|---|---|
-| 1.1 | L'effectuation : entreprendre sans être un génie ou un héros (Philippe Silberzahn) | Xerfi Canal | 5:16 | https://www.youtube.com/watch?v=IjJcechLhGs |
-| 1.2 | La différence entre une Startup et une PME | 2tconsulting&finance | 3:07 | https://www.youtube.com/watch?v=fnntivXdKKM |
+| 1.1 | Entreprendre : les 5 principes de base de l'effectuation (Philippe Silberzahn) | Xerfi Canal | 4:52 | https://www.youtube.com/watch?v=i7SHtxoS7mI |
+| 1.2 | Quelle est la différence entre une startup et une entreprise ? | Débétiseur | 2:31 | https://www.youtube.com/watch?v=8minqo4UZHY |
 | 1.3 | Faire le point sur ses compétences avant de démarrer | Bpifrance (Les Tutos Créa) | 1:30 | https://www.youtube.com/watch?v=Asep1oCQPJA |
 | 1.3 | Analyser mes motivations, objectifs et contraintes | Bpifrance (Les Tutos Créa) | 1:36 | https://www.youtube.com/watch?v=mN9boGP8kfU |
-| 1.4 | Statut National Etudiant Entrepreneur | Pépite France | à vérifier | https://www.youtube.com/watch?v=cHVbdOde9hU |
+| 1.4 | Pourquoi demander le SNEE ? Les 5 avantages du statut national étudiant-entrepreneur | Pépite Pays de la Loire | 1:55 | https://www.youtube.com/watch?v=Ri6J9N47-7M |
 
 ### Module 2 : de l'idée à l'opportunité
 
@@ -44,7 +44,7 @@ Toutes les vidéos YouTube ci-dessous ont été testées en lecture intégrée e
 |---|---|---|---|---|
 | 2.1 | Comment évaluer une idée ? | Bpifrance (Les Tutos Créa) | 1:12 | https://www.youtube.com/watch?v=8umBd17lIjk |
 | 2.1 | Comment confronter l'idée au marché ? | Bpifrance (Les Tutos Créa) | 1:39 | https://www.youtube.com/watch?v=sw6p0ehBPBo |
-| 2.2 | Comment créer un persona client qui fonctionne ? | HubSpot France | 8:10 | https://www.youtube.com/watch?v=L6qLCxb91x4 |
+| 2.2 | Comment définir son client idéal ? La méthode du persona | Bpifrance | 6:49 | https://www.youtube.com/watch?v=g4EaRsxWrc4 |
 | 2.2 | Comment créer un profil par client cible ? | Bpifrance (Les Tutos Créa) | 1:45 | https://www.youtube.com/watch?v=c0gBsJcFtZ0 |
 | 2.3 | Comment identifier les clients cibles ? | Bpifrance (Les Tutos Créa) | 1:35 | https://www.youtube.com/watch?v=iRx3_7J02I4 |
 | 2.3 | Comment analyser ses principaux concurrents ? | Bpifrance (Les Tutos Créa) | 1:51 | https://www.youtube.com/watch?v=DnlZS0xmnus |

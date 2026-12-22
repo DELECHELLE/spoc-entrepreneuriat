@@ -25,44 +25,42 @@ Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 20
 
 ### Capsule 1.1 : Les mythes de l'entrepreneur
 
-[![L'effectuation : entreprendre sans être un génie ou un héros (Philippe Silberzahn)](https://img.youtube.com/vi/IjJcechLhGs/mqdefault.jpg)](https://www.youtube.com/watch?v=IjJcechLhGs)
+[![Entreprendre : les 5 principes de base de l'effectuation (Philippe Silberzahn)](https://img.youtube.com/vi/i7SHtxoS7mI/mqdefault.jpg)](https://www.youtube.com/watch?v=i7SHtxoS7mI)
 
-**L'effectuation : entreprendre sans être un génie ou un héros (Philippe Silberzahn)** · Xerfi Canal · 5:16 · [voir sur YouTube](https://www.youtube.com/watch?v=IjJcechLhGs)
+**Entreprendre : les 5 principes de base de l'effectuation (Philippe Silberzahn)** · Xerfi Canal · 4:52 · [voir sur YouTube](https://www.youtube.com/watch?v=i7SHtxoS7mI)
 
 <details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/IjJcechLhGs" title="L'effectuation : entreprendre sans être un génie ou un héros (Philippe Silberzahn)" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/i7SHtxoS7mI" title="Entreprendre : les 5 principes de base de l'effectuation (Philippe Silberzahn)" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
 ### Capsule 1.2 : Startup ou PME : la différence
 
-[![La différence entre une Startup et une PME](https://img.youtube.com/vi/fnntivXdKKM/mqdefault.jpg)](https://www.youtube.com/watch?v=fnntivXdKKM)
+[![Quelle est la différence entre une startup et une entreprise ?](https://img.youtube.com/vi/8minqo4UZHY/mqdefault.jpg)](https://www.youtube.com/watch?v=8minqo4UZHY)
 
-**La différence entre une Startup et une PME** · 2tconsulting&finance · 3:07 · [voir sur YouTube](https://www.youtube.com/watch?v=fnntivXdKKM)
+**Quelle est la différence entre une startup et une entreprise ?** · Débétiseur · 2:31 · [voir sur YouTube](https://www.youtube.com/watch?v=8minqo4UZHY)
 
 <details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/fnntivXdKKM" title="La différence entre une Startup et une PME" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/8minqo4UZHY" title="Quelle est la différence entre une startup et une entreprise ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
 
 ### Capsule 1.3 : Le statut étudiant-entrepreneur
 
-[![Statut National Etudiant Entrepreneur](https://img.youtube.com/vi/cHVbdOde9hU/mqdefault.jpg)](https://www.youtube.com/watch?v=cHVbdOde9hU)
+[![Pourquoi demander le SNEE ? Les 5 avantages du statut national étudiant-entrepreneur](https://img.youtube.com/vi/Ri6J9N47-7M/mqdefault.jpg)](https://www.youtube.com/watch?v=Ri6J9N47-7M)
 
-**Statut National Etudiant Entrepreneur** · Pépite France · à vérifier · [voir sur YouTube](https://www.youtube.com/watch?v=cHVbdOde9hU)
-
-_Vidéo ancienne et intégration non testée : vérifier avant publication._
+**Pourquoi demander le SNEE ? Les 5 avantages du statut national étudiant-entrepreneur** · Pépite Pays de la Loire · 1:55 · [voir sur YouTube](https://www.youtube.com/watch?v=Ri6J9N47-7M)
 
 <details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/cHVbdOde9hU" title="Statut National Etudiant Entrepreneur" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Ri6J9N47-7M" title="Pourquoi demander le SNEE ? Les 5 avantages du statut national étudiant-entrepreneur" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>

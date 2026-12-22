@@ -53,14 +53,14 @@ Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 20
 
 ### Capsule 2.2 : Construire un persona
 
-[![Comment créer un persona client qui fonctionne ?](https://img.youtube.com/vi/L6qLCxb91x4/mqdefault.jpg)](https://www.youtube.com/watch?v=L6qLCxb91x4)
+[![Comment définir son client idéal ? La méthode du persona](https://img.youtube.com/vi/g4EaRsxWrc4/mqdefault.jpg)](https://www.youtube.com/watch?v=g4EaRsxWrc4)
 
-**Comment créer un persona client qui fonctionne ?** · HubSpot France · 8:10 · [voir sur YouTube](https://www.youtube.com/watch?v=L6qLCxb91x4)
+**Comment définir son client idéal ? La méthode du persona** · Bpifrance · 6:49 · [voir sur YouTube](https://www.youtube.com/watch?v=g4EaRsxWrc4)
 
 <details><summary>Code d'intégration (EPREL / Moodle)</summary>
 
 ```html
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/L6qLCxb91x4" title="Comment créer un persona client qui fonctionne ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/g4EaRsxWrc4" title="Comment définir son client idéal ? La méthode du persona" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>
