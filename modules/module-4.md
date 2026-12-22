@@ -14,9 +14,9 @@
 
 | Étape | Durée |
 |---|---|
-| Capsules vidéo (3) | 20 min |
+| Capsules vidéo (3) | 10 min |
 | Lecture : fiche synthèse | 10 min |
-| Activité en binôme | 50 min |
+| Activité en binôme | 60 min |
 | Quiz | 10 min |
 
 Vous êtes en terrain connu : les user stories et MoSCoW ont été vus en R5.01 et dans les SAÉ. L'enjeu est de les relier à l'**hypothèse** du module 3, pas de produire un cahier des charges complet.
@@ -122,7 +122,7 @@ Avant de construire, décidez ce qui prouvera que le test a réussi : **une mét
 | Temps | Tâche |
 |---|---|
 | 10 min | Reprendre l'hypothèse et choisir le type de MVP |
-| 20 min | Écrire les 5 user stories |
+| 30 min | Écrire les 5 user stories |
 | 10 min | MoSCoW : 3 « Must » au maximum, « Won't » explicites |
 | 10 min | Critère de réussite |
 
