@@ -67,7 +67,7 @@ Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 20
 
 ### Capsule 2.3 : Et pour un produit data ?
 
-Attendue en parcours C, conseillée en parcours A. À retenir : un produit data qui ne part pas d'un besoin réel ne sert à personne, comme une application. La vidéo réserve le terme « produit data » au machine learning ; dans ce cours, un tableau de bord ou une chaîne de traitement en sont aussi.
+Cette vidéo s'adresse d'abord au parcours C. Elle est utile aussi en parcours A. Son idée principale : avant de construire un modèle ou un tableau de bord, vérifiez qu'il répond à un besoin réel, exactement comme pour une application. Une précision : la vidéo ne parle que de machine learning. Dans ce cours, un tableau de bord ou une chaîne de traitement de données sont aussi des produits data.
 
 [![Qu'est-ce que le Data Product Management ?](https://img.youtube.com/vi/xnP8OmT0nFo/mqdefault.jpg)](https://www.youtube.com/watch?v=xnP8OmT0nFo)
 
