@@ -14,7 +14,7 @@
 
 | Étape | Durée |
 |---|---|
-| Capsules vidéo (3) | 15 min |
+| Capsules vidéo (4) | 15 min |
 | Lecture : fiche synthèse | 15 min |
 | Activité en binôme (hors temps de collecte) | 80 min |
 | Quiz | 10 min |
@@ -61,6 +61,22 @@ Vidéos françaises courtes, toutes testées en lecture intégrée (décembre 20
 
 ```html
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/g4EaRsxWrc4" title="Comment définir son client idéal ? La méthode du persona" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+```
+
+</details>
+
+### Capsule 2.3 : Et pour un produit data ?
+
+Attendue en parcours C, conseillée en parcours A. À retenir : un produit data qui ne part pas d'un besoin réel ne sert à personne, comme une application. La vidéo réserve le terme « produit data » au machine learning ; dans ce cours, un tableau de bord ou une chaîne de traitement en sont aussi.
+
+[![Qu'est-ce que le Data Product Management ?](https://img.youtube.com/vi/xnP8OmT0nFo/mqdefault.jpg)](https://www.youtube.com/watch?v=xnP8OmT0nFo)
+
+**Qu'est-ce que le Data Product Management ?** · Hubvisory · 3:59 · [voir sur YouTube](https://www.youtube.com/watch?v=xnP8OmT0nFo)
+
+<details><summary>Code d'intégration (EPREL / Moodle)</summary>
+
+```html
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/xnP8OmT0nFo" title="Qu'est-ce que le Data Product Management ?" frameborder="0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 ```
 
 </details>

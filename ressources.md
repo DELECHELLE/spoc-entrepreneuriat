@@ -46,6 +46,7 @@ Toutes les vidéos YouTube ci-dessous ont été testées en lecture intégrée e
 | 2.1 | Comment confronter l'idée au marché ? | Bpifrance (Les Tutos Créa) | 1:39 | https://www.youtube.com/watch?v=sw6p0ehBPBo |
 | 2.2 | Comment définir son client idéal ? La méthode du persona | Bpifrance | 6:49 | https://www.youtube.com/watch?v=g4EaRsxWrc4 |
 | 2.2 | Comment créer un profil par client cible ? | Bpifrance (Les Tutos Créa) | 1:45 | https://www.youtube.com/watch?v=c0gBsJcFtZ0 |
+| 2.3 | Qu'est-ce que le Data Product Management ? (parcours C) | Hubvisory | 3:59 | https://www.youtube.com/watch?v=xnP8OmT0nFo |
 | 2.3 | Comment identifier les clients cibles ? | Bpifrance (Les Tutos Créa) | 1:35 | https://www.youtube.com/watch?v=iRx3_7J02I4 |
 | 2.3 | Comment analyser ses principaux concurrents ? | Bpifrance (Les Tutos Créa) | 1:51 | https://www.youtube.com/watch?v=DnlZS0xmnus |
 
