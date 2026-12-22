@@ -20,9 +20,29 @@ Le SPOC a été allégé : environ 10 h au lieu de 14 h, une page à rendre par 
 - [x] les 8 pages en ligne ont été remplacées par la version simplifiée, tableaux stylés (22 décembre 2026) ;
 - [x] les sections 3 et 4 sont renommées (« Le modèle économique », « Le produit minimum (MVP) ») ;
 - [x] `gabarit-dossier.md` est déposé dans « Vue d'ensemble » (ressource « Gabarit du dossier de projet ») ;
+- [x] la page « À lire d'abord : pourquoi ce cours ? » est en tête de « Vue d'ensemble », annoncée par un encadré « Commencez ici » (résumé de la section 0), et **les sections des modules 1 à 6 et de l'évaluation finale sont verrouillées tant que l'étudiant ne l'a pas ouverte** (restriction d'accès par achèvement, posée sur chaque section) ;
 - le reste de la liste ci-dessous est inchangé (quiz, groupes, devoirs, carnet de notes, vue étudiant).
 
 Après toute modification d'une page : relancer `py -3.12 moodle/style_tableaux.py` avant de la recoller, sinon les tableaux s'affichent sans bordures. La page « Ressources » en ligne ne contient pas les trois rubriques réservées à l'enseignant (vérification des références, critères de remplacement, bonnes pratiques d'intégration).
+
+## Deux promos, deux rythmes : FI et FA (22 décembre 2026)
+
+Effectif 2026-2027 : 37 étudiants en formation initiale (FI) et 25 alternants (FA), parcours A ou C. Les alternants ne sont en formation qu'une semaine sur deux environ : même contenu, mais calendrier distinct et binômes séparés.
+
+- [x] deux groupes promo **FA** et **FI** (à remplir à l'inscription des étudiants : c'est ce qui donne accès au bon choix de binôme) ;
+- [x] 19 groupes « FI · Binôme 01 à 19 » et 13 groupes « FA · Binôme 01 à 13 », tous dans le groupement « Binômes SPOC » (les devoirs n'ont donc pas changé) ;
+- [x] deux activités « Choix du binôme (FI) » et « Choix du binôme (FA) », chacune réservée à sa promo et invisible pour l'autre ;
+- [x] dates 2026-2027 posées le 22 décembre 2026 : chaque devoir porte la date des FI, et une dérogation de groupe (groupe FA) donne leur date aux alternants.
+
+| Échéance (23 h 59) | FI3 | FA3 (provisoire) |
+|---|---|---|
+| Clôture du choix du binôme | ven. 5 février 2027 | ven. 5 février 2027 |
+| Devoir du module 1 | dim. 7 février | dim. 7 février |
+| Dossier, pages 1 et 2 | dim. 14 février | dim. 28 février |
+| Dossier, pages 3 et 4 | dim. 21 février | dim. 14 mars |
+| Dossier final et pitch | ven. 5 mars (stage le 8 mars) | dim. 21 mars |
+
+FI3 : S6 du 1er février (semaine 5) au départ en stage le 8 mars ; 4 semaines de SPOC et une semaine de marge. FA3 : dates calculées sur les semaines de formation des 1er février, 22 février, 8 mars et 15 mars, **dans l'hypothèse d'un S6 débutant le 1er février**. Le calendrier général du département indique autre chose (8 mars dans la grille, 26 avril dans le tableau des semestres) : à confirmer, puis ajuster les 5 dérogations FA (Devoir > Plus > Dérogations > Dérogations de groupe).
 
 ## État de l'installation (19 décembre 2026)
 

@@ -62,7 +62,7 @@ Et si vous ne savez pas encore : c'est le cas le plus fréquent. Ce cours sert a
 | Durée | 4 semaines, 2 à 3 heures par semaine, environ 10 heures en tout |
 | Organisation | À distance, à votre rythme, en binôme |
 | Chaque module | 2 ou 3 courtes vidéos, une fiche à lire, une page à rendre, un quiz d'entraînement de 5 questions |
-| Fil rouge | Un exemple suivi de bout en bout (une appli pour alternants), avec dans chaque module sa variante pour un produit data, que vous transposez à votre projet |
+| Exemple servant de modèle | Un projet fictif est déroulé dans chaque module pour vous montrer comment faire : une application qui réunit, pour un étudiant en alternance, le calendrier de l'école et celui de l'entreprise. Vous appliquez la même démarche à **votre** projet. Chaque module donne aussi l'équivalent pour un produit data |
 | Évaluation | Un dossier de 5 pages (12 points) et un pitch vidéo de 2 minutes avec 5 diapositives (8 points) |
 
 ## Par où commencer ?
