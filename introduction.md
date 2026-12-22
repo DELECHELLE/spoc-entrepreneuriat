@@ -10,7 +10,7 @@ Vous ne créez pas une vraie entreprise. Vous apprenez à raisonner comme quelqu
 
 ## Pourquoi ce cours en BUT Informatique ?
 
-Depuis trois ans, vous apprenez à **bien construire** : une application en parcours A ; une base de données, une chaîne de traitement ou un tableau de bord en parcours C. Ce cours pose la question d'avant : **faut-il le construire, pour qui, et qui va payer ?**
+Depuis trois ans, vous apprenez à **bien construire** : une application en parcours A ; une base de données, une chaîne de traitement ou un tableau de bord en parcours C. Ce cours pose la question d'avant : **faut-il le construire, pour qui, et comment sera-t-il financé ?**
 
 Cette question, quelqu'un se la pose dans toutes les organisations où vous travaillerez : une startup, une ESN, une grande entreprise, une collectivité. Beaucoup de projets, applications comme projets data, échouent sans aucun défaut technique, simplement parce qu'ils ne répondaient à aucun besoin réel ou qu'ils coûtaient plus qu'ils ne rapportaient. Un informaticien qui comprend cela est plus utile à son équipe, et plus libre dans ses choix.
 
