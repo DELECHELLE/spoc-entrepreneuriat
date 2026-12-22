@@ -34,7 +34,7 @@ Effectif 2026-2027 : 37 étudiants en formation initiale (FI) et 25 alternants (
 - [x] deux activités « Choix du binôme (FI) » et « Choix du binôme (FA) », chacune réservée à sa promo et invisible pour l'autre ;
 - [x] dates 2026-2027 posées le 22 décembre 2026 : chaque devoir porte la date des FI, et une dérogation de groupe (groupe FA) donne leur date aux alternants.
 
-| Échéance (23 h 59) | FI3 | FA3 (provisoire) |
+| Échéance (23 h 59) | FI3 | FA3 |
 |---|---|---|
 | Clôture du choix du binôme | ven. 5 février 2027 | ven. 5 février 2027 |
 | Devoir du module 1 | dim. 7 février | dim. 7 février |
@@ -42,7 +42,7 @@ Effectif 2026-2027 : 37 étudiants en formation initiale (FI) et 25 alternants (
 | Dossier, pages 3 et 4 | dim. 21 février | dim. 14 mars |
 | Dossier final et pitch | ven. 5 mars (stage le 8 mars) | dim. 21 mars |
 
-FI3 : S6 du 1er février (semaine 5) au départ en stage le 8 mars ; 4 semaines de SPOC et une semaine de marge. FA3 : dates calculées sur les semaines de formation des 1er février, 22 février, 8 mars et 15 mars, **dans l'hypothèse d'un S6 débutant le 1er février**. Le calendrier général du département indique autre chose (8 mars dans la grille, 26 avril dans le tableau des semestres) : à confirmer, puis ajuster les 5 dérogations FA (Devoir > Plus > Dérogations > Dérogations de groupe).
+FI3 : S6 du 1er février (semaine 5) au départ en stage le 8 mars ; 4 semaines de SPOC et une semaine de marge. FA3 : ils démarrent le SPOC en même temps que les FI, le 1er février (décision du responsable du cours, 22 décembre 2026). Leurs échéances suivent leurs semaines de formation des 1er février, 22 février, 8 mars et 15 mars ; aucune ne tombe pendant une période en entreprise. Pour les modifier : Devoir > Plus > Dérogations > Dérogations de groupe.
 
 ## État de l'installation (19 décembre 2026)
 
