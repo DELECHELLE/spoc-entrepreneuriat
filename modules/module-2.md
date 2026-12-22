@@ -123,7 +123,7 @@ Trois méthodes au choix (une seule suffit) :
 
 ## Activité en binôme : énoncé du problème + persona + 3 preuves
 
-**Livrable (entre dans le dossier noté, critère « Problème validé ») : la page 1 du gabarit de dossier (`gabarit-dossier.md`), qui contient :**
+**Livrable (entre dans le dossier noté, critère « Problème validé ») : la page 1 du gabarit du dossier de projet (fichier Word `gabarit-dossier.docx`), qui contient :**
 
 1. **Énoncé du problème** au format ci-dessus (5 lignes maximum), à partir du problème choisi au module 1.
 2. **Persona** : un seul, une demi-page.

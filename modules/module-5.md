@@ -140,7 +140,7 @@ C'est la version la plus simple d'un **plan de financement** : quelles sources, 
 
 ## Activité en binôme : mini-budget + statut + une démarche
 
-**Livrable (dossier noté, critère « Modèle économique et budget ») : la page 4 « Argent et droit » du gabarit de dossier (`gabarit-dossier.md`).** Une page, pas de tableur obligatoire. Elle contient :
+**Livrable (dossier noté, critère « Modèle économique et budget ») : la page 4 « Argent et droit » du gabarit du dossier de projet (fichier Word `gabarit-dossier.docx`).** Une page, pas de tableur obligatoire. Elle contient :
 
 1. **Mini-budget mensuel** : 6 lignes de charges fixes au maximum, le prix, le coût variable par client, et le **calcul du seuil de rentabilité** en nombre de clients payants.
 2. **D'où vient l'argent des 6 premiers mois**, en 3 lignes, en citant **1 source vérifiée sur un site officiel** (nom, montant ou condition, lien).

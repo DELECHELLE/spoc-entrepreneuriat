@@ -19,7 +19,7 @@
 | Activité en binôme : deck, objection, enregistrement | 85 min |
 | Quiz | 10 min |
 
-Prévoir en plus, hors temps du module, 30 min de **relecture du dossier** (`gabarit-dossier.md`, voir `evaluation.md`).
+Prévoir en plus, hors temps du module, 30 min de **relecture du dossier** (gabarit Word `gabarit-dossier.docx`, voir les modalités d'évaluation).
 
 ## Capsules vidéo
 
@@ -104,7 +104,7 @@ Le **statut national d'étudiant-entrepreneur (SNEE)** permet de mener son proje
 
 1. **Deck de 5 diapositives** (PDF).
 2. **Pitch vidéo de 2 minutes** (MP4, sous-titré), où les deux membres du binôme s'expriment.
-3. Dans la page 5 « Synthèse » du gabarit de dossier (`gabarit-dossier.md`) :
+3. Dans la page 5 « Synthèse » du gabarit du dossier de projet (fichier Word `gabarit-dossier.docx`) :
    - la **réponse à 1 objection au choix** (10 lignes maximum, appuyée sur une preuve issue des modules 2 à 5) :
      - « C'est déjà fait. » Montrez ce que les solutions existantes ne font pas, avec vos verbatims ou votre analyse d'avis négatifs.
      - « Les étudiants (ou les petites structures) ne paient pas. » Dites qui paie, citez votre modèle économique et le résultat de votre test.

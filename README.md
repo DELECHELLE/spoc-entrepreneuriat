@@ -37,7 +37,7 @@ C'est une **initiation** : les étudiants n'ont jamais rencontré ces questions.
 
 Chaque module contient : 3 objectifs au plus, 2 ou 3 capsules vidéo existantes (1 à 8 min), une fiche synthèse courte, une activité en binôme avec une page à rendre, un quiz auto-corrigé de 5 questions avec corrigé, et une rubrique facultative « Pour aller plus loin ».
 
-Les binômes remplissent un document unique, le [gabarit de dossier](gabarit-dossier.md), une page par module.
+Les binômes remplissent un document unique, le [gabarit de dossier](gabarit-dossier.docx) au format Word, une page par module. Le fichier [gabarit-dossier.md](gabarit-dossier.md) en est la source.
 
 ## Organisation du dépôt
 
@@ -47,7 +47,8 @@ spoc-entrepreneuriat/
 ├── modules/
 │   ├── module-1.md ... module-6.md
 ├── introduction.md        à lire d'abord : le contexte et l'intérêt du cours pour l'étudiant
-├── gabarit-dossier.md     le dossier de 5 pages que chaque binôme remplit
+├── gabarit-dossier.docx   le dossier de 5 pages que chaque binôme remplit (Word)
+├── gabarit-dossier.md     la source du gabarit
 ├── evaluation.md          modalités, grille de 5 critères notés sur 4
 ├── ressources.md          glossaire, médiathèque vidéo, livres, outils, institutions
 ├── guide-enseignant.md    calendrier sur 4 semaines, conseils, SAÉ, portfolio, accessibilité

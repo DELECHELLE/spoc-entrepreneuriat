@@ -109,7 +109,7 @@ Avant de construire, décidez ce qui prouvera que le test a réussi : **une mét
 
 ## Activité en binôme : spécification du MVP
 
-**Livrable (dossier noté, critère « Produit minimum ») : la page 3 du gabarit de dossier (`gabarit-dossier.md`), qui contient :**
+**Livrable (dossier noté, critère « Produit minimum ») : la page 3 du gabarit du dossier de projet (fichier Word `gabarit-dossier.docx`), qui contient :**
 
 1. **Hypothèse testée** : reprise de l'hypothèse à risque du module 3.
 2. **Type de MVP** choisi, justifié en 2 lignes.

@@ -112,7 +112,7 @@ Piège classique des informaticiens : tester d'abord « savons-nous le construir
 
 ## Activité en binôme : canevas en 5 cases + 1 hypothèse à risque
 
-**Livrable (dossier noté, critère « Modèle économique et budget ») : la page 2 du gabarit de dossier (`gabarit-dossier.md`), qui contient :**
+**Livrable (dossier noté, critère « Modèle économique et budget ») : la page 2 du gabarit du dossier de projet (fichier Word `gabarit-dossier.docx`), qui contient :**
 
 1. **Le canevas en 5 cases** rempli, en cohérence avec le problème et le persona du module 2.
 2. **Le modèle de revenus** choisi, avec un **prix indicatif**, justifié en 3 lignes.

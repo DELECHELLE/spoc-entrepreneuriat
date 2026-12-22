@@ -9,7 +9,7 @@ Ce dossier contient tout ce qu'il faut pour monter le SPOC dans un espace de cou
 | `pages/introduction.html` | Page « À lire d'abord : pourquoi ce cours ? », en tête de la section 0 (en ligne depuis le 22 décembre 2026) |
 | `pages/evaluation.html` | Page « Modalités d'évaluation » |
 | `pages/ressources.html` | Page « Ressources » (médiathèque, livres, outils, institutions) |
-| `../gabarit-dossier.md` | Fichier à déposer dans la section 0 : le gabarit du dossier de projet (5 pages) que les binômes remplissent |
+| `../gabarit-dossier.docx` | Fichier Word à déposer dans la section 0 : le gabarit du dossier de projet (5 pages) que les binômes remplissent |
 
 Temps d'installation estimé : 2 h à 2 h 30 la première fois.
 
@@ -19,7 +19,7 @@ Le SPOC a été allégé : environ 10 h au lieu de 14 h, une page à rendre par 
 
 - [x] les 8 pages en ligne ont été remplacées par la version simplifiée, tableaux stylés (22 décembre 2026) ;
 - [x] les sections 3 et 4 sont renommées (« Le modèle économique », « Le produit minimum (MVP) ») ;
-- [x] `gabarit-dossier.md` est déposé dans « Vue d'ensemble » (ressource « Gabarit du dossier de projet ») ;
+- [x] `gabarit-dossier.docx` est déposé dans « Vue d'ensemble » (ressource « Gabarit du dossier de projet ») ;
 - [x] la page « À lire d'abord : pourquoi ce cours ? » est en tête de « Vue d'ensemble », annoncée par un encadré « Commencez ici » (résumé de la section 0), et **les sections des modules 1 à 6 et de l'évaluation finale sont verrouillées tant que l'étudiant ne l'a pas ouverte** (restriction d'accès par achèvement, posée sur chaque section) ;
 - le reste de la liste ci-dessous est inchangé (quiz, groupes, devoirs, carnet de notes, vue étudiant).
 
@@ -145,10 +145,10 @@ Puis **Questions > Ajouter > depuis la banque de questions**, choisir la catégo
 | Section | Nom du devoir | Fichiers attendus | Date limite |
 |---|---|---|---|
 | 1 | Problèmes vécus et structures repérées | Texte en ligne ou PDF (une demi-page) | Fin de semaine 1 |
-| 2 | Dossier, page 1 : le problème | PDF ou Markdown | Fin de semaine 2 |
-| 3 | Dossier, page 2 : le modèle économique | PDF ou Markdown | Fin de semaine 2 |
-| 4 | Dossier, page 3 : le produit minimum | PDF ou Markdown | Fin de semaine 3 |
-| 5 | Dossier, page 4 : l'argent et le droit | PDF ou Markdown | Fin de semaine 3 |
+| 2 | Dossier, page 1 : le problème | PDF ou Word | Fin de semaine 2 |
+| 3 | Dossier, page 2 : le modèle économique | PDF ou Word | Fin de semaine 2 |
+| 4 | Dossier, page 3 : le produit minimum | PDF ou Word | Fin de semaine 3 |
+| 5 | Dossier, page 4 : l'argent et le droit | PDF ou Word | Fin de semaine 3 |
 
 Réglages communs :
 - Consignes : copier la section « Activité en binôme » de la page du module.
@@ -161,7 +161,7 @@ Réglages communs :
 
 Dans la section 7, un **Devoir** « Évaluation finale : dossier de projet et pitch vidéo » :
 - Remise en groupe : Oui, groupement Binômes SPOC.
-- Fichiers acceptés : PDF, Markdown, MP4. **Taille du pitch vidéo** : une vidéo de 2 min pèse souvent 30 à 200 Mo. Si la limite d'EPREL est plus basse, demander aux étudiants de déposer la vidéo sur la plateforme vidéo de l'université (ou en lien non répertorié) et de coller le lien en texte en ligne.
+- Fichiers acceptés : PDF, Word, MP4. **Taille du pitch vidéo** : une vidéo de 2 min pèse souvent 30 à 200 Mo. Si la limite d'EPREL est plus basse, demander aux étudiants de déposer la vidéo sur la plateforme vidéo de l'université (ou en lien non répertorié) et de coller le lien en texte en ligne.
 - Date limite : la veille du départ en stage.
 - Méthode d'évaluation avancée : **Grille d'évaluation critériée** (« Rubric »).
 

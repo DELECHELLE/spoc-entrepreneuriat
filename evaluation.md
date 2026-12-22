@@ -11,7 +11,7 @@ Les quiz et le livrable du module 1 (problèmes vécus et structures repérées)
 
 ## Le dossier de projet (60 %)
 
-Un **seul document** de 5 pages, à partir du gabarit `gabarit-dossier.md` (remise en PDF ou en Markdown) :
+Un **seul document** de 5 pages, à partir du gabarit Word `gabarit-dossier.docx` (remise en PDF) :
 
 | Page | Contenu | Module |
 |---|---|---|

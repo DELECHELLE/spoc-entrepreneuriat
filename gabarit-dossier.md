@@ -2,7 +2,7 @@
 
 **Binôme** : [Prénom NOM, parcours] et [Prénom NOM, parcours]
 
-> Mode d'emploi : copiez ce fichier, remplacez les crochets, gardez les titres. **Une page par partie, pas plus.** Vous remplissez une page à la fin de chaque module (2 à 5), puis la synthèse en semaine 4. Vous pouvez améliorer une page déjà remise : c'est attendu. Remise finale en PDF ou en Markdown.
+> Mode d'emploi : remplacez les crochets, gardez les titres. **Une page par partie, pas plus.** Vous remplissez une page à la fin de chaque module (2 à 5), puis la synthèse en semaine 4. Vous pouvez améliorer une page déjà remise : c'est attendu. Remise finale en PDF.
 
 ---
 
